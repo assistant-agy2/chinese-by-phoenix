@@ -1,0 +1,342 @@
+[
+  {
+    "id": "ls-hsk1-coffee",
+    "hsk": 1,
+    "category": "Hội thoại giao tiếp",
+    "title": "Gọi đồ uống ở quán cà phê",
+    "summary": "Hội thoại ngắn giữa Tiểu Minh và nhân viên quán khi gọi trà nóng và cà phê.",
+    "sentences": [
+      {
+        "id": "s1",
+        "speaker": "F",
+        "hanzi": "你好，请问你想喝什么？",
+        "pinyin": "Nǐ hǎo, qǐngwèn nǐ xiǎng hē shénme?",
+        "vi": "Xin chào, xin hỏi bạn muốn uống gì ạ?"
+      },
+      {
+        "id": "s2",
+        "speaker": "M",
+        "hanzi": "我想要一杯热茶。",
+        "pinyin": "Wǒ xiǎng yào yì bēi rè chá.",
+        "vi": "Tôi muốn một tách trà nóng."
+      },
+      {
+        "id": "s3",
+        "speaker": "F",
+        "hanzi": "好的，你的朋友喝咖啡吗？",
+        "pinyin": "Hǎo de, nǐ de péngyou hē kāfēi ma?",
+        "vi": "Vâng, bạn của bạn có uống cà phê không?"
+      },
+      {
+        "id": "s4",
+        "speaker": "M",
+        "hanzi": "他不喝咖啡，他想喝水。",
+        "pinyin": "Tā bù hē kāfēi, tā xiǎng hē shuǐ.",
+        "vi": "Cậu ấy không uống cà phê, cậu ấy muốn uống nước lọc."
+      },
+      {
+        "id": "s5",
+        "speaker": "F",
+        "hanzi": "一共二十块，请坐一下。",
+        "pinyin": "Yígòng èrshí kuài, qǐng zuò yíxià.",
+        "vi": "Tổng cộng 20 tệ, mời ngồi đợi một lát ạ."
+      }
+    ]
+  },
+  {
+    "id": "ls-hsk1-study",
+    "hsk": 1,
+    "category": "Bài khóa HSK",
+    "title": "Một ngày học tiếng Trung của tôi",
+    "summary": "Đoạn văn ngắn luyện nghe giờ giấc và thói quen đọc sách, viết chữ Hán mỗi ngày.",
+    "sentences": [
+      {
+        "id": "s1",
+        "speaker": "F",
+        "hanzi": "我每天早上七点起床。",
+        "pinyin": "Wǒ měitiān zǎoshang qī diǎn qǐchuáng.",
+        "vi": "Mỗi ngày tôi thức dậy lúc 7 giờ sáng."
+      },
+      {
+        "id": "s2",
+        "speaker": "F",
+        "hanzi": "上午我去学校学习汉语。",
+        "pinyin": "Shàngwǔ wǒ qù xuéxiào xuéxí Hànyǔ.",
+        "vi": "Buổi sáng tôi đến trường học tiếng Trung."
+      },
+      {
+        "id": "s3",
+        "speaker": "F",
+        "hanzi": "王老师教我们读课文和写汉字。",
+        "pinyin": "Wáng lǎoshī jiāo wǒmen dú kèwén hé xiě Hànzì.",
+        "vi": "Thầy Vương dạy chúng tôi đọc bài khóa và viết chữ Hán."
+      },
+      {
+        "id": "s4",
+        "speaker": "F",
+        "hanzi": "晚上回家后我喜欢听中文歌。",
+        "pinyin": "Wǎnshang huí jiā hòu wǒ xǐhuan tīng Zhōngwén gē.",
+        "vi": "Buổi tối sau khi về nhà tôi thích nghe nhạc tiếng Trung."
+      }
+    ]
+  },
+  {
+    "id": "ls-hsk2-weekend",
+    "hsk": 2,
+    "category": "Hội thoại giao tiếp",
+    "title": "Kế hoạch leo núi cuối tuần",
+    "summary": "Hai người bạn hẹn nhau đi công viên leo núi khi trời vừa hửng nắng sau mấy ngày mưa.",
+    "sentences": [
+      {
+        "id": "s1",
+        "speaker": "M",
+        "hanzi": "下了三天雨，今天终于晴天了。",
+        "pinyin": "Xià le sān tiān yǔ, jīntiān zhōngyú qíngtiān le.",
+        "vi": "Mưa suốt ba ngày, hôm nay cuối cùng trời cũng nắng rồi."
+      },
+      {
+        "id": "s2",
+        "speaker": "F",
+        "hanzi": "是啊，明天周末你有什么打算？",
+        "pinyin": "Shì a, míngtiān zhōumò nǐ yǒu shénme dǎsuàn?",
+        "vi": "Đúng vậy, ngày mai cuối tuần bạn có dự định gì không?"
+      },
+      {
+        "id": "s3",
+        "speaker": "M",
+        "hanzi": "我想去北边的山上锻炼身体。",
+        "pinyin": "Wǒ xiǎng qù běibian de shān shàng duànliàn shēntǐ.",
+        "vi": "Tôi muốn lên ngọn núi phía bắc tập thể dục rèn luyện sức khỏe."
+      },
+      {
+        "id": "s4",
+        "speaker": "F",
+        "hanzi": "太好了，我可以跟你一起去吗？",
+        "pinyin": "Tài hǎo le, wǒ kěyǐ gēn nǐ yìqǐ qù ma?",
+        "vi": "Tuyệt quá, tôi có thể đi cùng bạn được không?"
+      },
+      {
+        "id": "s5",
+        "speaker": "M",
+        "hanzi": "没问题，明天早上八点在地铁站见。",
+        "pinyin": "Méi wèntí, míngtiān zǎoshang bā diǎn zài dìtiězhàn jiàn.",
+        "vi": "Không thành vấn đề, 8 giờ sáng mai gặp nhau ở ga tàu điện ngầm nhé."
+      }
+    ]
+  },
+  {
+    "id": "ls-hsk2-exam",
+    "hsk": 2,
+    "category": "Đề nghe HSK",
+    "title": "Đề luyện nghe HSK 2: Mua trái cây và hỏi đường",
+    "summary": " Các câu đối đáp thực chiến thường xuất hiện trong phần thi Nghe hiểu HSK 2.",
+    "sentences": [
+      {
+        "id": "s1",
+        "speaker": "F",
+        "hanzi": "这家店的水果又新鲜又便宜。",
+        "pinyin": "Zhè jiā diàn de shuǐguǒ yòu xīnxiān yòu piányí.",
+        "vi": "Trái cây của tiệm này vừa tươi vừa rẻ."
+      },
+      {
+        "id": "s2",
+        "speaker": "M",
+        "hanzi": "那我们多买一点儿苹果回家吧。",
+        "pinyin": "Nà wǒmen duō mǎi yìdiǎnr píngguǒ huí jiā ba.",
+        "vi": "Vậy chúng ta mua thêm một ít táo mang về nhà đi."
+      },
+      {
+        "id": "s3",
+        "speaker": "F",
+        "hanzi": "请问，离这儿最近的医院怎么走？",
+        "pinyin": "Qǐngwèn, lí zhèr zuì jìn de yīyuàn zěnme zǒu?",
+        "vi": "Xin hỏi, bệnh viện gần đây nhất đi đường nào ạ?"
+      },
+      {
+        "id": "s4",
+        "speaker": "M",
+        "hanzi": "一直往前走五分钟，就在超市旁边。",
+        "pinyin": "Yìzhí wǎng qián zǒu wǔ fēnzhōng, jiù zài chāoshì pángbiān.",
+        "vi": "Cứ đi thẳng về phía trước 5 phút, nằm ngay bên cạnh siêu thị."
+      }
+    ]
+  },
+  {
+    "id": "ls-hsk3-story",
+    "hsk": 3,
+    "category": "Truyện ngắn",
+    "title": "Thói quen nhỏ mỗi buổi tối",
+    "summary": "Câu chuyện ngắn về cách duy trì việc đọc 15 phút tiếng Trung trước khi đi ngủ.",
+    "sentences": [
+      {
+        "id": "s1",
+        "speaker": "F",
+        "hanzi": "以前我总是觉得工作太忙，没有时间看书。",
+        "pinyin": "Yǐqián wǒ zǒngshì juéde gōngzuò tài máng, méiyǒu shíjiān kànshū.",
+        "vi": "Trước đây tôi luôn cảm thấy công việc quá bận, không có thời gian đọc sách."
+      },
+      {
+        "id": "s2",
+        "speaker": "F",
+        "hanzi": "后来朋友告诉我一个简单但很有效的办法。",
+        "pinyin": "Hòulái péngyou gàosu wǒ yí gè jiǎndān dàn hěn yǒuxiào de bànfǎ.",
+        "vi": "Sau đó một người bạn chỉ cho tôi một cách đơn giản nhưng rất hiệu quả."
+      },
+      {
+        "id": "s3",
+        "speaker": "F",
+        "hanzi": "每天睡觉前把手机放在客厅，只读两页故事。",
+        "pinyin": "Měitiān shuìjiào qián bǎ shǒujī fàng zài kètīng, zhǐ dú liǎng yè gùshi.",
+        "vi": "Mỗi tối trước khi ngủ hãy để điện thoại ngoài phòng khách, chỉ đọc hai trang truyện."
+      },
+      {
+        "id": "s4",
+        "speaker": "F",
+        "hanzi": "三个月过去了，我已经养成了安静阅读的好习惯。",
+        "pinyin": "Sān gè yuè guòqù le, wǒ yǐjīng yǎngchéng le ānjìng yuèdú de hǎo xíguàn.",
+        "vi": "Ba tháng trôi qua, tôi đã hình thành được thói quen đọc sách yên tĩnh rất tốt."
+      }
+    ]
+  },
+  {
+    "id": "ls-hsk4-fable",
+    "hsk": 4,
+    "category": "Truyện cổ tích / Ngụ ngôn",
+    "title": "Ngụ ngôn Trung Hoa: Đợi thỏ gốc cây (守株待兔)",
+    "summary": "Câu chuyện thành ngữ kinh điển khuyên người học không nên trông chờ may mắn ngẫu nhiên.",
+    "sentences": [
+      {
+        "id": "s1",
+        "speaker": "M",
+        "hanzi": "从前有一个农夫，每天都在田里辛苦地干活。",
+        "pinyin": "Cóngqián yǒu yí gè nóngfū, měitiān dōu zài tián lǐ xīnkǔ de gànhuó.",
+        "vi": "Ngày xưa có một người nông dân, ngày nào cũng vất vả làm việc ngoài đồng."
+      },
+      {
+        "id": "s2",
+        "speaker": "M",
+        "hanzi": "有一天，一只兔子跑得太快，不小心撞在树上死了。",
+        "pinyin": "Yǒu yì tiān, yì zhī tùzi pǎo de tài kuài, bù xiǎoxīn zhuàng zài shù shàng sǐ le.",
+        "vi": "Một hôm, có con thỏ chạy quá nhanh, vô tình đâm sầm vào gốc cây mà chết."
+      },
+      {
+        "id": "s3",
+        "speaker": "M",
+        "hanzi": "农夫非常高兴，不费一点儿力气就得到了一顿美餐。",
+        "pinyin": "Nóngfū fēicháng gāoxìng, bú fèi yìdiǎnr lìqi jiù dédào le yí dùn měicān.",
+        "vi": "Người nông dân mừng rỡ, chẳng tốn chút sức lực nào mà có được bữa ăn ngon."
+      },
+      {
+        "id": "s4",
+        "speaker": "M",
+        "hanzi": "从那以后，他放下工具，整天坐在树下等别的兔子。",
+        "pinyin": "Cóng nà yǐhòu, tā fàngxià gōngjù, zhěngtiān zuò zài shù xià děng bié de tùzi.",
+        "vi": "Từ đó về sau, ông bỏ hẳn nông cụ, suốt ngày ngồi dưới gốc cây đợi con thỏ khác."
+      },
+      {
+        "id": "s5",
+        "speaker": "M",
+        "hanzi": "结果兔子再也没出现，他的庄稼却全都枯死了。",
+        "pinyin": "Jiéguǒ tùzi zài yě méi chūxiàn, tā de zhuāngjia què quándōu kūsǐ le.",
+        "vi": "Kết quả là thỏ chẳng bao giờ xuất hiện nữa, còn hoa màu của ông thì héo chết sạch."
+      }
+    ]
+  },
+  {
+    "id": "ls-hsk5-work",
+    "hsk": 5,
+    "category": "Kinh doanh & Công sở",
+    "title": "Giao tiếp hiệu quả trong dự án nhóm",
+    "summary": "Hội thoại công sở về cách điều phối tiến độ và nắm bắt chi tiết quan trọng với khách hàng.",
+    "sentences": [
+      {
+        "id": "s1",
+        "speaker": "F",
+        "hanzi": "李经理，客户对我们上周提交的设计方案有什么反馈？",
+        "pinyin": "Lǐ jīnglǐ, kèhù duì wǒmen shàng zhōu tíjiāo de shèjì fāng'àn yǒu shénme fǎnkuì?",
+        "vi": "Giám đốc Lý, khách hàng có phản hồi gì về phương án thiết kế chúng ta nộp tuần trước ạ?"
+      },
+      {
+        "id": "s2",
+        "speaker": "M",
+        "hanzi": "整体方向他们很满意，不过有几个细节还需要调整。",
+        "pinyin": "Zhěngtǐ fāngxiàng tāmen hěn mǎnyì, búguò yǒu jǐ gè xìjié hái xūyào tiáozhěng.",
+        "vi": "Hướng tổng thể họ rất hài lòng, tuy nhiên còn vài chi tiết nhỏ cần điều chỉnh thêm."
+      },
+      {
+        "id": "s3",
+        "speaker": "F",
+        "hanzi": "明白，我下午就和研发部门沟通，争取周五前完成修改。",
+        "pinyin": "Míngbai, wǒ xiàwǔ jiù hé yánfā bùmén gōutōng, zhēngqǔ zhōuwǔ qián wánchéng xiūgǎi.",
+        "vi": "Tôi hiểu rồi, chiều nay tôi sẽ trao đổi ngay với bộ phận R&D, phấn đấu hoàn tất chỉnh sửa trước thứ Sáu."
+      },
+      {
+        "id": "s4",
+        "speaker": "M",
+        "hanzi": "很好，遇到问题及时协调，这样能大大提高我们的效率。",
+        "pinyin": "Hěn hǎo, yùdào wèntí jíshí xiétiáo, zhèyàng néng dàdà tígāo wǒmen de xiàolǜ.",
+        "vi": "Rất tốt, gặp vấn đề thì điều phối kịp thời, như vậy sẽ nâng cao đáng kể hiệu suất của chúng ta."
+      }
+    ]
+  },
+  {
+    "id": "ls-hsk6-method",
+    "hsk": 6,
+    "category": "Bài khóa HSK",
+    "title": "Nghệ thuật học ngoại ngữ mưa dầm thấm lâu",
+    "summary": "Đoạn bình luận nâng cao về sự kết hợp giữa tích lũy từ vựng và thực hành chủ động.",
+    "sentences": [
+      {
+        "id": "s1",
+        "speaker": "F",
+        "hanzi": "许多人渴望在短时间内掌握一门外语，却忽视了日常积累的重要性。",
+        "pinyin": "Xǔduō rén kěwàng zài duǎn shíjiān nèi zhǎngwò yì mén wàiyǔ, què hūshì le rìcháng jīlěi de zhòngyàoxìng.",
+        "vi": "Nhiều người khao khát làm chủ một ngoại ngữ trong thời gian ngắn nhưng lại xem nhẹ tầm quan trọng của việc tích lũy hằng ngày."
+      },
+      {
+        "id": "s2",
+        "speaker": "F",
+        "hanzi": "事实上，语感的培养是一个潜移默化、循序渐进的过程。",
+        "pinyin": "Shìshí shàng, yǔgǎn de péiyǎng shì yí gè qiányí-mòhuà, xúnxù-jiànjìn de guòchéng.",
+        "vi": "Thực tế, việc bồi dưỡng cảm quan ngôn ngữ là một quá trình mưa dầm thấm lâu và tiến từng bước tuần tự."
+      },
+      {
+        "id": "s3",
+        "speaker": "F",
+        "hanzi": "唯有脚踏实地地反复听写与造句，才能真正把知识融会贯通。",
+        "pinyin": "Wéiyǒu jiǎotà-shídì de fǎnfù tīngxiě yǔ zàojù, cáinéng zhēnzhèng bǎ zhīshi rónghuì-guàntōng.",
+        "vi": "Chỉ có thực chất kiên trì nghe chép và đặt câu lặp đi lặp lại mới có thể thực sự dung hợp thông suốt kiến thức."
+      }
+    ]
+  },
+  {
+    "id": "ls-hsk8-tech",
+    "hsk": 8,
+    "category": "Kinh doanh & Công sở",
+    "title": "Trí tuệ nhân tạo và năng lực tự học thời đại số (HSK 7–9)",
+    "summary": "Bài nghe học thuật chuẩn HSK 3.0 bậc cao về sự bổ trợ giữa công nghệ AI và tư duy độc lập.",
+    "sentences": [
+      {
+        "id": "s1",
+        "speaker": "M",
+        "hanzi": "人工智能正在为个性化教育持续赋能，大幅降低了获取知识的门槛。",
+        "pinyin": "Réngōng zhìnéng zhèngzài wèi gèxìnghuà jiàoyù chíxù fùnéng, dàfú jiàngdī le huòqǔ zhīshi de ménkǎn.",
+        "vi": "Trí tuệ nhân tạo đang liên tục tiếp sức cho giáo dục cá nhân hóa, hạ thấp đáng kể rào cản tiếp cận tri thức."
+      },
+      {
+        "id": "s2",
+        "speaker": "M",
+        "hanzi": "然而，工具的便捷与学习者的独立思考应当是相辅相成的。",
+        "pinyin": "Rán'ér, gōngjù de biànjié yǔ xuéxízhě de dúlì sīkǎo yīngdāng shì xiāngfǔ-xiāngchéng de.",
+        "vi": "Tuy nhiên, sự tiện lợi của công cụ và tư duy độc lập của người học cần phải bổ trợ lẫn nhau."
+      },
+      {
+        "id": "s3",
+        "speaker": "M",
+        "hanzi": "只有保持严谨的态度并洞察自身的薄弱环节，方能实现质的飞跃。",
+        "pinyin": "Zhǐyǒu bǎochí yánjǐn de tàidù bìng dòngchá zìshēn de bóruò huánjié, fāng néng shíxiàn zhì de fēiyuè.",
+        "vi": "Chỉ khi giữ thái độ nghiêm cẩn và nhìn thấu khâu yếu của bản thân mới có thể đạt bước nhảy vọt về chất."
+      }
+    ]
+  }
+]

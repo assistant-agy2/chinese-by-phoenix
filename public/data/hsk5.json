@@ -1,0 +1,138 @@
+[
+  {
+    "id": "hsk5-001",
+    "hsk": 5,
+    "hanzi": "效率",
+    "pinyin": "xiàolǜ",
+    "hanViet": "hiệu suất",
+    "meaning": "hiệu suất, năng suất",
+    "topic": "Công việc",
+    "collocations": [
+      "工作效率 (hiệu suất công việc)",
+      "提高效率 (tăng hiệu suất)"
+    ],
+    "example": "合理规划时间能大大提高学习效率。",
+    "examplePinyin": "Hélǐ guīhuà shíjiān néng dàdà tígāo xuéxí xiàolǜ.",
+    "exampleMeaning": "Quy hoạch thời gian hợp lý giúp tăng mạnh hiệu suất học tập.",
+    "mnemonic": "Sức tác động (攵 -> 效) đạt tỷ lệ cao nhất (率)."
+  },
+  {
+    "id": "hsk5-002",
+    "hsk": 5,
+    "hanzi": "把握",
+    "pinyin": "bǎwò",
+    "hanViet": "bả ác",
+    "meaning": "nắm bắt; sự chắc chắn",
+    "topic": "Cơ hội",
+    "collocations": [
+      "把握机会 (nắm bắt cơ hội)",
+      "很有把握 (rất nắm chắc)"
+    ],
+    "example": "我们要学会把握每一次锻炼的机会。",
+    "examplePinyin": "Wǒmen yào xuéhuì bǎwò měi yí cì duànliàn de jīhuì.",
+    "exampleMeaning": "Chúng ta cần học cách nắm bắt mỗi cơ hội rèn luyện.",
+    "mnemonic": "Cả hai chữ đều có bộ Thủ (扌): đưa tay nắm chặt lấy cơ hội."
+  },
+  {
+    "id": "hsk5-003",
+    "hsk": 5,
+    "hanzi": "细节",
+    "pinyin": "xìjié",
+    "hanViet": "tế tiết",
+    "meaning": "chi tiết nhỏ",
+    "topic": "Tư duy",
+    "collocations": [
+      "注意细节 (chú ý chi tiết)",
+      "关键细节 (chi tiết then chốt)"
+    ],
+    "example": "成功往往取决于你是否注意细节。",
+    "examplePinyin": "Chénggōng wǎngwǎng qǔjué yú nǐ shìfǒu zhùyì xìjié.",
+    "exampleMeaning": "Thành công thường phụ thuộc vào việc bạn có chú ý chi tiết hay không.",
+    "mnemonic": "Sợi tơ mảnh (纟-> 细) và từng đốt tre nhỏ (艹/⺮ -> 节)."
+  },
+  {
+    "id": "hsk5-004",
+    "hsk": 5,
+    "hanzi": "犹豫",
+    "pinyin": "yóuyù",
+    "hanViet": "do dự",
+    "meaning": "do dự, chần chừ",
+    "topic": "Tâm lý",
+    "collocations": [
+      "毫不犹豫 (không chút do dự)",
+      "犹豫不决 (do dự không quyết)"
+    ],
+    "example": "机会来临时，千万不要犹豫。",
+    "examplePinyin": "Jīhuì láilín shí, qiānwàn búyào yóuyù.",
+    "exampleMeaning": "Khi cơ hội tới, tuyệt đối đừng chần chừ do dự.",
+    "mnemonic": "Con khỉ (犭-> 犹) ngó trước ngó sau và con voi (象 -> 豫) bước đi ngập ngừng."
+  },
+  {
+    "id": "hsk5-005",
+    "hsk": 5,
+    "hanzi": "沟通",
+    "pinyin": "gōutōng",
+    "hanViet": "câu thông",
+    "meaning": "trao đổi, kết nối thông suốt",
+    "topic": "Công sở",
+    "collocations": [
+      "有效沟通 (giao tiếp hiệu quả)",
+      "加强沟通 (tăng cường trao đổi)"
+    ],
+    "example": "团队合作离不开及时有效的沟通。",
+    "examplePinyin": "Tuánduì hézuò líbukāi jíshí yǒuxiào de gōutōng.",
+    "exampleMeaning": "Làm việc nhóm không thể thiếu sự trao đổi kịp thời và hiệu quả.",
+    "mnemonic": "Khơi dòng mương nước (氵-> 沟) để đường đi thông suốt (辶 -> 通)."
+  },
+  {
+    "id": "hsk5-006",
+    "hsk": 5,
+    "hanzi": "独立",
+    "pinyin": "dúlì",
+    "hanViet": "độc lập",
+    "meaning": "độc lập, tự lập",
+    "topic": "Phẩm chất",
+    "collocations": [
+      "独立思考 (tư duy độc lập)",
+      "经济独立 (độc lập tài chính)"
+    ],
+    "example": "大学生活让我学会了独立解决问题。",
+    "examplePinyin": "Dàxué shēnghuó ràng wǒ xuéhuì le dúlì jiějué wèntí.",
+    "exampleMeaning": "Cuộc sống đại học giúp tôi học được cách độc lập giải quyết vấn đề.",
+    "mnemonic": "Một mình (独) đứng vững trên đôi chân (立)."
+  },
+  {
+    "id": "hsk5-007",
+    "hsk": 5,
+    "hanzi": "承担",
+    "pinyin": "chéngdān",
+    "hanViet": "thừa đam",
+    "meaning": "đảm nhận, gánh vác",
+    "topic": "Công việc",
+    "collocations": [
+      "承担费用 (chịu chi phí)",
+      "勇于承担 (dũng cảm gánh vác)"
+    ],
+    "example": "作为负责人，他主动承担了这次失误。",
+    "examplePinyin": "Zuòwéi fùzérén, tā zhǔdòng chéngdān le zhè cì shīwù.",
+    "exampleMeaning": "Là người phụ trách, anh ấy chủ động nhận trách nhiệm sai sót lần này.",
+    "mnemonic": "Hai tay nâng đỡ (承) và đôi vai gánh vác (扌+旦 = 担)."
+  },
+  {
+    "id": "hsk5-008",
+    "hsk": 5,
+    "hanzi": "趋势",
+    "pinyin": "qūshì",
+    "hanViet": "xu thế",
+    "meaning": "xu hướng, xu thế",
+    "topic": "Kinh tế",
+    "collocations": [
+      "发展趋势 (xu thế phát triển)",
+      "未来趋势 (xu hướng tương lai)"
+    ],
+    "example": "数字化办公已经成为明显的趋势。",
+    "examplePinyin": "Shùzìhuà bàngōng yǐjīng chéngwéi míngxiǎn de qūshì.",
+    "exampleMeaning": "Văn phòng số hóa đã trở thành xu thế rõ rệt.",
+    "mnemonic": "Bước chạy tiến tới (走 -> 趋) tạo thành thế lực mạnh mẽ (力 -> 势)."
+  }
+]

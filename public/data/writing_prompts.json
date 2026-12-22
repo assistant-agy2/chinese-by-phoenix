@@ -1,0 +1,213 @@
+[
+  {
+    "id": "wp-101",
+    "hsk": 1,
+    "vi": "Mỗi ngày tôi đều học tiếng Trung ở nhà.",
+    "grammar": "Trạng ngữ chỉ thời gian (每天) + Địa điểm (在家) + Động từ (学习) — trong tiếng Trung địa điểm đặt TRƯỚC hành động!",
+    "hints": [
+      "每天",
+      "在家",
+      "学习汉语"
+    ],
+    "target": "我每天都在家学习汉语。",
+    "pinyin": "Wǒ měitiān dōu zài jiā xuéxí Hànyǔ.",
+    "alts": [
+      "每天我都在家学习汉语。",
+      "我每天在家学习汉语。",
+      "我每天都在家里学中文。"
+    ]
+  },
+  {
+    "id": "wp-102",
+    "hsk": 1,
+    "vi": "Sáng mai 8 giờ chúng ta gặp nhau ở trường nhé.",
+    "grammar": "Thứ tự thời gian tiếng Trung đi từ LỚN đến NHỎ: Ngày mai (明天) -> Buổi sáng (早上) -> 8 giờ (八点).",
+    "hints": [
+      "明天早上",
+      "八点",
+      "在学校",
+      "见"
+    ],
+    "target": "我们明天早上八点在学校见。",
+    "pinyin": "Wǒmen míngtiān zǎoshang bā diǎn zài xuéxiào jiàn.",
+    "alts": [
+      "明天早上八点我们在学校见。",
+      "我们明天上午八点在学校见面吧。"
+    ]
+  },
+  {
+    "id": "wp-201",
+    "hsk": 2,
+    "vi": "Trái cây của cửa hàng này vừa tươi vừa rẻ.",
+    "grammar": "Cấu trúc 又 + Tính từ 1 + 又 + Tính từ 2 (vừa... vừa...).",
+    "hints": [
+      "这家店",
+      "水果",
+      "又...又...",
+      "新鲜",
+      "便宜"
+    ],
+    "target": "这家店的水果又新鲜又便宜。",
+    "pinyin": "Zhè jiā diàn de shuǐguǒ yòu xīnxiān yòu piányí.",
+    "alts": [
+      "这个商店的水果又新鲜又便宜。",
+      "这家水果店的水果又便宜又新鲜。"
+    ]
+  },
+  {
+    "id": "wp-202",
+    "hsk": 2,
+    "vi": "Xin hãy nói quyết định của bạn cho tôi biết.",
+    "grammar": "Câu chữ 把: Chủ ngữ + 把 + Tân ngữ xác định + Động từ + Thành phần khác.",
+    "hints": [
+      "请",
+      "把",
+      "决定",
+      "告诉我"
+    ],
+    "target": "请把你的决定告诉我。",
+    "pinyin": "Qǐng bǎ nǐ de juédìng gàosu wǒ.",
+    "alts": [
+      "请你把自己的决定告诉我。",
+      "请告诉我你的决定。"
+    ]
+  },
+  {
+    "id": "wp-301",
+    "hsk": 3,
+    "vi": "Tôi đã quen với thời tiết và nhịp sống ở đây rồi.",
+    "grammar": "已经 + Động từ + 了 (đã ... rồi); 习惯 + Tân ngữ (quen với việc gì).",
+    "hints": [
+      "已经",
+      "习惯",
+      "天气",
+      "生活节奏"
+    ],
+    "target": "我已经习惯了这里的天气和生活节奏。",
+    "pinyin": "Wǒ yǐjīng xíguàn le zhèlǐ de tiānqì hé shēnghuó jiézòu.",
+    "alts": [
+      "我已经习惯这儿的天气和生活节奏了。"
+    ]
+  },
+  {
+    "id": "wp-302",
+    "hsk": 3,
+    "vi": "Cô ấy làm bất cứ việc gì cũng vô cùng nghiêm túc.",
+    "grammar": "每 + Lượng từ + Danh từ + 都... (bất cứ/mỗi ... đều...).",
+    "hints": [
+      "做",
+      "每一件事",
+      "都",
+      "非常认真"
+    ],
+    "target": "她做每一件事都非常认真。",
+    "pinyin": "Tā zuò měi yí jiàn shì dōu fēicháng rènzhēn.",
+    "alts": [
+      "她做什么事情都很认真。",
+      "每件事她都做得非常认真。"
+    ]
+  },
+  {
+    "id": "wp-401",
+    "hsk": 4,
+    "vi": "Nếu bạn đi siêu thị thì tiện thể mua giúp tôi một chai sữa nhé.",
+    "grammar": "...的话 (nếu...) + 顺便 (nhân tiện) + 帮我 + Động từ.",
+    "hints": [
+      "去超市",
+      "顺便",
+      "帮我",
+      "一瓶牛奶"
+    ],
+    "target": "你去超市的话，顺便帮我买一瓶牛奶吧。",
+    "pinyin": "Nǐ qù chāoshì dehuà, shùnbiàn bāng wǒ mǎi yì píng niúnǎi ba.",
+    "alts": [
+      "如果你去超市，顺便帮我买瓶牛奶。",
+      "要是你去超市的话，请顺便给我买一瓶牛奶。"
+    ]
+  },
+  {
+    "id": "wp-402",
+    "hsk": 4,
+    "vi": "Trò chuyện nhiều với người bản xứ có thể nâng cao khẩu ngữ rất nhanh.",
+    "grammar": "多 + Hòa/Cùng (和...交流) + 能/可以 + Động từ.",
+    "hints": [
+      "多和",
+      "母语者",
+      "交流",
+      "提高口语"
+    ],
+    "target": "多和母语者交流能很快提高口语。",
+    "pinyin": "Duō hé mǔyǔzhě jiāoliú néng hěn kuài tígāo kǒuyǔ.",
+    "alts": [
+      "多跟中国人交流可以快速提高口语水平。"
+    ]
+  },
+  {
+    "id": "wp-501",
+    "hsk": 5,
+    "vi": "Quy hoạch thời gian hợp lý giúp nâng cao đáng kể hiệu suất học tập.",
+    "grammar": "Phó từ bổ nghĩa + Động từ làm chủ ngữ + 能大大提高...",
+    "hints": [
+      "合理规划",
+      "时间",
+      "大大提高",
+      "学习效率"
+    ],
+    "target": "合理规划时间能大大提高学习效率。",
+    "pinyin": "Hélǐ guīhuà shíjiān néng dàdà tígāo xuéxí xiàolǜ.",
+    "alts": [
+      "合理地安排时间可以显著提高学习效率。"
+    ]
+  },
+  {
+    "id": "wp-601",
+    "hsk": 6,
+    "vi": "Trước khi đưa ra quyết định trọng đại, chúng ta bắt buộc phải cân nhắc kỹ lợi hại.",
+    "grammar": "在...之前 / ...前 + 必须 + 仔细 + 权衡利弊.",
+    "hints": [
+      "重大决定",
+      "之前",
+      "必须",
+      "权衡利弊"
+    ],
+    "target": "在做重大决定之前，我们必须仔细权衡利弊。",
+    "pinyin": "Zài zuò zhòngdà juédìng zhīqián, wǒmen bìxū zǐxì quánhéng lìbì.",
+    "alts": [
+      "做重大决定前，我们必须认真权衡利弊。"
+    ]
+  },
+  {
+    "id": "wp-701",
+    "hsk": 7,
+    "vi": "Kết hợp Nghe, Nói, Đọc, Viết lại với nhau mới có thể thực sự dung hợp và thông suốt kiến thức.",
+    "grammar": "把...结合起来 + 才能 + 真正 + Thành ngữ 融会贯通.",
+    "hints": [
+      "听说读写",
+      "结合起来",
+      "才能",
+      "融会贯通"
+    ],
+    "target": "把听说读写结合起来，才能真正把知识融会贯通。",
+    "pinyin": "Bǎ tīng-shuō-dú-xiě jiéhé qǐlái, cáinéng zhēnzhèng bǎ zhīshi rónghuì-guàntōng.",
+    "alts": [
+      "只有将听说读写结合起来，才能真正做到融会贯通。"
+    ]
+  },
+  {
+    "id": "wp-901",
+    "hsk": 9,
+    "vi": "Lập kế hoạch học tập cần quy hoạch tổng thể và cân đối cả việc nạp kiến thức mới lẫn ôn tập bài cũ.",
+    "grammar": "制定...应当 + 统筹兼顾 + A 与 B (cấu trúc văn viết trang trọng HSK 7–9).",
+    "hints": [
+      "制定学习计划",
+      "应当",
+      "统筹兼顾",
+      "输入与复习"
+    ],
+    "target": "制定学习计划应当统筹兼顾新知识的输入与旧知识的复习。",
+    "pinyin": "Zhìdìng xuéxí jìhuà yīngdāng tǒngchóu-jiāngù xīn zhīshi de shūrù yǔ jiù zhīshi de fùxí.",
+    "alts": [
+      "制定学习计划应当统筹兼顾输入与复习。"
+    ]
+  }
+]

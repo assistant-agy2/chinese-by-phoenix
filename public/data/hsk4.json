@@ -1,0 +1,172 @@
+[
+  {
+    "id": "hsk4-005",
+    "hsk": 4,
+    "hanzi": "顺便",
+    "pinyin": "shùnbiàn",
+    "hanViet": "thuận tiện",
+    "meaning": "nhân tiện, tiện thể",
+    "topic": "Giao tiếp",
+    "collocations": [
+      "顺便买杯咖啡 (tiện thể mua ly cà phê)"
+    ],
+    "example": "你去超市的话，顺便帮我买瓶牛奶。",
+    "examplePinyin": "Nǐ qù chāoshì dehuà, shùnbiàn bāng wǒ mǎi píng niúnǎi.",
+    "exampleMeaning": "Nếu bạn đi siêu thị thì tiện thể mua giúp tôi chai sữa nhé.",
+    "mnemonic": "Thuận theo dòng chảy (川 -> 顺) một cách tiện lợi (便).",
+    "lesson": 18
+  },
+  {
+    "id": "hsk4-001",
+    "hsk": 4,
+    "hanzi": "坚持",
+    "pinyin": "jiānchí",
+    "hanViet": "kiên trì",
+    "meaning": "kiên trì, bền bỉ",
+    "topic": "Phẩm chất",
+    "collocations": [
+      "坚持到底 (kiên trì đến cùng)",
+      "坚持锻炼 (kiên trì tập luyện)"
+    ],
+    "example": "学外语最重要的是每天坚持。",
+    "examplePinyin": "Xué wàiyǔ zuì zhòngyào de shì měitiān jiānchí.",
+    "exampleMeaning": "Học ngoại ngữ quan trọng nhất là kiên trì mỗi ngày.",
+    "mnemonic": "Đất cứng vững chãi (土 dưới 坚) và bàn tay nắm giữ không buông (扌+寺 = 持).",
+    "lesson": 24
+  },
+  {
+    "id": "hsk4-002",
+    "hsk": 4,
+    "hanzi": "交流",
+    "pinyin": "jiāoliú",
+    "hanViet": "giao lưu",
+    "meaning": "giao tiếp, trao đổi",
+    "topic": "Giao tiếp",
+    "collocations": [
+      "文化交流 (giao lưu văn hóa)",
+      "互相交流 (trao đổi với nhau)"
+    ],
+    "example": "多和母语者交流能提高口语。",
+    "examplePinyin": "Duō hé mǔyǔzhě jiāoliú néng tígāo kǒuyǔ.",
+    "exampleMeaning": "Trò chuyện nhiều với người bản xứ giúp nâng cao khẩu ngữ.",
+    "mnemonic": "Đan xen qua lại (交) trôi chảy như dòng nước (氵-> 流)."
+  },
+  {
+    "id": "hsk4-003",
+    "hsk": 4,
+    "hanzi": "积累",
+    "pinyin": "jīlěi",
+    "hanViet": "tích lũy",
+    "meaning": "tích lũy, gom góp",
+    "topic": "Học tập",
+    "collocations": [
+      "积累词汇 (tích lũy từ vựng)",
+      "长期积累 (tích lũy lâu dài)"
+    ],
+    "example": "阅读是积累词汇最好的方法。",
+    "examplePinyin": "Yuèdú shì jīlěi cíhuì zuì hǎo de fāngfǎ.",
+    "exampleMeaning": "Đọc hiểu là phương pháp tích lũy từ vựng tốt nhất.",
+    "mnemonic": "Gom từng bó lúa (禾 -> 积) và cuộn từng sợi tơ (糸 -> 累)."
+  },
+  {
+    "id": "hsk4-004",
+    "hsk": 4,
+    "hanzi": "责任",
+    "pinyin": "zérèn",
+    "hanViet": "trách nhiệm",
+    "meaning": "trách nhiệm",
+    "topic": "Công việc",
+    "collocations": [
+      "负责任 (có trách nhiệm)",
+      "承担责任 (gánh vác trách nhiệm)"
+    ],
+    "example": "做人要对自己的选择负责任。",
+    "examplePinyin": "Zuòrén yào duì zìjǐ de xuǎnzé fù zérèn.",
+    "exampleMeaning": "Làm người phải chịu trách nhiệm với lựa chọn của mình.",
+    "mnemonic": "Món nợ quý giá (贝 dưới 责) mà con người (亻) gánh vác (任)."
+  },
+  {
+    "id": "hsk4-006",
+    "hsk": 4,
+    "hanzi": "误会",
+    "pinyin": "wùhuì",
+    "hanViet": "ngộ hội",
+    "meaning": "hiểu lầm",
+    "topic": "Giao tiếp",
+    "collocations": [
+      "消除误会 (xóa bỏ hiểu lầm)",
+      "引起误会 (gây hiểu lầm)"
+    ],
+    "example": "对不起，刚才是我误会你的意思了。",
+    "examplePinyin": "Duìbuqǐ, gāngcái shì wǒ wùhuì nǐ de yìsi le.",
+    "exampleMeaning": "Xin lỗi, vừa nãy là tôi hiểu lầm ý của bạn rồi.",
+    "mnemonic": "Lời nói (讠) sai lệch (吴 -> 误) trong lúc tiếp nhận ý hiểu (会)."
+  },
+  {
+    "id": "hsk4-007",
+    "hsk": 4,
+    "hanzi": "鼓励",
+    "pinyin": "gǔlì",
+    "hanViet": "cổ lệ",
+    "meaning": "khích lệ, động viên",
+    "topic": "Cảm xúc",
+    "collocations": [
+      "互相鼓励 (động viên nhau)",
+      "鼓励孩子 (khích lệ con trẻ)"
+    ],
+    "example": "老师的鼓励让我重新找回了信心。",
+    "examplePinyin": "Lǎoshī de gǔlì ràng wǒ chóngxīn zhǎohuí le xìnxīn.",
+    "exampleMeaning": "Sự khích lệ của thầy cô giúp tôi tìm lại sự tự tin.",
+    "mnemonic": "Đánh trống (鼓) cổ vũ và tiếp thêm sức mạnh (力 trong 励)."
+  },
+  {
+    "id": "hsk4-008",
+    "hsk": 4,
+    "hanzi": "耐心",
+    "pinyin": "nàixīn",
+    "hanViet": "nại tâm",
+    "meaning": "kiên nhẫn, nhẫn nại",
+    "topic": "Phẩm chất",
+    "collocations": [
+      "很有耐心 (rất kiên nhẫn)",
+      "耐心地解释 (kiên nhẫn giải thích)"
+    ],
+    "example": "她总是很耐心地回答学生的问题。",
+    "examplePinyin": "Tā zǒngshì hěn nàixīn de huídá xuésheng de wèntí.",
+    "exampleMeaning": "Cô ấy luôn kiên nhẫn trả lời câu hỏi của học sinh.",
+    "mnemonic": "Bền bỉ chịu đựng từng tấc (寸 -> 耐) từ trong tâm (心)."
+  },
+  {
+    "id": "hsk4-009",
+    "hsk": 4,
+    "hanzi": "质量",
+    "pinyin": "zhìliàng",
+    "hanViet": "chất lượng",
+    "meaning": "chất lượng",
+    "topic": "Kinh tế",
+    "collocations": [
+      "提高质量 (nâng cao chất lượng)",
+      "生活质量 (chất lượng cuộc sống)"
+    ],
+    "example": "这家工厂非常重视产品的质量。",
+    "examplePinyin": "Zhè jiā gōngchǎng fēicháng zhòngshì chǎnpǐn de zhìliàng.",
+    "exampleMeaning": "Nhà máy này rất coi trọng chất lượng sản phẩm.",
+    "mnemonic": "Giá trị cốt lõi (贝 trong 质) đem đặt lên bàn cân đo đếm (量)."
+  },
+  {
+    "id": "hsk4-010",
+    "hsk": 4,
+    "hanzi": "适应",
+    "pinyin": "shìyìng",
+    "hanViet": "thích ứng",
+    "meaning": "thích nghi, thích ứng",
+    "topic": "Đời sống",
+    "collocations": [
+      "适应新环境 (thích nghi môi trường mới)"
+    ],
+    "example": "刚来的时候不太习惯，现在完全适应了。",
+    "examplePinyin": "Gāng lái de shíhou bú tài xíguàn, xiànzài wánquán shìyìng le.",
+    "exampleMeaning": "Lúc mới đến chưa quen lắm, giờ hoàn toàn thích nghi rồi.",
+    "mnemonic": "Bước đi (辶 -> 适) ứng biến phù hợp dưới mái nhà mới (广 -> 应)."
+  }
+]

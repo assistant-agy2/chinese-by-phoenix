@@ -1,0 +1,19 @@
+{
+  "name": "Chinese by Phoenix · 凤凰汉语",
+  "short_name": "Phoenix 汉语",
+  "description": "Ứng dụng học tiếng Trung toàn diện: Nghe chép chính tả, HSK 1–9, Nhớ nhanh mặt chữ Hán, Đặt câu AI & Shadowing.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

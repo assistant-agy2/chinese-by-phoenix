@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+tts_cache/
+*.local
+*.log
+tunnel_url.log
+.env
+.env.*
+.github/
+.DS_Store

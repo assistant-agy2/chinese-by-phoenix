@@ -1,0 +1,446 @@
+[
+  {
+    "id": "fam-qing",
+    "root": "青",
+    "rootPinyin": "qīng",
+    "rootHanViet": "thanh",
+    "rootMeaning": "xanh lam/lục, trong trẻo, trẻ trung",
+    "tip": "Nhớ gốc 青 (âm qing/jing) ở bên phải, chỉ cần nhìn bộ thủ bên trái là đoán ngay nghĩa!",
+    "members": [
+      {
+        "ch": "请",
+        "py": "qǐng",
+        "hv": "thỉnh",
+        "rad": "讠(ngôn - lời nói)",
+        "vi": "xin mời, thỉnh cầu",
+        "word": "请问 (xin hỏi)"
+      },
+      {
+        "ch": "清",
+        "py": "qīng",
+        "hv": "thanh",
+        "rad": "氵(thủy - nước)",
+        "vi": "trong sạch, rõ ràng",
+        "word": "清楚 (rõ ràng)"
+      },
+      {
+        "ch": "情",
+        "py": "qíng",
+        "hv": "tình",
+        "rad": "忄(tâm - trái tim)",
+        "vi": "tình cảm, sự việc",
+        "word": "事情 (sự việc), 爱情 (tình yêu)"
+      },
+      {
+        "ch": "晴",
+        "py": "qíng",
+        "hv": "tình",
+        "rad": "日 (nhật - mặt trời)",
+        "vi": "trời nắng, quang đãng",
+        "word": "晴天 (ngày nắng)"
+      },
+      {
+        "ch": "睛",
+        "py": "jīng",
+        "hv": "tinh",
+        "rad": "目 (mục - con mắt)",
+        "vi": "con ngươi, mắt",
+        "word": "眼睛 (đôi mắt)"
+      },
+      {
+        "ch": "精",
+        "py": "jīng",
+        "hv": "tinh",
+        "rad": "米 (mễ - hạt gạo)",
+        "vi": "tinh hoa, tinh thần",
+        "word": "精神 (tinh thần)"
+      }
+    ]
+  },
+  {
+    "id": "fam-bao",
+    "root": "包",
+    "rootPinyin": "bāo",
+    "rootHanViet": "bao",
+    "rootMeaning": "gói, bọc, cái túi",
+    "tip": "Gốc 包 cho vần -ao (bao/pao), bộ bên trái chỉ hành động hoặc chất liệu!",
+    "members": [
+      {
+        "ch": "抱",
+        "py": "bào",
+        "hv": "bão",
+        "rad": "扌(thủ - tay)",
+        "vi": "ôm bằng tay",
+        "word": "拥抱 (ôm)"
+      },
+      {
+        "ch": "跑",
+        "py": "pǎo",
+        "hv": "bào",
+        "rad": "足 (túc - chân)",
+        "vi": "chạy bằng chân",
+        "word": "跑步 (chạy bộ)"
+      },
+      {
+        "ch": "饱",
+        "py": "bǎo",
+        "hv": "bão",
+        "rad": "饣(thực - thức ăn)",
+        "vi": "ăn no",
+        "word": "吃饱 (ăn no)"
+      },
+      {
+        "ch": "泡",
+        "py": "pào",
+        "hv": "phào",
+        "rad": "氵(thủy - nước)",
+        "vi": "ngâm nước, pha trà, bọt",
+        "word": "泡茶 (pha trà)"
+      },
+      {
+        "ch": "袍",
+        "py": "páo",
+        "hv": "bào",
+        "rad": "衤(y - áo)",
+        "vi": "áo choàng dài",
+        "word": "旗袍 (sườn xám)"
+      }
+    ]
+  },
+  {
+    "id": "fam-ba",
+    "root": "巴",
+    "rootPinyin": "bā",
+    "rootHanViet": "ba",
+    "rootMeaning": "mong ngóng, bám vào",
+    "tip": "Gốc 巴 giữ nguyên âm ba/pa cực dễ đoán âm!",
+    "members": [
+      {
+        "ch": "把",
+        "py": "bǎ",
+        "hv": "bả",
+        "rad": "扌(thủ - tay)",
+        "vi": "cầm nắm; giới từ xử trí",
+        "word": "把握 (nắm bắt)"
+      },
+      {
+        "ch": "吧",
+        "py": "ba",
+        "hv": "ba",
+        "rad": "口 (khẩu - miệng)",
+        "vi": "nhé, đi (trợ từ cuối câu)",
+        "word": "走吧 (đi thôi)"
+      },
+      {
+        "ch": "爸",
+        "py": "bà",
+        "hv": "bá",
+        "rad": "父 (phụ - cha)",
+        "vi": "bố, cha",
+        "word": "爸爸 (bố)"
+      },
+      {
+        "ch": "爬",
+        "py": "pá",
+        "hv": "bà",
+        "rad": "爪 (trảo - móng vuốt)",
+        "vi": "bò, leo trèo",
+        "word": "爬山 (leo núi)"
+      }
+    ]
+  },
+  {
+    "id": "fam-ma",
+    "root": "马",
+    "rootPinyin": "mǎ",
+    "rootHanViet": "mã",
+    "rootMeaning": "con ngựa",
+    "tip": "Bộ sách kinh điển dạy thanh điệu tiếng Trung đều lấy từ họ chữ 马 (ma)!",
+    "members": [
+      {
+        "ch": "妈",
+        "py": "mā",
+        "hv": "ma",
+        "rad": "女 (nữ - phụ nữ)",
+        "vi": "mẹ",
+        "word": "妈妈 (mẹ)"
+      },
+      {
+        "ch": "吗",
+        "py": "ma",
+        "hv": "ma",
+        "rad": "口 (khẩu - miệng)",
+        "vi": "không? (trợ từ hỏi)",
+        "word": "好吗 (được không)"
+      },
+      {
+        "ch": "骂",
+        "py": "mà",
+        "hv": "mạ",
+        "rad": "口口 (hai cái miệng)",
+        "vi": "mắng chửi",
+        "word": "挨骂 (bị mắng)"
+      },
+      {
+        "ch": "码",
+        "py": "mǎ",
+        "hv": "mã",
+        "rad": "石 (thạch - đá)",
+        "vi": "con số, mã số",
+        "word": "号码 (số hiệu), 密码 (mật khẩu)"
+      }
+    ]
+  },
+  {
+    "id": "fam-fang",
+    "root": "方",
+    "rootPinyin": "fāng",
+    "rootHanViet": "phương",
+    "rootMeaning": "vuông vắn, phương hướng",
+    "tip": "Gốc 方 đọc là fang, thêm bộ thủ ra hàng loạt từ HSK 1–4 trọng tâm!",
+    "members": [
+      {
+        "ch": "放",
+        "py": "fàng",
+        "hv": "phóng",
+        "rad": "攵(phộc - tác động)",
+        "vi": "đặt, để, thả ra",
+        "word": "放心 (yên tâm), 放假 (nghỉ lễ)"
+      },
+      {
+        "ch": "房",
+        "py": "fáng",
+        "hv": "phòng",
+        "rad": "户 (hộ - cánh cửa)",
+        "vi": "căn phòng, ngôi nhà",
+        "word": "房间 (căn phòng)"
+      },
+      {
+        "ch": "访",
+        "py": "fǎng",
+        "hv": "phỏng",
+        "rad": "讠(ngôn - lời nói)",
+        "vi": "thăm hỏi, phỏng vấn",
+        "word": "采访 (phỏng vấn)"
+      },
+      {
+        "ch": "防",
+        "py": "fáng",
+        "hv": "phòng",
+        "rad": "阝(phụ - gò đất/tường)",
+        "vi": "đề phòng, ngăn chặn",
+        "word": "防止 (ngăn ngừa)"
+      }
+    ]
+  },
+  {
+    "id": "fam-jiao",
+    "root": "交",
+    "rootPinyin": "jiāo",
+    "rootHanViet": "giao",
+    "rootMeaning": "giao nhau, trao đổi",
+    "tip": "Gốc 交 giữ âm jiao/xiao, xuất hiện dày đặc trong trường học & so sánh!",
+    "members": [
+      {
+        "ch": "校",
+        "py": "xiào",
+        "hv": "hiệu",
+        "rad": "木 (mộc - gỗ)",
+        "vi": "trường học",
+        "word": "学校 (trường học)"
+      },
+      {
+        "ch": "较",
+        "py": "jiào",
+        "hv": "giảo",
+        "rad": "车 (xa - xe)",
+        "vi": "so sánh, tương đối",
+        "word": "比较 (so sánh, khá là)"
+      },
+      {
+        "ch": "郊",
+        "py": "jiāo",
+        "hv": "giao",
+        "rad": "阝(ấp - vùng đất)",
+        "vi": "ngoại ô",
+        "word": "郊区 (vùng ngoại ô)"
+      },
+      {
+        "ch": "效",
+        "py": "xiào",
+        "hv": "hiệu",
+        "rad": "攵(phộc - hành động)",
+        "vi": "hiệu quả, công hiệu",
+        "word": "效果 (hiệu quả), 效率 (hiệu suất)"
+      },
+      {
+        "ch": "饺",
+        "py": "jiǎo",
+        "hv": "giao",
+        "rad": "饣(thực - món ăn)",
+        "vi": "bánh sủi cảo",
+        "word": "饺子 (sủi cảo)"
+      }
+    ]
+  },
+  {
+    "id": "fam-zhu",
+    "root": "主",
+    "rootPinyin": "zhǔ",
+    "rootHanViet": "chủ",
+    "rootMeaning": "ngọn đèn, chủ nhân, chính yếu",
+    "tip": "Gốc 主 giữ âm zhu, cực kỳ quen thuộc trong đời sống hằng ngày!",
+    "members": [
+      {
+        "ch": "住",
+        "py": "zhù",
+        "hv": "trú",
+        "rad": "亻(nhân - người)",
+        "vi": "cư trú, ở lại",
+        "word": "住在 (sống ở), 记住 (nhớ kỹ)"
+      },
+      {
+        "ch": "注",
+        "py": "zhù",
+        "hv": "chú",
+        "rad": "氵(thủy - rót nước)",
+        "vi": "chú ý, rót tập trung",
+        "word": "注意 (chú ý)"
+      },
+      {
+        "ch": "往",
+        "py": "wǎng",
+        "hv": "vãng",
+        "rad": "彳(xích - bước chân)",
+        "vi": "hướng về phía, đi tới",
+        "word": "往往 (thường hay), 往前走 (đi về trước)"
+      },
+      {
+        "ch": "驻",
+        "py": "zhù",
+        "hv": "trú",
+        "rad": "马 (mã - ngựa dừng)",
+        "vi": "đóng quân, thường trú",
+        "word": "驻华 (thường trú tại Trung Quốc)"
+      }
+    ]
+  },
+  {
+    "id": "fam-ke",
+    "root": "可",
+    "rootPinyin": "kě",
+    "rootHanViet": "khả",
+    "rootMeaning": "có thể, đáng",
+    "tip": "Gốc 可 cho âm ke/he/ge: thêm nước thành sông, thêm cây thành cành!",
+    "members": [
+      {
+        "ch": "河",
+        "py": "hé",
+        "hv": "hà",
+        "rad": "氵(thủy - nước)",
+        "vi": "con sông",
+        "word": "黄河 (sông Hoàng Hà)"
+      },
+      {
+        "ch": "哥",
+        "py": "gē",
+        "hv": "ca",
+        "rad": "可+可 (chồng 2 chữ khả)",
+        "vi": "anh trai",
+        "word": "哥哥 (anh trai)"
+      },
+      {
+        "ch": "歌",
+        "py": "gē",
+        "hv": "ca",
+        "rad": "欠 (khiếm - há miệng hát)",
+        "vi": "bài hát, ca hát",
+        "word": "唱歌 (hát)"
+      },
+      {
+        "ch": "棵",
+        "py": "kē",
+        "hv": "khỏa",
+        "rad": "木+果 (liên hệ 课/颗)",
+        "vi": "lượng từ cho cây cối",
+        "word": "一棵树 (một cái cây)"
+      }
+    ]
+  },
+  {
+    "id": "fam-guo",
+    "root": "果",
+    "rootPinyin": "guǒ",
+    "rootHanViet": "quả",
+    "rootMeaning": "trái cây trên cây (田 trên 木), kết quả",
+    "tip": "Nhầm 课 - 棵 - 颗 là lỗi kinh điển của HSK 3–4! Nhìn bộ thủ là phân biệt tức khắc:",
+    "members": [
+      {
+        "ch": "课",
+        "py": "kè",
+        "hv": "khóa",
+        "rad": "讠(ngôn - lời giảng)",
+        "vi": "bài học, tiết học",
+        "word": "上课 (lên lớp), 课文 (bài khóa)"
+      },
+      {
+        "ch": "棵",
+        "py": "kē",
+        "hv": "khỏa",
+        "rad": "木 (mộc - gỗ cây)",
+        "vi": "lượng từ cho cái cây",
+        "word": "一棵大树 (một cây cổ thụ)"
+      },
+      {
+        "ch": "颗",
+        "py": "kē",
+        "hv": "khỏa",
+        "rad": "页 (hiệt - cái đầu tròn)",
+        "vi": "lượng từ cho hạt nhỏ, ngôi sao",
+        "word": "一颗星 (một ngôi sao)"
+      }
+    ]
+  },
+  {
+    "id": "fam-si",
+    "root": "寺",
+    "rootPinyin": "sì",
+    "rootHanViet": "tự",
+    "rootMeaning": "ngôi chùa, nơi chốn có quy củ",
+    "tip": "Gốc 寺 tạo ra 4 chữ cực hay gặp trong HSK 2–5:",
+    "members": [
+      {
+        "ch": "时",
+        "py": "shí",
+        "hv": "thời",
+        "rad": "日 (nhật - mặt trời)",
+        "vi": "thời gian, giờ",
+        "word": "时间 (thời gian)"
+      },
+      {
+        "ch": "等",
+        "py": "děng",
+        "hv": "đẳng",
+        "rad": "⺮(trúc - thẻ tre)",
+        "vi": "đợi chờ, cấp bậc",
+        "word": "等一下 (đợi một lát)"
+      },
+      {
+        "ch": "持",
+        "py": "chí",
+        "hv": "trì",
+        "rad": "扌(thủ - tay giữ)",
+        "vi": "nắm giữ, duy trì",
+        "word": "坚持 (kiên trì), 支持 (ủng hộ)"
+      },
+      {
+        "ch": "特",
+        "py": "tè",
+        "hv": "đặc",
+        "rad": "牜(ngưu - con trâu)",
+        "vi": "đặc biệt",
+        "word": "特别 (đặc biệt), 特点 (đặc điểm)"
+      }
+    ]
+  }
+]
