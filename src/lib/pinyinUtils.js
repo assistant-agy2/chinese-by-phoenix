@@ -138,22 +138,27 @@ const normViText = (s = '') =>
     .trim();
 
 /**
- * Smart Vietnamese meaning matcher (accepts any synonym split by comma/slash, or unaccented Vietnamese!)
+ * Smart Vietnamese meaning matcher:
+ *  - Accepts any single synonym OR multiple synonyms in ANY order (e.g. "Quá, lắm" vs "lắm, quá, rất")!
+ *  - Supports unaccented Vietnamese ('nearly').
  * Returns: 'empty' | 'correct' | 'nearly' | 'wrong'
  */
 export function compareMeaningAnswer(input = '', meaning = '') {
   const a = normViText(input);
   if (!a) return 'empty';
-  const alts = [
-    normViText(meaning),
-    ...meaning
+
+  const splitParts = (str = '') =>
+    str
       .replace(/\(.*?\)/g, '')
-      .split(/[,;/]|\bhoặc\b/)
-      .map(normViText),
-  ].filter(Boolean);
+      .split(/[,;/·]|\bhoặc\b|\bvà\b/i)
+      .map(normViText)
+      .filter(Boolean);
+
+  const alts = Array.from(new Set([normViText(meaning), ...splitParts(meaning)].filter(Boolean)));
+  const userParts = splitParts(input);
 
   const matchOne = (x, alt) => {
-    if (!alt) return false;
+    if (!x || !alt) return false;
     if (x === alt) return true;
     const X = ` ${x} `;
     const A = ` ${alt} `;
@@ -162,8 +167,19 @@ export function compareMeaningAnswer(input = '', meaning = '') {
     return false;
   };
 
-  if (alts.some((alt) => matchOne(a, alt))) return 'correct';
-  if (alts.some((alt) => matchOne(stripViDiacritics(a), stripViDiacritics(alt)))) return 'nearly';
+  const checkAllParts = (useStrip) => {
+    const targetList = useStrip ? alts.map(stripViDiacritics) : alts;
+    const whole = useStrip ? stripViDiacritics(a) : a;
+    if (targetList.some((alt) => matchOne(whole, alt))) return true;
+    if (userParts.length >= 2) {
+      const parts = useStrip ? userParts.map(stripViDiacritics) : userParts;
+      return parts.every((pt) => targetList.some((alt) => matchOne(pt, alt)));
+    }
+    return false;
+  };
+
+  if (checkAllParts(false)) return 'correct';
+  if (checkAllParts(true)) return 'nearly';
   return 'wrong';
 }
 

@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   createVoiceRecorder,
   playCompareSequence,
@@ -1373,12 +1374,13 @@ export default function ListenSpeakTab({
         </div>
       )}
 
-      {/* Clean Full-Width "Chọn bài" Modal — Zero clipped titles on Mobile! */}
-      {lessonModalOpen && (
-        <div
-          onClick={() => setLessonModalOpen(false)}
-          className="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4"
-        >
+      {/* Clean Full-Width "Chọn bài" Modal — Portaled to body so always viewport-centered! */}
+      {lessonModalOpen &&
+        createPortal(
+          <div
+            onClick={() => setLessonModalOpen(false)}
+            className="fixed inset-0 z-[70] bg-slate-950/75 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4"
+          >
           <div
             onClick={(e) => e.stopPropagation()}
             className={cx(
@@ -1451,7 +1453,8 @@ export default function ListenSpeakTab({
               )}
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </div>
   );
