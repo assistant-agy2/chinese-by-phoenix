@@ -1,0 +1,101 @@
+[
+  {
+    "id": "hsk6-001",
+    "hsk": 6,
+    "hanzi": "潜移默化",
+    "pinyin": "qiányí-mòhuà",
+    "hanViet": "tiềm di mặc hóa",
+    "meaning": "mưa dầm thấm lâu, thay đổi ngầm",
+    "topic": "Thành ngữ",
+    "collocations": [
+      "潜移默化的影响 (ảnh hưởng thấm dần)"
+    ],
+    "example": "家庭环境对孩子有着潜移默化的影响。",
+    "examplePinyin": "Jiātíng huánjìng duì háizi yǒuzhe qiányí-mòhuà de yǐngxiǎng.",
+    "exampleMeaning": "Môi trường gia đình có sức ảnh hưởng mưa dầm thấm lâu đối với trẻ.",
+    "mnemonic": "Lặn ngầm dưới nước (潜) dịch chuyển (移) âm thầm (默) chuyển hóa (化)."
+  },
+  {
+    "id": "hsk6-002",
+    "hsk": 6,
+    "hanzi": "举一反三",
+    "pinyin": "jǔyī-fǎnsān",
+    "hanViet": "cử nhất phản tam",
+    "meaning": "học một hiểu mười, suy rộng ra",
+    "topic": "Học tập",
+    "collocations": [
+      "学会举一反三 (biết học một suy ba)"
+    ],
+    "example": "学偏旁部首能帮我们做到举一反三。",
+    "examplePinyin": "Xué piānpáng bùshǒu néng bāng wǒmen zuòdào jǔyī-fǎnsān.",
+    "exampleMeaning": "Học bộ thủ giúp chúng ta đạt tới mức học một biết ba.",
+    "mnemonic": "Nêu ra 1 góc (举一) mà suy ngược ra được 3 góc còn lại (反三)."
+  },
+  {
+    "id": "hsk6-003",
+    "hsk": 6,
+    "hanzi": "权衡",
+    "pinyin": "quánhéng",
+    "hanViet": "quyền hành",
+    "meaning": "cân nhắc thiệt hơn",
+    "topic": "Tư duy",
+    "collocations": [
+      "权衡利弊 (cân nhắc lợi hại)",
+      "再三权衡 (cân nhắc kỹ lưỡng)"
+    ],
+    "example": "做重大决定前必须仔细权衡利弊。",
+    "examplePinyin": "Zuò zhòngdà juédìng qián bìxū zǐxì quánhéng lìbì.",
+    "exampleMeaning": "Trước khi đưa ra quyết định lớn phải cân nhắc kỹ lợi hại.",
+    "mnemonic": "Quả cân (权) và đòn cân (衡) đặt lên bàn cân so sánh."
+  },
+  {
+    "id": "hsk6-004",
+    "hsk": 6,
+    "hanzi": "协调",
+    "pinyin": "xiétiáo",
+    "hanViet": "hiệp điều",
+    "meaning": "điều phối, phối hợp hài hòa",
+    "topic": "Quản lý",
+    "collocations": [
+      "协调各方 (điều phối các bên)",
+      "动作协调 (động tác nhịp nhàng)"
+    ],
+    "example": "项目经理需要协调不同部门的进度。",
+    "examplePinyin": "Xiàngmù jīnglǐ xūyào xiétiáo bùtóng bùmén de jìndù.",
+    "exampleMeaning": "Quản lý dự án cần điều phối tiến độ của các phòng ban khác nhau.",
+    "mnemonic": "Chung sức đồng lòng (十+办 = 协) và dùng lời điều chỉnh hài hòa (讠+周 = 调)."
+  },
+  {
+    "id": "hsk6-005",
+    "hsk": 6,
+    "hanzi": "脚踏实地",
+    "pinyin": "jiǎotà-shídì",
+    "hanViet": "cước đạp thực địa",
+    "meaning": "vững vàng thực tế, làm từng bước chắc chắn",
+    "topic": "Thành ngữ",
+    "collocations": [
+      "脚踏实地地努力 (nỗ lực thực chất từng bước)"
+    ],
+    "example": "学习语言没有捷径，唯有脚踏实地。",
+    "examplePinyin": "Xuéxí yǔyán méiyǒu jiéjìng, wéiyǒu jiǎotà-shídì.",
+    "exampleMeaning": "Học ngôn ngữ không có đường tắt, chỉ có bước đi vững chắc thực tế.",
+    "mnemonic": "Bàn chân (脚) giẫm vững (踏) trên mặt đất thật (实地)."
+  },
+  {
+    "id": "hsk6-006",
+    "hsk": 6,
+    "hanzi": "敏锐",
+    "pinyin": "mǐnruì",
+    "hanViet": "mẫn nhuệ",
+    "meaning": "nhạy bén, sắc sảo",
+    "topic": "Năng lực",
+    "collocations": [
+      "目光敏锐 (ánh mắt sắc bén)",
+      "敏锐的洞察力 (sự thấu suốt nhạy bén)"
+    ],
+    "example": "优秀的记者通常具有敏锐的观察力。",
+    "examplePinyin": "Yōuxiù de jìzhě tōngcháng jùyǒu mǐnruì de guānchálì.",
+    "exampleMeaning": "Nhà báo xuất sắc thường có khả năng quan sát nhạy bén.",
+    "mnemonic": "Nhanh nhẹn từng khắc (敏) và sắc bén như mũi kim loại (钅-> 锐)."
+  }
+]

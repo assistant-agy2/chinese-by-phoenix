@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="phoenixGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="55%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#phoenixGrad)" />
+  <circle cx="400" cy="112" r="24" fill="#fbbf24" opacity="0.92" />
+  <text
+    x="256"
+    y="335"
+    text-anchor="middle"
+    font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif"
+    font-size="252"
+    font-weight="700"
+    fill="#ffffff"
+  >汉</text>
+</svg>

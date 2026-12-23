@@ -1,0 +1,215 @@
+[
+  {
+    "id": "tp-travel",
+    "title": "Di chuyển & Du lịch",
+    "icon": "fa-plane-departure",
+    "color": "from-sky-500 to-indigo-600",
+    "hskRange": "HSK 1–4",
+    "summary": "Hỏi đường, gọi xe công nghệ, đi tàu cao tốc và nhận phòng khách sạn.",
+    "situations": [
+      {
+        "id": "tp-travel-1",
+        "hsk": 1,
+        "title": "Hỏi đường đi ga tàu điện ngầm",
+        "sentences": [
+          { "id": "s1", "speaker": "M", "hanzi": "请问，地铁站在哪儿？", "pinyin": "Qǐngwèn, dìtiězhàn zài nǎr?", "vi": "Xin hỏi, ga tàu điện ngầm ở đâu vậy ạ?" },
+          { "id": "s2", "speaker": "F", "hanzi": "一直往前走，就在前面。", "pinyin": "Yìzhí wǎng qián zǒu, jiù zài qiánmiàn.", "vi": "Đi thẳng về phía trước, ở ngay đằng trước thôi." },
+          { "id": "s3", "speaker": "M", "hanzi": "走路大概需要几分钟？", "pinyin": "Zǒulù dàgài xūyào jǐ fēnzhōng?", "vi": "Đi bộ khoảng mấy phút thì tới nơi?" },
+          { "id": "s4", "speaker": "F", "hanzi": "很近，五分钟就到了。", "pinyin": "Hěn jìn, wǔ fēnzhōng jiù dào le.", "vi": "Gần lắm, năm phút là tới nơi rồi." }
+        ]
+      },
+      {
+        "id": "tp-travel-2",
+        "hsk": 2,
+        "title": "Gọi xe taxi ra sân bay",
+        "sentences": [
+          { "id": "s1", "speaker": "F", "hanzi": "师傅，我要去首都机场。", "pinyin": "Shīfu, wǒ yào qù Shǒudū Jīchǎng.", "vi": "Bác tài ơi, tôi muốn đi sân bay Thủ Đô." },
+          { "id": "s2", "speaker": "M", "hanzi": "好的，您是几点的飞机？", "pinyin": "Hǎo de, nín shì jǐ diǎn de fēijī?", "vi": "Vâng, chuyến bay của chị lúc mấy giờ?" },
+          { "id": "s3", "speaker": "F", "hanzi": "下午三点半，现在路上堵车吗？", "pinyin": "Xiàwǔ sān diǎn bàn, xiànzài lùshang dǔchē ma?", "vi": "3 rưỡi chiều, bây giờ trên đường có tắc đường không?" },
+          { "id": "s4", "speaker": "M", "hanzi": "放心吧，走高速四十分钟能到。", "pinyin": "Fàngxīn ba, zǒu gāosù sìshí fēnzhōng néng dào.", "vi": "Yên tâm nhé, đi cao tốc bốn mươi phút là tới được." }
+        ]
+      },
+      {
+        "id": "tp-travel-3",
+        "hsk": 3,
+        "title": "Nhận phòng khách sạn & hỏi Wi-Fi",
+        "sentences": [
+          { "id": "s1", "speaker": "M", "hanzi": "你好，我已经在网上预订了房间。", "pinyin": "Nǐ hǎo, wǒ yǐjīng zài wǎngshang yùdìng le fángjiān.", "vi": "Xin chào, tôi đã đặt phòng trước trên mạng rồi." },
+          { "id": "s2", "speaker": "F", "hanzi": "请给我看一下您的护照。", "pinyin": "Qǐng gěi wǒ kàn yíxià nín de hùzhào.", "vi": "Xin cho tôi xem hộ chiếu của anh một chút." },
+          { "id": "s3", "speaker": "M", "hanzi": "给你。请问早餐是几点到几点？", "pinyin": "Gěi nǐ. Qǐngwèn zǎocān shì jǐ diǎn dào jǐ diǎn?", "vi": "Gửi bạn. Cho hỏi bữa sáng từ mấy giờ đến mấy giờ?" },
+          { "id": "s4", "speaker": "F", "hanzi": "早上七点到十点，房卡和无线网密码在这儿。", "pinyin": "Zǎoshang qī diǎn dào shí diǎn, fángkǎ hé wúxiànwǎng mìmǎ zài zhèr.", "vi": "Từ 7 giờ đến 10 giờ sáng, thẻ phòng và mật khẩu Wi-Fi ở đây ạ." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tp-food-shop",
+    "title": "Ăn uống & Mua sắm",
+    "icon": "fa-utensils",
+    "color": "from-amber-500 to-orange-600",
+    "hskRange": "HSK 1–4",
+    "summary": "Gọi món nhà hàng, chọn độ ngọt trà sữa, thử quần áo và thanh toán di động.",
+    "situations": [
+      {
+        "id": "tp-food-1",
+        "hsk": 1,
+        "title": "Gọi trà sữa chọn đá và đường",
+        "sentences": [
+          { "id": "s1", "speaker": "F", "hanzi": "你好，我要一杯珍珠奶茶。", "pinyin": "Nǐ hǎo, wǒ yào yì bēi zhēnzhū nǎichá.", "vi": "Xin chào, cho tôi một ly trà sữa trân châu." },
+          { "id": "s2", "speaker": "M", "hanzi": "请问要热的还是冰的？", "pinyin": "Qǐngwèn yào rè de háishi bīng de?", "vi": "Xin hỏi bạn dùng nóng hay đá ạ?" },
+          { "id": "s3", "speaker": "F", "hanzi": "少冰，半糖，打包带走。", "pinyin": "Shǎo bīng, bàn táng, dǎbāo dàizǒu.", "vi": "Ít đá, nửa đường, đóng gói mang đi nhé." },
+          { "id": "s4", "speaker": "M", "hanzi": "好的，一共十六块，请扫这儿。", "pinyin": "Hǎo de, yígòng shíliù kuài, qǐng sǎo zhèr.", "vi": "Vâng, tổng cộng 16 tệ, mời quét mã ở đây ạ." }
+        ]
+      },
+      {
+        "id": "tp-food-2",
+        "hsk": 2,
+        "title": "Gọi món tại quán ăn địa phương",
+        "sentences": [
+          { "id": "s1", "speaker": "M", "hanzi": "服务员，这家店有什么特色菜？", "pinyin": "Fúwùyuán, zhè jiā diàn yǒu shénme tèsècài?", "vi": "Phục vụ ơi, quán mình có món đặc sản gì vậy?" },
+          { "id": "s2", "speaker": "F", "hanzi": "我们的烤鸭和酸菜鱼非常受欢迎。", "pinyin": "Wǒmen de kǎoyā hé suāncàiyú fēicháng shòu huānyíng.", "vi": "Vịt quay và cá nấu dưa chua của quán rất được ưa chuộng ạ." },
+          { "id": "s3", "speaker": "M", "hanzi": "那就来一份酸菜鱼，不要太辣。", "pinyin": "Nà jiù lái yí fèn suāncàiyú, búyào tài là.", "vi": "Vậy cho một phần cá dưa chua, đừng làm cay quá nhé." },
+          { "id": "s4", "speaker": "F", "hanzi": "没问题，请稍等十分钟。", "pinyin": "Méi wèntí, qǐng shāoděng shí fēnzhōng.", "vi": "Không vấn đề gì, xin vui lòng đợi mười phút ạ." }
+        ]
+      },
+      {
+        "id": "tp-food-3",
+        "hsk": 3,
+        "title": "Thử cỡ áo và hỏi giảm giá",
+        "sentences": [
+          { "id": "s1", "speaker": "F", "hanzi": "这件外套我可以试穿一下吗？", "pinyin": "Zhè jiàn wàitào wǒ kěyǐ shìchuān yíxià ma?", "vi": "Chiếc áo khoác này tôi có thể mặc thử một chút không?" },
+          { "id": "s2", "speaker": "M", "hanzi": "可以，试衣间在右手边。", "pinyin": "Kěyǐ, shìyījiān zài yòushǒubiān.", "vi": "Được chứ, phòng thử đồ ở phía bên tay phải." },
+          { "id": "s3", "speaker": "F", "hanzi": "这件有点儿小，有大一号的吗？", "pinyin": "Zhè jiàn yǒudiǎnr xiǎo, yǒu dà yí hào de ma?", "vi": "Chiếc này hơi chật một chút, có cỡ lớn hơn một số không?" },
+          { "id": "s4", "speaker": "M", "hanzi": "有，今天买两件还可以打八折。", "pinyin": "Yǒu, jīntiān mǎi liǎng jiàn hái kěyǐ dǎ bā zhé.", "vi": "Có ạ, hôm nay mua hai chiếc còn được giảm 20% (tính 8 phần)." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tp-home-life",
+    "title": "Nhà ở & Sinh hoạt",
+    "icon": "fa-house-chimney-user",
+    "color": "from-emerald-500 to-teal-600",
+    "hskRange": "HSK 2–4",
+    "summary": "Nhận hàng chuyển phát nhanh, gọi thợ sửa chữa và trao đổi thuê phòng.",
+    "situations": [
+      {
+        "id": "tp-home-1",
+        "hsk": 2,
+        "title": "Nhận bưu kiện chuyển phát nhanh",
+        "sentences": [
+          { "id": "s1", "speaker": "M", "hanzi": "喂，你好，有你的快递，现在在家吗？", "pinyin": "Wèi, nǐ hǎo, yǒu nǐ de kuàidì, xiànzài zài jiā ma?", "vi": "Alo xin chào, có bưu kiện của bạn đây, giờ bạn có ở nhà không?" },
+          { "id": "s2", "speaker": "F", "hanzi": "我还在上班，麻烦放在门口的快递柜吧。", "pinyin": "Wǒ hái zài shàngbān, máfan fàng zài ménkǒu de kuàidìguì ba.", "vi": "Tôi vẫn đang đi làm, phiền anh để ở tủ nhận hàng ngoài cổng nhé." },
+          { "id": "s3", "speaker": "M", "hanzi": "好的，取件码待会儿发到你手机上。", "pinyin": "Hǎo de, qǔjiànmǎ dāihuǐr fā dào nǐ shǒujī shang.", "vi": "Ok, mã lấy hàng lát nữa sẽ gửi vào điện thoại của bạn." },
+          { "id": "s4", "speaker": "F", "hanzi": "太感谢了，辛苦你了！", "pinyin": "Tài gǎnxiè le, xīnkǔ nǐ le!", "vi": "Cảm ơn nhiều lắm, vất vả cho anh rồi!" }
+        ]
+      },
+      {
+        "id": "tp-home-2",
+        "hsk": 3,
+        "title": "Báo ban quản lý sửa điều hòa",
+        "sentences": [
+          { "id": "s1", "speaker": "F", "hanzi": "你好，我房间的空调突然不制冷了。", "pinyin": "Nǐ hǎo, wǒ fángjiān de kōngtiáo tūrán bú zhìlěng le.", "vi": "Chào anh, điều hòa phòng tôi tự dưng không làm mát nữa." },
+          { "id": "s2", "speaker": "M", "hanzi": "请问您住在几号楼几零几？", "pinyin": "Qǐngwèn nín zhù zài jǐ hào lóu jǐ líng jǐ?", "vi": "Xin hỏi chị ở tòa số mấy, phòng bao nhiêu?" },
+          { "id": "s3", "speaker": "F", "hanzi": "三号楼五零二，今天下午有人能来看一下吗？", "pinyin": "Sān hào lóu wǔ líng èr, jīntiān xiàwǔ yǒu rén néng lái kàn yíxià ma?", "vi": "Tòa số 3 phòng 502, chiều nay có ai qua kiểm tra giúp được không?" },
+          { "id": "s4", "speaker": "M", "hanzi": "下午两点维修师傅过去帮您检查。", "pinyin": "Xiàwǔ liǎng diǎn wéixiū shīfu guòqù bāng nín jiǎnchá.", "vi": "2 giờ chiều thợ sửa chữa sẽ qua kiểm tra giúp chị nhé." }
+        ]
+      },
+      {
+        "id": "tp-home-3",
+        "hsk": 4,
+        "title": "Xem nhà và hỏi chi phí thuê phòng",
+        "sentences": [
+          { "id": "s1", "speaker": "M", "hanzi": "这套房子采光很好，家具也都是新的。", "pinyin": "Zhè tào fángzi cǎiguāng hěn hǎo, jiājù yě dōu shì xīn de.", "vi": "Căn hộ này đón nắng rất tốt, nội thất cũng đều là đồ mới." },
+          { "id": "s2", "speaker": "F", "hanzi": "每个月房租多少钱？包物业费吗？", "pinyin": "Měi ge yuè fángzū duōshao qián? Bāo wùyèfèi ma?", "vi": "Tiền thuê mỗi tháng bao nhiêu? Có bao gồm phí quản lý không?" },
+          { "id": "s3", "speaker": "M", "hanzi": "月租三千五，包含物业费，水电费按实际用度算。", "pinyin": "Yuèzū sānqiān wǔ, bāohán wùyèfèi, shuǐdiànfèi àn shíjì yòngdù suàn.", "vi": "Thuê tháng 3.500 tệ đã gồm phí quản lý, điện nước tính theo số dùng thực tế." },
+          { "id": "s4", "speaker": "F", "hanzi": "离地铁站近，挺方便的，那我们签一年合同吧。", "pinyin": "Lí dìtiězhàn jìn, tǐng fāngbiàn de, nà wǒmen qiān yì nián hétong ba.", "vi": "Gần ga tàu điện khá tiện, vậy chúng ta ký hợp đồng một năm nhé." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tp-health-finance",
+    "title": "Sức khỏe & Tài chính",
+    "icon": "fa-heart-pulse",
+    "color": "from-rose-500 to-pink-600",
+    "hskRange": "HSK 2–5",
+    "summary": "Mua thuốc cảm cúm, khám bác sĩ, mở tài khoản ngân hàng và đổi tiền.",
+    "situations": [
+      {
+        "id": "tp-health-1",
+        "hsk": 2,
+        "title": "Mua thuốc đau họng ở hiệu thuốc",
+        "sentences": [
+          { "id": "s1", "speaker": "M", "hanzi": "你好，我昨天开始嗓子疼，还有点儿咳嗽。", "pinyin": "Nǐ hǎo, wǒ zuótiān kāishǐ sǎngzi téng, hái yǒudiǎnr késou.", "vi": "Chào bạn, từ hôm qua tôi bắt đầu đau họng và hơi ho một chút." },
+          { "id": "s2", "speaker": "F", "hanzi": "发烧吗？有没有测过体温？", "pinyin": "Fāshāo ma? Yǒu méiyǒu cèguo tǐwēn?", "vi": "Có sốt không? Bạn đã đo nhiệt độ cơ thể chưa?" },
+          { "id": "s3", "speaker": "M", "hanzi": "不发烧，就是吹冷风感冒了。", "pinyin": "Bù fāshāo, jiùshì chuī lěngfēng gǎnmào le.", "vi": "Không sốt, chỉ là trúng gió lạnh nên bị cảm thôi." },
+          { "id": "s4", "speaker": "F", "hanzi": "这种药一天三次，饭后用温水吃，多休息。", "pinyin": "Zhè zhǒng yào yì tiān sān cì, fànhòu yòng wēnshuǐ chī, duō xiūxi.", "vi": "Thuốc này ngày uống ba lần với nước ấm sau bữa ăn, nghỉ ngơi nhiều nhé." }
+        ]
+      },
+      {
+        "id": "tp-health-2",
+        "hsk": 3,
+        "title": "Đổi ngoại tệ và mở thẻ ngân hàng",
+        "sentences": [
+          { "id": "s1", "speaker": "F", "hanzi": "你好，我想办一张储蓄卡，顺便开通手机银行。", "pinyin": "Nǐ hǎo, wǒ xiǎng bàn yì zhāng chǔxùkǎ, shùnbiàn kāitōng shǒujī yínháng.", "vi": "Xin chào, tôi muốn mở một thẻ ghi nợ và tiện đăng ký ngân hàng di động." },
+          { "id": "s2", "speaker": "M", "hanzi": "好的，请先取号，填一下这张申请表。", "pinyin": "Hǎo de, qǐng xiān qǔ hào, tián yíxià zhè zhāng shēnqǐngbiǎo.", "vi": "Vâng, mời chị lấy số trước và điền vào tờ đơn đăng ký này." },
+          { "id": "s3", "speaker": "F", "hanzi": "绑定微信和支付宝需要手续费吗？", "pinyin": "Bǎngdìng Wēixìn hé Zhīfùbǎo xūyào shǒuxùfèi ma?", "vi": "Liên kết với WeChat và Alipay có mất phí thủ tục không?" },
+          { "id": "s4", "speaker": "M", "hanzi": "完全免费，转账也很快到账。", "pinyin": "Wánquán miǎnfèi, zhuǎnzhàng yě hěn kuài dàozhàng.", "vi": "Hoàn toàn miễn phí, chuyển khoản cũng nhận được tiền rất nhanh." }
+        ]
+      },
+      {
+        "id": "tp-health-3",
+        "hsk": 4,
+        "title": "Lập kế hoạch tiết kiệm chi tiêu",
+        "sentences": [
+          { "id": "s1", "speaker": "M", "hanzi": "这个月我花钱太多了，得开始记账才行。", "pinyin": "Zhège yuè wǒ huāqián tài duō le, děi kāishǐ jìzhàng cái xíng.", "vi": "Tháng này tôi tiêu nhiều tiền quá, phải bắt đầu ghi chép chi tiêu mới được." },
+          { "id": "s2", "speaker": "F", "hanzi": "我每个月发工资后都会先存起来三分之一。", "pinyin": "Wǒ měi ge yuè fā gōngzī hòu dōu huì xiān cún qǐlái sān fēn zhī yī.", "vi": "Mỗi tháng sau khi nhận lương tôi đều gửi tiết kiệm trước một phần ba." },
+          { "id": "s3", "speaker": "M", "hanzi": "这个习惯真不错，平时少点外卖也能省不少钱。", "pinyin": "Zhège xíguàn zhēn búcuò, píngshí shǎo diǎn wàimài yě néng shěng bùshǎo qián.", "vi": "Thói quen này hay thật, ngày thường bớt gọi đồ ăn ngoài cũng tiết kiệm được khối tiền." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tp-social",
+    "title": "Giao tiếp & Xã hội",
+    "icon": "fa-comments",
+    "color": "from-violet-500 to-purple-600",
+    "hskRange": "HSK 1–5",
+    "summary": "Làm quen bạn mới, kết bạn WeChat, trao đổi công việc và từ chối khéo léo.",
+    "situations": [
+      {
+        "id": "tp-social-1",
+        "hsk": 1,
+        "title": "Làm quen bạn mới và kết bạn WeChat",
+        "sentences": [
+          { "id": "s1", "speaker": "F", "hanzi": "你好，认识你很高兴，我叫小林。", "pinyin": "Nǐ hǎo, rènshi nǐ hěn gāoxìng, wǒ jiào Xiǎolín.", "vi": "Xin chào, rất vui được làm quen với bạn, mình tên là Tiểu Lâm." },
+          { "id": "s2", "speaker": "M", "hanzi": "我也很高兴，我们加个微信吧！", "pinyin": "Wǒ yě hěn gāoxìng, wǒmen jiā ge Wēixìn ba!", "vi": "Mình cũng rất vui, chúng ta kết bạn WeChat nhé!" },
+          { "id": "s3", "speaker": "F", "hanzi": "好啊，你扫我还是我扫你？", "pinyin": "Hǎo a, nǐ sǎo wǒ háishi wǒ sǎo nǐ?", "vi": "Được chứ, bạn quét mã mình hay mình quét mã bạn?" },
+          { "id": "s4", "speaker": "M", "hanzi": "我扫你吧，以后常联系！", "pinyin": "Wǒ sǎo nǐ ba, yǐhòu cháng liánxì!", "vi": "Để mình quét mã bạn nhé, sau này thường xuyên liên lạc nha!" }
+        ]
+      },
+      {
+        "id": "tp-social-2",
+        "hsk": 3,
+        "title": "Từ chối khéo lời mời và hẹn dịp khác",
+        "sentences": [
+          { "id": "s1", "speaker": "M", "hanzi": "周末我们打算去爬山，你要不要一起去？", "pinyin": "Zhōumò wǒmen dǎsuàn qù páshān, nǐ yào bú yào yìqǐ qù?", "vi": "Cuối tuần bọn mình định đi leo núi, bạn có muốn đi cùng không?" },
+          { "id": "s2", "speaker": "F", "hanzi": "真不好意思，这周六我得加班写报告。", "pinyin": "Zhēn bù hǎoyìsi, zhè zhōuliù wǒ děi jiābān xiě bàogào.", "vi": "Ngại quá, thứ Bảy tuần này mình phải tăng ca viết báo cáo mất rồi." },
+          { "id": "s3", "speaker": "M", "hanzi": "没关系，工作要紧，那下次再约。", "pinyin": "Méi guānxi, gōngzuò yàojǐn, nà xià cì zài yuē.", "vi": "Không sao đâu, công việc quan trọng hơn, vậy hẹn lần sau nhé." },
+          { "id": "s4", "speaker": "F", "hanzi": "一定，下次我请大家喝咖啡！", "pinyin": "Yídìng, xià cì wǒ qǐng dàjiā hē kāfēi!", "vi": "Nhất định rồi, lần sau mình mời mọi người uống cà phê nhé!" }
+        ]
+      },
+      {
+        "id": "tp-social-3",
+        "hsk": 4,
+        "title": "Trao đổi tiến độ dự án ở công sở",
+        "sentences": [
+          { "id": "s1", "speaker": "F", "hanzi": "这份方案我已经修改好了，发到你邮箱了。", "pinyin": "Zhè fèn fāng'àn wǒ yǐjīng xiūgǎi hǎo le, fā dào nǐ yóuxiāng le.", "vi": "Bản phương án này tôi đã chỉnh sửa xong và gửi vào email của anh rồi." },
+          { "id": "s2", "speaker": "M", "hanzi": "收到，我马上看一下，下午开会我们再讨论细节。", "pinyin": "Shōudào, wǒ mǎshàng kàn yíxià, xiàwǔ kāihuì wǒmen zài tǎolùn xìjié.", "vi": "Đã nhận, tôi xem ngay đây, chiều họp chúng ta sẽ bàn kỹ chi tiết hơn." },
+          { "id": "s3", "speaker": "F", "hanzi": "好的，如果有什么问题随时跟我说。", "pinyin": "Hǎo de, rúguǒ yǒu shénme wèntí suíshí gēn wǒ shuō.", "vi": "Vâng, nếu có vấn đề gì cứ báo tôi bất cứ lúc nào nhé." }
+        ]
+      }
+    ]
+  }
+]

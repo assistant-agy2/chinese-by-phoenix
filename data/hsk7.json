@@ -1,0 +1,83 @@
+[
+  {
+    "id": "hsk7-001",
+    "hsk": 7,
+    "hanzi": "循序渐进",
+    "pinyin": "xúnxù-jiànjìn",
+    "hanViet": "tuần tự tiệm tiến",
+    "meaning": "tiến từng bước theo trình tự",
+    "topic": "Phương pháp",
+    "collocations": [
+      "循序渐进地提高 (nâng cao tuần tự từng bước)"
+    ],
+    "example": "背单词应当遵循循序渐进的原则。",
+    "examplePinyin": "Bèi dāncí yīngdāng zūnxún xúnxù-jiànjìn de yuánzé.",
+    "exampleMeaning": "Học từ vựng nên tuân theo nguyên tắc tiến từng bước tuần tự.",
+    "mnemonic": "Đi theo (循) thứ tự (序) thấm dần như dòng nước (氵-> 渐) tiến lên (进)."
+  },
+  {
+    "id": "hsk7-002",
+    "hsk": 7,
+    "hanzi": "融会贯通",
+    "pinyin": "rónghuì-guàntōng",
+    "hanViet": "dung hội quán thông",
+    "meaning": "dung hợp và thông suốt toàn diện",
+    "topic": "Học thuật",
+    "collocations": [
+      "把知识融会贯通 (thông suốt kiến thức)"
+    ],
+    "example": "把听说读写结合起来才能真正融会贯通。",
+    "examplePinyin": "Bǎ tīng-shuō-dú-xiě jiéhé qǐlái cáinéng zhēnzhèng rónghuì-guàntōng.",
+    "exampleMeaning": "Kết hợp Nghe-Nói-Đọc-Viết mới có thể thực sự thông suốt nhuần nhuyễn.",
+    "mnemonic": "Nấu chảy hội tụ (融会) và xâu chuỗi thông suốt từ đầu đến cuối (贯通)."
+  },
+  {
+    "id": "hsk7-003",
+    "hsk": 7,
+    "hanzi": "前瞻性",
+    "pinyin": "qiánzhānxìng",
+    "hanViet": "tiền chiêm tính",
+    "meaning": "tính tầm nhìn xa, dự báo trước",
+    "topic": "Chiến lược",
+    "collocations": [
+      "具有前瞻性 (có tầm nhìn xa)"
+    ],
+    "example": "这项规划展现了极强的前瞻性。",
+    "examplePinyin": "Zhè xiàng guīhuà zhǎnxiàn le jí qiáng de qiánzhānxìng.",
+    "exampleMeaning": "Bản quy hoạch này thể hiện tầm nhìn xa rất mạnh mẽ.",
+    "mnemonic": "Đưa mắt (目 -> 瞻) nhìn về phía trước (前)."
+  },
+  {
+    "id": "hsk7-004",
+    "hsk": 7,
+    "hanzi": "契机",
+    "pinyin": "qìjī",
+    "hanViet": "khế cơ",
+    "meaning": "cơ duyên, bước ngoặt thuận lợi",
+    "topic": "Kinh tế",
+    "collocations": [
+      "以此为契机 (lấy đây làm bước ngoặt)"
+    ],
+    "example": "这次合作为双方发展提供了重要契机。",
+    "examplePinyin": "Zhè cì hézuò wèi shuāngfāng fāzhǎn tígōng le zhòngyào qìjī.",
+    "exampleMeaning": "Lần hợp tác này mang lại cơ hội bước ngoặt quan trọng cho hai bên.",
+    "mnemonic": "Khớp đúng giao ước (契) vào đúng thời cơ then chốt (机)."
+  },
+  {
+    "id": "hsk7-005",
+    "hsk": 7,
+    "hanzi": "严谨",
+    "pinyin": "yánjǐn",
+    "hanViet": "nghiêm cẩn",
+    "meaning": "chặt chẽ, nghiêm ngặt, cẩn trọng",
+    "topic": "Học thuật",
+    "collocations": [
+      "逻辑严谨 (logic chặt chẽ)",
+      "治学严谨 (nghiên cứu nghiêm túc)"
+    ],
+    "example": "科学研究要求态度极其严谨。",
+    "examplePinyin": "Kēxué yánjiū yāoqiú tàidù jíqí yánjǐn.",
+    "exampleMeaning": "Nghiên cứu khoa học đòi hỏi thái độ vô cùng chặt chẽ nghiêm cẩn.",
+    "mnemonic": "Nghiêm khắc (严) và từng lời nói đều thận trọng (讠-> 谨)."
+  }
+]

@@ -1,0 +1,850 @@
+{
+  "你好": {
+    "hv": "nhĩ hảo",
+    "mn": "Người (亻) bên bạn (尔) kèm nụ cười tốt đẹp của mẹ con (女+子 = 好)."
+  },
+  "谢谢": {
+    "hv": "tạ tạ",
+    "mn": "Lời nói (讠) cúi mình (身) đúng chừng mực từng tấc (寸) để tạ ơn."
+  },
+  "不客气": {
+    "hv": "bất khách khí",
+    "mn": "Chữ 不 đứng trước thanh 4 (kè) biến điệu đọc thành bú."
+  },
+  "学习": {
+    "hv": "học tập",
+    "mn": "Đứa trẻ (子) dưới mái nhà (冖) tập vỗ cánh (习) mỗi ngày."
+  },
+  "老师": {
+    "hv": "lão sư",
+    "mn": "Người lớn tuổi dày kinh nghiệm (老) làm bậc thầy chỉ dạy (师)."
+  },
+  "朋友": {
+    "hv": "bằng hữu",
+    "mn": "Hai vầng trăng (月+月 = 朋) song hành và hai bàn tay nắm lấy nhau (友)."
+  },
+  "休息": {
+    "hv": "hưu tức",
+    "mn": "休 = Người (亻) dựa lưng vào gốc cây (木); 息 = Hơi thở tự mình (自) lắng về tim (心)."
+  },
+  "看书": {
+    "hv": "khán thư",
+    "mn": "看 = Bàn tay (手) che lên trên mắt (目) để nhìn kỹ từng trang sách (书)."
+  },
+  "喝茶": {
+    "hv": "hát trà",
+    "mn": "喝 có bộ khẩu (口 - dùng miệng uống); 茶 có bộ thảo (艹 - cỏ cây) ở trên và mộc (木) ở dưới."
+  },
+  "买东西": {
+    "hv": "mãi đông tây",
+    "mn": "Phân biệt 买 (mua - đầu trơn chưa có hàng) và 卖 (bán - có thêm dấu thập 十 trên đầu)."
+  },
+  "今天": {
+    "hv": "kim thiên",
+    "mn": "今 (kim - hiện tại, không có dấu chấm dưới) + 天 (thiên - bầu trời trên đầu người 大)."
+  },
+  "明天": {
+    "hv": "minh thiên",
+    "mn": "明 = Mặt trời (日) + Mặt trăng (月) chiếu sáng mở ra ngày mai."
+  },
+  "高兴": {
+    "hv": "cao hứng",
+    "mn": "Lầu cao (高) rộn ràng niềm hứng khởi (兴)."
+  },
+  "喜欢": {
+    "hv": "hỷ hoan",
+    "mn": "Tiếng trống vui mừng (喜) kèm nụ cười hân hoan (欢)."
+  },
+  "医院": {
+    "hv": "y viện",
+    "mn": "Hộp đựng dụng cụ chữa bệnh (医) trong khuôn viên tường bao (院)."
+  },
+  "现在": {
+    "hv": "hiện tại",
+    "mn": "Viên ngọc (王) hiện rõ trước mắt (见 = 现) ngay trên mặt đất (土 = 在)."
+  },
+  "打电话": {
+    "hv": "đả điện thoại",
+    "mn": "Dùng tay (扌) bấm (打) truyền lời nói (话) qua dòng điện (电)."
+  },
+  "飞机": {
+    "hv": "phi cơ",
+    "mn": "Đôi cánh bay vút lên trời (飞) của cỗ máy (机)."
+  },
+  "漂亮": {
+    "hv": "phiêu lượng",
+    "mn": "Dòng nước (氵) bồng bềnh (漂) và ánh sáng rực rỡ trên lầu cao (亮)."
+  },
+  "认识": {
+    "hv": "nhận thức",
+    "mn": "Cả hai chữ đều có bộ ngôn (讠): qua trò chuyện mới quen biết nhau."
+  },
+  "准备": {
+    "hv": "chuẩn bị",
+    "mn": "Ngắm chuẩn xác như chim ưng (隹) trên mặt băng (冫) và dự trữ đầy đủ ở ruộng (田 = 备)."
+  },
+  "觉得": {
+    "hv": "giác đắc",
+    "mn": "Mở mắt nhận ra (见 -> 觉) và bước đi thu nhận được (彳 -> 得)."
+  },
+  "意思": {
+    "hv": "ý tứ",
+    "mn": "Âm thanh (音) vang trong tim (心 = 意) và suy ngẫm trong đầu/tim (田+心 = 思)."
+  },
+  "帮忙": {
+    "hv": "bang mang",
+    "mn": "Từ 离合词 (ly hợp): khi thêm tân ngữ phải tách thành 帮我的忙."
+  },
+  "便宜": {
+    "hv": "tiện nghi",
+    "mn": "Lưu ý đa âm: đọc piányí là rẻ, còn đọc fāngbiàn (方便) là thuận tiện!"
+  },
+  "晴天": {
+    "hv": "tình thiên",
+    "mn": "Mặt trời (日) tỏa trên bầu trời xanh (青) -> 晴 (phân biệt với 睛 có bộ Mắt 目)."
+  },
+  "眼睛": {
+    "hv": "nhãn tinh",
+    "mn": "Cả hai chữ đều có bộ Mục (目 - con mắt) đứng bên trái!"
+  },
+  "锻炼": {
+    "hv": "đoàn luyện",
+    "mn": "Rèn kim loại (钅= 锻) và nung lửa (火 = 炼) như rèn sức khỏe."
+  },
+  "旅游": {
+    "hv": "lữ du",
+    "mn": "Đoàn người dưới ngọn cờ (方 -> 旅) bơi lội khám phá khắp dòng sông (氵-> 游)."
+  },
+  "问题": {
+    "hv": "vấn đề",
+    "mn": "Mở miệng (口) ngay trước cửa (门 = 问) để nêu ra đầu đề chính (页 = 题)."
+  },
+  "开始": {
+    "hv": "khai thủy",
+    "mn": "Hai tay mở chốt cửa (开) khởi đầu sự sống mới (女+台 = 始)."
+  },
+  "告诉": {
+    "hv": "cáo tố",
+    "mn": "Dùng lời nói (讠trong 诉) thông báo rõ ràng (告)."
+  },
+  "希望": {
+    "hv": "hy vọng",
+    "mn": "Ngước nhìn vầng trăng (月) từ xa để ước vọng (望)."
+  },
+  "已经": {
+    "hv": "dĩ kinh",
+    "mn": "Lưu ý chữ 已 (dĩ - nét trái nhô lên một nửa), đừng nhầm với 己 (kỷ - hở hoàn toàn)."
+  },
+  "口渴": {
+    "hv": "khẩu khát",
+    "mn": "Mẹo vàng: Khát (渴) thì thiếu nước nên có bộ Thủy (氵); Uống (喝) dùng miệng nên có bộ Khẩu (口)!"
+  },
+  "环境": {
+    "hv": "hoàn cảnh",
+    "mn": "Vòng ngọc bao quanh (王 -> 环) vùng đất biên giới (土+竟 -> 境)."
+  },
+  "习惯": {
+    "hv": "tập quán",
+    "mn": "Tập đi tập lại (习) thành nếp quen trong lòng (忄+贯 = 惯)."
+  },
+  "认真": {
+    "hv": "nhận chân",
+    "mn": "Nhận thức bằng lời (认) và giữ trọn sự chân thật (真)."
+  },
+  "决定": {
+    "hv": "quyết định",
+    "mn": "Dòng nước phá bờ dứt khoát (决) rồi an định dưới mái nhà (宀 -> 定)."
+  },
+  "放心": {
+    "hv": "phóng tâm",
+    "mn": "Buông lỏng (放) nỗi lo trong trái tim (心) xuống."
+  },
+  "着急": {
+    "hv": "trước cấp",
+    "mn": "Lòng (心 dưới chữ 急) nóng như lửa đốt."
+  },
+  "满意": {
+    "hv": "mãn ý",
+    "mn": "Nước đầy tràn (氵-> 满) đúng như ý nguyện trong tim (意)."
+  },
+  "影响": {
+    "hv": "ảnh hưởng",
+    "mn": "Như bóng hình (彡 -> 影) và tiếng vang vọng lại (口+向 -> 响)."
+  },
+  "参加": {
+    "hv": "tham gia",
+    "mn": "Cùng góp mặt (参) thêm sức lực và tiếng nói (力+口 = 加)."
+  },
+  "安排": {
+    "hv": "an bài",
+    "mn": "Giữ yên ổn (安) và dùng tay (扌) xếp đặt ngay hàng thẳng lối (排)."
+  },
+  "经验": {
+    "hv": "kinh nghiệm",
+    "mn": "Sợi tơ dệt dọc (纟-> 经) và con ngựa đã qua thử thách kiểm chứng (马 -> 验)."
+  },
+  "办法": {
+    "hv": "biện pháp",
+    "mn": "Dùng sức lực cùng hai giọt mồ hôi (力 + hai chấm = 办) tìm ra phương pháp (法)."
+  },
+  "坚持": {
+    "hv": "kiên trì",
+    "mn": "Đất cứng vững chãi (土 dưới 坚) và bàn tay nắm giữ không buông (扌+寺 = 持)."
+  },
+  "交流": {
+    "hv": "giao lưu",
+    "mn": "Đan xen qua lại (交) trôi chảy như dòng nước (氵-> 流)."
+  },
+  "积累": {
+    "hv": "tích lũy",
+    "mn": "Gom từng bó lúa (禾 -> 积) và cuộn từng sợi tơ (糸 -> 累)."
+  },
+  "责任": {
+    "hv": "trách nhiệm",
+    "mn": "Món nợ quý giá (贝 dưới 责) mà con người (亻) gánh vác (任)."
+  },
+  "顺便": {
+    "hv": "thuận tiện",
+    "mn": "Thuận theo dòng chảy (川 -> 顺) một cách tiện lợi (便)."
+  },
+  "误会": {
+    "hv": "ngộ hội",
+    "mn": "Lời nói (讠) sai lệch (吴 -> 误) trong lúc tiếp nhận ý hiểu (会)."
+  },
+  "鼓励": {
+    "hv": "cổ lệ",
+    "mn": "Đánh trống (鼓) cổ vũ và tiếp thêm sức mạnh (力 trong 励)."
+  },
+  "耐心": {
+    "hv": "nại tâm",
+    "mn": "Bền bỉ chịu đựng từng tấc (寸 -> 耐) từ trong tâm (心)."
+  },
+  "质量": {
+    "hv": "chất lượng",
+    "mn": "Giá trị cốt lõi (贝 trong 质) đem đặt lên bàn cân đo đếm (量)."
+  },
+  "适应": {
+    "hv": "thích ứng",
+    "mn": "Bước đi (辶 -> 适) ứng biến phù hợp dưới mái nhà mới (广 -> 应)."
+  },
+  "效率": {
+    "hv": "hiệu suất",
+    "mn": "Sức tác động (攵 -> 效) đạt tỷ lệ cao nhất (率)."
+  },
+  "把握": {
+    "hv": "bả ác",
+    "mn": "Cả hai chữ đều có bộ Thủ (扌): đưa tay nắm chặt lấy cơ hội."
+  },
+  "细节": {
+    "hv": "tế tiết",
+    "mn": "Sợi tơ mảnh (纟-> 细) và từng đốt tre nhỏ (艹/⺮ -> 节)."
+  },
+  "犹豫": {
+    "hv": "do dự",
+    "mn": "Con khỉ (犭-> 犹) ngó trước ngó sau và con voi (象 -> 豫) bước đi ngập ngừng."
+  },
+  "沟通": {
+    "hv": "câu thông",
+    "mn": "Khơi dòng mương nước (氵-> 沟) để đường đi thông suốt (辶 -> 通)."
+  },
+  "独立": {
+    "hv": "độc lập",
+    "mn": "Một mình (独) đứng vững trên đôi chân (立)."
+  },
+  "承担": {
+    "hv": "thừa đam",
+    "mn": "Hai tay nâng đỡ (承) và đôi vai gánh vác (扌+旦 = 担)."
+  },
+  "趋势": {
+    "hv": "xu thế",
+    "mn": "Bước chạy tiến tới (走 -> 趋) tạo thành thế lực mạnh mẽ (力 -> 势)."
+  },
+  "潜移默化": {
+    "hv": "tiềm di mặc hóa",
+    "mn": "Lặn ngầm dưới nước (潜) dịch chuyển (移) âm thầm (默) chuyển hóa (化)."
+  },
+  "举一反三": {
+    "hv": "cử nhất phản tam",
+    "mn": "Nêu ra 1 góc (举一) mà suy ngược ra được 3 góc còn lại (反三)."
+  },
+  "权衡": {
+    "hv": "quyền hành",
+    "mn": "Quả cân (权) và đòn cân (衡) đặt lên bàn cân so sánh."
+  },
+  "协调": {
+    "hv": "hiệp điều",
+    "mn": "Chung sức đồng lòng (十+办 = 协) và dùng lời điều chỉnh hài hòa (讠+周 = 调)."
+  },
+  "脚踏实地": {
+    "hv": "cước đạp thực địa",
+    "mn": "Bàn chân (脚) giẫm vững (踏) trên mặt đất thật (实地)."
+  },
+  "敏锐": {
+    "hv": "mẫn nhuệ",
+    "mn": "Nhanh nhẹn từng khắc (敏) và sắc bén như mũi kim loại (钅-> 锐)."
+  },
+  "循序渐进": {
+    "hv": "tuần tự tiệm tiến",
+    "mn": "Đi theo (循) thứ tự (序) thấm dần như dòng nước (氵-> 渐) tiến lên (进)."
+  },
+  "融会贯通": {
+    "hv": "dung hội quán thông",
+    "mn": "Nấu chảy hội tụ (融会) và xâu chuỗi thông suốt từ đầu đến cuối (贯通)."
+  },
+  "前瞻性": {
+    "hv": "tiền chiêm tính",
+    "mn": "Đưa mắt (目 -> 瞻) nhìn về phía trước (前)."
+  },
+  "契机": {
+    "hv": "khế cơ",
+    "mn": "Khớp đúng giao ước (契) vào đúng thời cơ then chốt (机)."
+  },
+  "严谨": {
+    "hv": "nghiêm cẩn",
+    "mn": "Nghiêm khắc (严) và từng lời nói đều thận trọng (讠-> 谨)."
+  },
+  "相辅相成": {
+    "hv": "tương phụ tương thành",
+    "mn": "Cùng nâng đỡ như má xe (车 -> 辅) để cùng tạo nên thành quả (成)."
+  },
+  "洞察": {
+    "hv": "động sát",
+    "mn": "Trong suốt như dòng nước trong hang (氵+同 = 洞) và soi xét kỹ dưới mái nhà (察)."
+  },
+  "赋能": {
+    "hv": "phú năng",
+    "mn": "Trao tặng giá trị (贝 -> 赋) và khơi mở năng lực (能)."
+  },
+  "症结": {
+    "hv": "chứng kết",
+    "mn": "Lưu ý âm đọc zhēng (thanh 1): chỗ u cục bệnh (疒 -> 症) thắt nút lại (纟-> 结)."
+  },
+  "韧性": {
+    "hv": "nhận tính",
+    "mn": "Miếng da thuộc mềm dẻo (韦) quấn quanh lưỡi dao (刃) mà không đứt = 韧 (rèn)."
+  },
+  "抽丝剥茧": {
+    "hv": "trừu tơ bóc kén",
+    "mn": "Rút từng sợi tơ (抽丝) và bóc từng lớp kén tằm (剥茧)."
+  },
+  "潜心": {
+    "hv": "tiềm tâm",
+    "mn": "Lắng sâu tâm trí như lặn dưới đáy nước (潜 + 心)."
+  },
+  "鞭辟入里": {
+    "hv": "tiên tịch nhập lý",
+    "mn": "Chạm khắc thúc đẩy (鞭辟) đi sâu vào tận lớp bên trong (入里)."
+  },
+  "统筹兼顾": {
+    "hv": "thống trù kiêm cố",
+    "mn": "Gom chung tính toán (统筹) đồng thời ngoái nhìn chăm sóc cả đôi bên (兼顾)."
+  },
+  "返璞归真": {
+    "hv": "phản phác quy chân",
+    "mn": "Quay về viên ngọc thô chưa đẽo gọt (王 -> 璞) và trở lại bản chân (归真)."
+  },
+  "再": {
+    "hv": "tái",
+    "mn": ""
+  },
+  "明": {
+    "hv": "minh",
+    "mn": ""
+  },
+  "日": {
+    "hv": "nhật",
+    "mn": ""
+  },
+  "天": {
+    "hv": "thiên",
+    "mn": ""
+  },
+  "信": {
+    "hv": "tín",
+    "mn": ""
+  },
+  "取": {
+    "hv": "thủ",
+    "mn": ""
+  },
+  "银行": {
+    "hv": "ngân hàng",
+    "mn": ""
+  },
+  "男": {
+    "hv": "nam",
+    "mn": "đàn ông (男) thì điền (田）lực (力）"
+  },
+  "太": {
+    "hv": "thái",
+    "mn": ""
+  },
+  "难": {
+    "hv": "nan",
+    "mn": "Tay (又) cố giữ một con chim nhỏ (隹) đang giãy giụa — giữ cho chặt thật khó (难)."
+  },
+  "语": {
+    "hv": "ngữ",
+    "mn": ""
+  },
+  "汉": {
+    "hv": "hán",
+    "mn": ""
+  },
+  "吗": {
+    "hv": "ma",
+    "mn": ""
+  },
+  "忙": {
+    "hv": "mang",
+    "mn": ""
+  },
+  "女": {
+    "hv": "nữ",
+    "mn": ""
+  },
+  "马": {
+    "hv": "mã",
+    "mn": ""
+  },
+  "白": {
+    "hv": "bạch",
+    "mn": ""
+  },
+  "八": {
+    "hv": "bát",
+    "mn": ""
+  },
+  "哪": {
+    "hv": "nả",
+    "mn": ""
+  },
+  "校": {
+    "hv": "hiệu",
+    "mn": "ngôi trường rợp bóng cây (mộc)"
+  },
+  "学校": {
+    "hv": "học hiệu",
+    "mn": ""
+  },
+  "我": {
+    "hv": "ngã",
+    "mn": "Bàn tay 扌(thủ) đang cầm cây giáo 戈(qua) → “chính TÔI” tự giữ lấy mình. Nhớ: tay + giáo = tôi."
+  },
+  "你": {
+    "hv": "nễ",
+    "mn": "亻(người) + 尔(nhĩ – “ngươi”): người đang đứng trước mặt bạn → BẠN. 尔 đọc ěr, gần với nǐ."
+  },
+  "他": {
+    "hv": "tha",
+    "mn": "亻(người) + 也(cũng): “một người khác nữa” → ANH ẤY. 他 và 她 đọc giống hệt (tā), chỉ khác bộ: 亻 = nam/chung, 女 = nữ."
+  },
+  "她": {
+    "hv": "tha",
+    "mn": "女(nữ) + 也: một người phụ nữ khác → CÔ ẤY. Nhớ: bộ 女 = nữ, đối chiếu với 他 (亻)."
+  },
+  "好": {
+    "hv": "hảo",
+    "mn": "女(phụ nữ) + 子(đứa con): người mẹ ôm con là hình ảnh TỐT đẹp nhất."
+  },
+  "再见": {
+    "hv": "tái kiến",
+    "mn": "再 = nét 一 đặt trên 冉 → “lại lần nữa”; 见 = mắt 目 đặt trên đôi chân 儿 → nhìn thấy/gặp. 再见 = “lại gặp nhau” → TẠM BIỆT."
+  },
+  "见": {
+    "hv": "kiến",
+    "mn": "Giản thể của 見: con mắt 目 đặt trên đôi chân 儿 → mắt chạy đến để NHÌN THẤY, GẶP."
+  },
+  "钱": {
+    "hv": "tiền",
+    "mn": "钅(kim – kim loại) + 戋(tiên – nhỏ, ít): những mẩu kim loại nhỏ = đồng xu → TIỀN. 戋 đọc jiān, gần với qián."
+  },
+  "家": {
+    "hv": "gia",
+    "mn": "宀(mái nhà) + 豕(con lợn): ngày xưa dưới mái nhà luôn có lợn nuôi → NHÀ, GIA ĐÌNH."
+  },
+  "回": {
+    "hv": "hồi",
+    "mn": "Hình xoáy ốc cuộn vào trong (囗 bên ngoài, 口 bên trong): đi vòng rồi cuộn lại chỗ cũ → VỀ, TRỞ VỀ."
+  },
+  "去": {
+    "hv": "khứ",
+    "mn": "土(đất) + 厶(tư – riêng): rời khỏi mảnh đất riêng của mình → ĐI. Phân biệt với 来 (đến)."
+  },
+  "学": {
+    "hv": "học",
+    "mn": "⺍ + 冖(mái che) + 子(đứa trẻ): đứa trẻ ngồi dưới mái nhà để HỌC. Nhớ cả hình 子 ở dưới cùng."
+  },
+  "学生": {
+    "hv": "học sinh",
+    "mn": "学(học) + 生(sinh: mầm cây mọc lên từ đất): người đang “mọc mầm” tri thức → HỌC SINH."
+  },
+  "爸爸": {
+    "hv": "ba ba",
+    "mn": "父(phụ – cha) ở trên + 巴(ba) ở dưới: 巴 gợi âm “bà” → tiếng gọi BỐ. Lặp hai lần như em bé gọi “ba-ba”."
+  },
+  "妈妈": {
+    "hv": "má má",
+    "mn": "女(nữ) + 马(mã): người phụ nữ 女, 马 gợi âm “mā” (như “ma-ma”) → MẸ."
+  },
+  "姐姐": {
+    "hv": "tỷ tỷ",
+    "mn": "女(nữ) + 且(thả): chị là người nữ 女 đi trước. 且 đọc qiě, gần với jiě."
+  },
+  "哥哥": {
+    "hv": "ca ca",
+    "mn": "Hai chữ 可(khả – “có thể”) chồng lên nhau: người anh luôn “có thể” lo cho em, “khả” gấp đôi → ANH TRAI (gē)."
+  },
+  "弟弟": {
+    "hv": "đệ đệ",
+    "mn": "Hai chấm 丷 trên đầu + cây cung 弓 bên dưới: cậu em nhỏ vác cung chạy theo sau anh → EM TRAI (đệ)."
+  },
+  "妹妹": {
+    "hv": "muội muội",
+    "mn": "女(nữ) + 未(vị – “chưa”): cô gái “chưa” lớn → EM GÁI. 未 đọc wèi, gần với mèi."
+  },
+  "人": {
+    "hv": "nhân",
+    "mn": "Hình người đang bước đi với hai chân dạng ra → NGƯỜI."
+  },
+  "中国": {
+    "hv": "trung quốc",
+    "mn": "中 = ô vuông 口 bị một nét 丨 xuyên giữa → “ở giữa”. 国 = 囗(đường biên giới) bao quanh 玉(ngọc) → đất nước quý như ngọc. 中国 = nước ở giữa."
+  },
+  "吃": {
+    "hv": "cật",
+    "mn": "口(miệng) + 乞(khất – xin): há miệng “xin” đồ ăn → ĂN. 乞 đọc qǐ, gần với chī."
+  },
+  "喝": {
+    "hv": "hát",
+    "mn": "口(miệng) + 曷(hạt): cái miệng đang nốc nước → UỐNG. 曷 đọc hé = 喝 hē."
+  },
+  "水": {
+    "hv": "thủy",
+    "mn": "Hình dòng nước chảy giữa hai bờ: nét giữa là dòng chính, các nét bên là gợn sóng → NƯỚC."
+  },
+  "茶": {
+    "hv": "trà",
+    "mn": "艹(cỏ) ở trên, 人(người) ở giữa, 木(cây) ở dưới: con người ngồi giữa cỏ cây nhâm nhi TRÀ."
+  },
+  "米饭": {
+    "hv": "mễ phạn",
+    "mn": "米 = bông lúa tỏa hạt ra bốn phía → GẠO. 饭 = 饣(thực – ăn) + 反(phản): đồ ăn nấu từ gạo → CƠM."
+  },
+  "爱": {
+    "hv": "ái",
+    "mn": "爫(bàn tay) + 冖(mái nhà) + 友(bạn): đưa người bạn 友 vào nhà dưới mái 冖 → YÊU. Bản phồn thể 愛 còn có 心 (tim) ở giữa; giản thể đã bỏ mất “trái tim”."
+  },
+  "是": {
+    "hv": "thị",
+    "mn": "日(mặt trời) đặt trên 疋(bàn chân/đường đi): đúng như mặt trời ban ngày, rõ ràng không chối cãi → LÀ, ĐÚNG."
+  },
+  "不": {
+    "hv": "bất",
+    "mn": "Hình con chim bay vút lên trời (nét 一 là bầu trời), bay đi rồi thì “không” còn ở đó → KHÔNG."
+  },
+  "大": {
+    "hv": "đại",
+    "mn": "Người 人 dang rộng hai tay (nét ngang 一) → TO, LỚN."
+  },
+  "小": {
+    "hv": "tiểu",
+    "mn": "Nét sổ 丨 chẻ giữa, hai chấm hai bên như mẩu vụn bị tách ra → NHỎ."
+  },
+  "一": {
+    "hv": "nhất",
+    "mn": "Một nét ngang duy nhất → số 1."
+  },
+  "三": {
+    "hv": "tam",
+    "mn": "Ba nét ngang chồng lên nhau → số 3."
+  },
+  "书": {
+    "hv": "thư",
+    "mn": "Giản thể của 書: ngòi bút viết ra chữ lên trang giấy → SÁCH, THƯ."
+  },
+  "看": {
+    "hv": "khán",
+    "mn": "手(tay) đưa lên che phía trên 目(mắt): đưa tay che nắng để nhìn xa → NHÌN, XEM."
+  },
+  "说": {
+    "hv": "thuyết",
+    "mn": "讠(ngôn – lời nói) + 兑(đoái – trao đổi): trao đổi bằng lời → NÓI."
+  },
+  "猫": {
+    "hv": "miêu",
+    "mn": "犭(khuyển – thú) + 苗(miêu): con thú kêu “miêu… meo” → MÈO. 苗 đọc miáo, gần với māo."
+  },
+  "您": {
+    "hv": "nâm",
+    "mn": "你(bạn) + 心(tim): “bạn” nói bằng cả tấm lòng → cách gọi KÍNH TRỌNG (ngài, ông, bà)."
+  },
+  "什么": {
+    "hv": "thậm ma",
+    "mn": "什 = 亻(người) + 十(mười): “cả chục thứ” trước mặt người nên hỏi “cái nào?”; 么 là hậu tố nhỏ. 什么 = GÌ, CÁI GÌ."
+  },
+  "名字": {
+    "hv": "danh tự",
+    "mn": "名 = 夕(buổi tối) + 口(miệng): đêm tối không thấy mặt, phải há miệng gọi TÊN. 字 = 宀(mái nhà) + 子(con): con trong nhà được đặt tên chữ."
+  },
+  "谁": {
+    "hv": "thùy",
+    "mn": "讠(lời nói) + 隹(chim đuôi ngắn): nghe tiếng chim hót mà không thấy ai, cất lời hỏi “AI đó?”. 隹 đọc zhuī, gần với shéi."
+  },
+  "汉语": {
+    "hv": "hán ngữ",
+    "mn": "汉 = 氵(nước) + 又: sông Hán → người Hán. 语 = 讠(lời nói) + 吾(ngô – “tôi”): lời của “tôi”. 汉语 = ngôn ngữ của người Hán = TIẾNG TRUNG."
+  },
+  "国": {
+    "hv": "quốc",
+    "mn": "囗(đường biên giới) bao quanh 玉(ngọc): đất nước là báu vật được che chở → QUỐC GIA, NƯỚC."
+  },
+  "有": {
+    "hv": "hữu",
+    "mn": "𠂇(bàn tay) cầm miếng thịt ⺼ (月): trong tay đang có miếng thịt → CÓ."
+  },
+  "口": {
+    "hv": "khẩu",
+    "mn": "Hình cái miệng há ra. Cũng là lượng từ đếm số người trong gia đình (几口人)."
+  },
+  "岁": {
+    "hv": "tuế",
+    "mn": "山(núi) + 夕(buổi chiều tối): bao nhiêu mùa núi, bao nhiêu buổi tối trôi qua → TUỔI."
+  },
+  "多": {
+    "hv": "đa",
+    "mn": "Hai chữ 夕(buổi tối) chồng lên nhau: bao nhiêu đêm chất đống → NHIỀU."
+  },
+  "二": {
+    "hv": "nhị",
+    "mn": "Hai nét ngang song song → số 2."
+  },
+  "四": {
+    "hv": "tứ",
+    "mn": "Hình bốn bức tường 囗 bao quanh một người 儿 ở trong → số 4 (bốn phía)."
+  },
+  "五": {
+    "hv": "ngũ",
+    "mn": "Trên và dưới là hai nét ngang như trời và đất, giữa là các nét giao nhau gợi ngũ hành (kim, mộc, thủy, hỏa, thổ) → số 5."
+  },
+  "十": {
+    "hv": "thập",
+    "mn": "Nét ngang cắt nét sổ thành dấu cộng (+) → số 10."
+  },
+  "会": {
+    "hv": "hội",
+    "mn": "人(người) + 云(vân – mây, “nói”): mọi người tụ lại trò chuyện → HỌP; nhờ học mà BIẾT (会 = biết, có thể)."
+  },
+  "菜": {
+    "hv": "thái",
+    "mn": "艹(cỏ) + 采(thái – hái): hái cỏ cây về ăn → RAU, MÓN ĂN. 采 đọc cǎi, gần với cài."
+  },
+  "很": {
+    "hv": "ngận",
+    "mn": "彳(bước chân) + 艮(cấn – dừng, vững): đi một bước vững chắc, hết mức → RẤT. Nhớ: 很 đứng trước tính từ (很好)."
+  },
+  "做": {
+    "hv": "tố",
+    "mn": "亻(người) + 故(cố – việc, cớ sự): người tạo ra sự việc → LÀM. 做 và 作 đều đọc zuò, bộ 亻 chung."
+  },
+  "写": {
+    "hv": "tả",
+    "mn": "冖(mái che) + 与(dữ – cho): ngồi dưới mái nhà dùng bút “cho ra” từng nét chữ → VIẾT."
+  },
+  "字": {
+    "hv": "tự",
+    "mn": "宀(mái nhà) + 子(đứa trẻ): đứa trẻ ngồi trong nhà học CHỮ."
+  },
+  "请": {
+    "hv": "thỉnh",
+    "mn": "讠(lời nói) + 青(thanh – xanh): lời nói “trong xanh”, lịch sự → MỜI, XIN. 青 đọc qīng, gần với qǐng."
+  },
+  "问": {
+    "hv": "vấn",
+    "mn": "门(cửa) + 口(miệng): đứng ngoài cửa mở miệng gõ cửa hỏi → HỎI."
+  },
+  "月": {
+    "hv": "nguyệt",
+    "mn": "Hình vầng trăng khuyết, hai nét bên trong là vệt mờ trên mặt trăng → TRĂNG; cũng là THÁNG."
+  },
+  "想": {
+    "hv": "tưởng",
+    "mn": "相(tương – nhìn nhau) + 心(tim): “nhìn” bằng trái tim → NHỚ, NGHĨ, MUỐN."
+  },
+  "买": {
+    "hv": "mãi",
+    "mn": "Giản thể của 買 (lưới 网 vớt 贝 – vỏ sò, tiền xưa): đi MUA là “vớt” hàng bằng tiền. Phân biệt: 卖 (bán) = 十 + 买 (thêm 十 ở trên)."
+  },
+  "个": {
+    "hv": "cá",
+    "mn": "人(người) + một nét 丨: đếm từng cá nhân, từng cái → lượng từ CÁI, CON, NGƯỜI."
+  },
+  "狗": {
+    "hv": "cẩu",
+    "mn": "犭(khuyển – thú) + 句(cú – câu): con thú sủa từng “câu” gâu gâu → CHÓ. 句 đọc jù, gần với gǒu."
+  },
+  "在": {
+    "hv": "tại",
+    "mn": "才(tài) + 土(đất): đứng vững trên mặt đất 土 → Ở, TẠI."
+  },
+  "工作": {
+    "hv": "công tác",
+    "mn": "工 = hình cây thước của người thợ; 作 = 亻(người) + 乍(sạ – bắt đầu): người bắt tay làm. 工作 = thợ + làm = LÀM VIỆC, CÔNG VIỆC."
+  },
+  "医生": {
+    "hv": "y sinh",
+    "mn": "医 = 匸(cái hộp) đựng 矢(mũi tên, kim châm): hộp dụng cụ chữa bệnh; 生 = sinh (cứu sống). 医生 = người chữa bệnh → BÁC SĨ."
+  },
+  "上": {
+    "hv": "thượng",
+    "mn": "Nét ngang 一 là mặt đất, 卜 đặt phía TRÊN nó → TRÊN. Đối lập 下: 卜 nằm phía dưới nét ngang."
+  },
+  "电脑": {
+    "hv": "điện não",
+    "mn": "电 = 曰 + 乚: tia chớp từ đám mây → ĐIỆN. 脑 = ⺼(thịt, cơ thể) + 亠 + 凶: phần thịt trong đầu → NÃO. 电脑 = “bộ não điện” = MÁY TÍNH."
+  },
+  "能": {
+    "hv": "năng",
+    "mn": "Hình con gấu: 厶(đầu) + ⺼(thân) + 匕匕(hai chân vuốt) → gấu khỏe, làm được nhiều việc → CÓ THỂ, NĂNG LỰC."
+  },
+  "坐": {
+    "hv": "tọa",
+    "mn": "Hai người 从 cùng ngồi trên mặt đất 土 → NGỒI."
+  },
+  "点": {
+    "hv": "điểm",
+    "mn": "占(chiếm) + 灬(lửa): một đốm lửa nhỏ → CHẤM, ĐIỂM; dùng chỉ GIỜ (điểm giờ)."
+  },
+  "分": {
+    "hv": "phân",
+    "mn": "八(chia ra) + 刀(dao): dùng dao cắt đôi → CHIA; một giờ được chia nhỏ thành các PHÚT."
+  },
+  "住": {
+    "hv": "trú",
+    "mn": "亻(người) + 主(chủ): người chủ ở lại trong nhà → Ở, SỐNG. 主 đọc zhǔ, gần với zhù."
+  },
+  "北京": {
+    "hv": "bắc kinh",
+    "mn": "北 = hai người quay lưng vào nhau (丬 + 匕) → hướng BẮC. 京 = mái 亠 + 口 + 小: tòa nhà cao trên gò → kinh đô. 北京 = kinh đô phương Bắc."
+  },
+  "天气": {
+    "hv": "thiên khí",
+    "mn": "天 = trời (一 trên 大); 气 = những luồng hơi bay lên. 天气 = “hơi thở của trời” → THỜI TIẾT."
+  },
+  "热": {
+    "hv": "nhiệt",
+    "mn": "执(chấp – cầm, nắm) + 灬(lửa): cầm trên lửa → NÓNG."
+  },
+  "冷": {
+    "hv": "lãnh",
+    "mn": "冫(băng) + 令(lệnh): băng giá “ra lệnh” cho bạn run lên → LẠNH. 令 đọc lìng, gần với lěng."
+  },
+  "雨": {
+    "hv": "vũ",
+    "mn": "Hình bầu trời (một nét ngang), đám mây 冂 và những giọt nước rơi xuống → MƯA."
+  },
+  "来": {
+    "hv": "lai",
+    "mn": "Cây lúa 木 với hạt rơi hai bên 丷: mùa gặt “đến” → ĐẾN, TỚI. Cặp đối: 来 (đến) ↔ 去 (đi)."
+  },
+  "也": {
+    "hv": "dã",
+    "mn": "也 nằm trong 他 và 她: “cũng là một người khác nữa” → CŨNG. Nhớ: thêm 也 vào bên cạnh 亻 hoặc 女 là có người thứ hai."
+  },
+  "听": {
+    "hv": "thính",
+    "mn": "口(miệng nói) + 斤(cân, rìu): lời nói “nặng ký” chạm vào tai → NGHE. (Phồn thể 聽 có 耳 – tai; giản thể thay bằng 口 + 斤.)"
+  },
+  "睡觉": {
+    "hv": "thụy giáo",
+    "mn": "睡 = 目(mắt) + 垂(thùy – rủ xuống): mí mắt rủ xuống → NGỦ. 觉 giống 学 ở nửa trên, thay 子 bằng 见: “thấy” + cảm nhận; trong 睡觉 đọc jiào = giấc ngủ."
+  },
+  "电视": {
+    "hv": "điện thị",
+    "mn": "电(điện) + 视 (礻 + 见: bày ra để nhìn): nhìn qua điện → TIVI."
+  },
+  "苹果": {
+    "hv": "bình quả",
+    "mn": "苹 = 艹(cây cỏ) + 平(bình – phẳng, đều); 果 = 田(quả tròn) nằm trên 木(cây). 苹果 = quả tròn đều trên cây → TÁO."
+  },
+  "这": {
+    "hv": "giá",
+    "mn": "辶(bước đi) + 文: bước chân dừng ở chỗ “này” → ĐÂY. Cặp đối: 这 zhè (đây) ↔ 那 nà (kia)."
+  },
+  "那": {
+    "hv": "na",
+    "mn": "冄 + 阝(ấp – làng): chỉ tay về ngôi làng 阝 ở đằng xa → KIA. Phân biệt: 这 (đây, gần) ↔ 那 (kia, xa)."
+  },
+  "几": {
+    "hv": "kỷ",
+    "mn": "Hình chiếc bàn nhỏ có hai chân (bộ 几 – kỷ). Trên bàn nhỏ chỉ có ít đồ nên hỏi “MẤY?” (số nhỏ, dưới 10)."
+  },
+  "星期": {
+    "hv": "tinh kỳ",
+    "mn": "星 = 日(mặt trời) + 生(sinh ra): những “mặt trời nhỏ” mọc trên trời đêm → SAO. 期 = 其(kỳ) + 月(trăng): chu kỳ theo trăng → KỲ. 星期 = TUẦN, THỨ. Lỗi hay gặp: viết nhầm 其 thay vì 期 (期 có 月 ở bên phải)."
+  },
+  "星星": {
+    "hv": "tinh tinh",
+    "mn": "星 lặp hai lần: nhiều ngôi sao lấp lánh. 日 + 生 = những mặt trời nhỏ “sinh ra” trên bầu trời đêm → NGÔI SAO."
+  },
+  "昨天": {
+    "hv": "tạc thiên",
+    "mn": "昨 = 日(ngày) + 乍(sạ – “chợt”): ngày vừa “chợt” trôi qua → HÔM QUA. 乍 đọc zhà, gần với zuó."
+  },
+  "邮局": {
+    "hv": "bưu cục",
+    "mn": "Nơi trung chuyển thư từ (邮) thành từng cục/trạm (局)."
+  },
+  "寄": {
+    "hv": "ký",
+    "mn": "Gửi gắm (奇+可) dưới mái nhà bưu cục (宀)."
+  },
+  "英语": {
+    "hv": "anh ngữ",
+    "mn": "Ngôn ngữ (语) của nước Anh (英)."
+  },
+  "贵姓": {
+    "hv": "quý tính",
+    "mn": "Hỏi họ (女+生 = 姓) một cách trân trọng quý mến (贵)."
+  },
+  "越南": {
+    "hv": "việt nam",
+    "mn": "Đất nước phương Nam (南) vượt qua muôn dặm (越)."
+  },
+  "包子": {
+    "hv": "bao tử",
+    "mn": "Lớp bột bọc kín nhân bên trong (包)."
+  },
+  "面条": {
+    "hv": "diện điều",
+    "mn": "Bột mì (面) kéo thành từng sợi dài (条)."
+  },
+  "人民币": {
+    "hv": "nhân dân tệ",
+    "mn": "Đồng tiền tệ (币) của nhân dân (人民)."
+  },
+  "办公室": {
+    "hv": "biện công thất",
+    "mn": "Căn phòng (室) giải quyết công việc chung (办公)."
+  },
+  "留学生": {
+    "hv": "lưu học sinh",
+    "mn": "Học sinh (学生) ở lại nước ngoài học tập (留)."
+  },
+  "语法": {
+    "hv": "ngữ pháp",
+    "mn": "Phép tắc quy luật (法) của ngôn ngữ (语)."
+  },
+  "词典": {
+    "hv": "từ điển",
+    "mn": "Sách kinh điển chuẩn mực (典) tra cứu từ ngữ (词)."
+  },
+  "预习": {
+    "hv": "dự tập",
+    "mn": "Tập dượt (习) sẵn từ trước (预)."
+  },
+  "复习": {
+    "hv": "phục tập",
+    "mn": "Quay lại (复) luyện tập nhiều lần (习) cho nhớ kỹ."
+  }
+}

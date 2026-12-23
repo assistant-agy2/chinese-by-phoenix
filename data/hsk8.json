@@ -1,0 +1,84 @@
+[
+  {
+    "id": "hsk8-001",
+    "hsk": 8,
+    "hanzi": "相辅相成",
+    "pinyin": "xiāngfǔ-xiāngchéng",
+    "hanViet": "tương phụ tương thành",
+    "meaning": "bổ trợ lẫn nhau để cùng hoàn thiện",
+    "topic": "Học thuật",
+    "collocations": [
+      "两者相辅相成 (hai mặt bổ trợ lẫn nhau)"
+    ],
+    "example": "输入与输出在语言习得中是相辅相成的。",
+    "examplePinyin": "Shūrù yǔ shūchū zài yǔyán xídé zhōng shì xiāngfǔ-xiāngchéng de.",
+    "exampleMeaning": "Đầu vào (nghe/đọc) và đầu ra (nói/viết) trong tiếp thu ngôn ngữ bổ trợ lẫn nhau.",
+    "mnemonic": "Cùng nâng đỡ như má xe (车 -> 辅) để cùng tạo nên thành quả (成)."
+  },
+  {
+    "id": "hsk8-002",
+    "hsk": 8,
+    "hanzi": "洞察",
+    "pinyin": "dòngchá",
+    "hanViet": "động sát",
+    "meaning": "nhìn thấu, thấu suốt bản chất",
+    "topic": "Tư duy",
+    "collocations": [
+      "洞察本质 (nhìn thấu bản chất)",
+      "洞察市场 (thấu hiểu thị trường)"
+    ],
+    "example": "他总能敏锐地洞察问题的核心。",
+    "examplePinyin": "Tā zǒng néng mǐnruì de dòngchá wèntí de héxīn.",
+    "exampleMeaning": "Anh ấy luôn nhạy bén nhìn thấu cốt lõi của vấn đề.",
+    "mnemonic": "Trong suốt như dòng nước trong hang (氵+同 = 洞) và soi xét kỹ dưới mái nhà (察)."
+  },
+  {
+    "id": "hsk8-003",
+    "hsk": 8,
+    "hanzi": "赋能",
+    "pinyin": "fùnéng",
+    "hanViet": "phú năng",
+    "meaning": "trao quyền, tiếp sức nâng tầm năng lực",
+    "topic": "Công nghệ",
+    "collocations": [
+      "人工智能赋能教育 (AI tiếp sức cho giáo dục)"
+    ],
+    "example": "数字技术正在为传统行业持续赋能。",
+    "examplePinyin": "Shùzì jìshù zhèngzài wèi chuántǒng hángyè chíxù fùnéng.",
+    "exampleMeaning": "Công nghệ số đang liên tục tiếp sức năng lực cho các ngành truyền thống.",
+    "mnemonic": "Trao tặng giá trị (贝 -> 赋) và khơi mở năng lực (能)."
+  },
+  {
+    "id": "hsk8-004",
+    "hsk": 8,
+    "hanzi": "症结",
+    "pinyin": "zhēngjié",
+    "hanViet": "chứng kết",
+    "meaning": "nút thắt cốt lõi, căn nguyên bế tắc",
+    "topic": "Phân tích",
+    "collocations": [
+      "找到问题的症结 (tìm ra nút thắt vấn đề)"
+    ],
+    "example": "只有找准症结，才能提出有效的解决方案。",
+    "examplePinyin": "Zhǐyǒu zhǎozhǔn zhēngjié, cáinéng tíchū yǒuxiào de jiějué fāng'àn.",
+    "exampleMeaning": "Chỉ khi tìm trúng nút thắt căn nguyên mới đưa ra được giải pháp hiệu quả.",
+    "mnemonic": "Lưu ý âm đọc zhēng (thanh 1): chỗ u cục bệnh (疒 -> 症) thắt nút lại (纟-> 结)."
+  },
+  {
+    "id": "hsk8-005",
+    "hsk": 8,
+    "hanzi": "韧性",
+    "pinyin": "rènxìng",
+    "hanViet": "nhận tính",
+    "meaning": "sự dẻo dai, sức bật bền bỉ",
+    "topic": "Kinh tế & Tâm lý",
+    "collocations": [
+      "心理韧性 (sức bền tâm lý)",
+      "经济韧性 (sức chống chịu kinh tế)"
+    ],
+    "example": "面对挑战时展现出强大的心理韧性。",
+    "examplePinyin": "Miànduì tiǎozhàn shí zhǎnxiàn chū qiángdà de xīnlǐ rènxìng.",
+    "exampleMeaning": "Thể hiện sức bền tâm lý mạnh mẽ khi đối mặt với thử thách.",
+    "mnemonic": "Miếng da thuộc mềm dẻo (韦) quấn quanh lưỡi dao (刃) mà không đứt = 韧 (rèn)."
+  }
+]

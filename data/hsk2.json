@@ -1,0 +1,330 @@
+[
+  {
+    "id": "hsk2-005",
+    "hsk": 2,
+    "hanzi": "便宜",
+    "pinyin": "piányí",
+    "hanViet": "tiện nghi",
+    "meaning": "rẻ (giá cả)",
+    "topic": "Mua sắm",
+    "collocations": [
+      "很便宜 (rất rẻ)",
+      "便宜一点儿 (rẻ hơn một chút)"
+    ],
+    "example": "这家水果店的东西又新鲜又便宜。",
+    "examplePinyin": "Zhè jiā shuǐguǒdiàn de dōngxi yòu xīnxiān yòu piányí.",
+    "exampleMeaning": "Đồ của tiệm trái cây này vừa tươi vừa rẻ.",
+    "mnemonic": "Lưu ý đa âm: đọc piányí là rẻ, còn đọc fāngbiàn (方便) là thuận tiện!",
+    "lesson": 8
+  },
+  {
+    "id": "hsk2-002",
+    "hsk": 2,
+    "hanzi": "觉得",
+    "pinyin": "juéde",
+    "hanViet": "giác đắc",
+    "meaning": "cảm thấy, cho rằng",
+    "topic": "Suy nghĩ",
+    "collocations": [
+      "我觉得 (tôi thấy rằng)",
+      "觉得很累 (thấy rất mệt)"
+    ],
+    "example": "你觉得这本书怎么样？",
+    "examplePinyin": "Nǐ juéde zhè běn shū zěnmeyàng?",
+    "exampleMeaning": "Bạn thấy cuốn sách này thế nào?",
+    "mnemonic": "Mở mắt nhận ra (见 -> 觉) và bước đi thu nhận được (彳 -> 得).",
+    "lesson": 12
+  },
+  {
+    "id": "hsk2-ls-12-13",
+    "hsk": 2,
+    "lesson": 12,
+    "hanzi": "语法",
+    "pinyin": "yǔfǎ",
+    "hanViet": "ngữ pháp",
+    "meaning": "ngữ pháp",
+    "topic": "Bài 12",
+    "collocations": [],
+    "example": "汉语语法不太难。",
+    "examplePinyin": "Hànyǔ yǔfǎ bú tài nán.",
+    "exampleMeaning": "Ngữ pháp tiếng Trung không khó lắm.",
+    "mnemonic": "Phép tắc quy luật (法) của ngôn ngữ (语)."
+  },
+  {
+    "id": "hsk2-ls-13-14",
+    "hsk": 2,
+    "lesson": 13,
+    "hanzi": "词典",
+    "pinyin": "cídiǎn",
+    "hanViet": "từ điển",
+    "meaning": "từ điển",
+    "topic": "Bài 13",
+    "collocations": [],
+    "example": "这是一本汉越词典。",
+    "examplePinyin": "Zhè shì yì běn Hàn-Yuè cídiǎn.",
+    "exampleMeaning": "Đây là một cuốn từ điển Hán - Việt.",
+    "mnemonic": "Sách kinh điển chuẩn mực (典) tra cứu từ ngữ (词)."
+  },
+  {
+    "id": "hsk2-ls-16-15",
+    "hsk": 2,
+    "lesson": 16,
+    "hanzi": "预习",
+    "pinyin": "yùxí",
+    "hanViet": "dự tập",
+    "meaning": "chuẩn bị bài trước",
+    "topic": "Bài 16",
+    "collocations": [],
+    "example": "上课前要先预习生词。",
+    "examplePinyin": "Shàngkè qián yào xiān yùxí shēngcí.",
+    "exampleMeaning": "Trước khi lên lớp cần xem trước từ mới.",
+    "mnemonic": "Tập dượt (习) sẵn từ trước (预)."
+  },
+  {
+    "id": "hsk2-ls-16-16",
+    "hsk": 2,
+    "lesson": 16,
+    "hanzi": "复习",
+    "pinyin": "fùxí",
+    "hanViet": "phục tập",
+    "meaning": "ôn tập",
+    "topic": "Bài 16",
+    "collocations": [],
+    "example": "晚上我常在家复习课文。",
+    "examplePinyin": "Wǎnshang wǒ cháng zài jiā fùxí kèwén.",
+    "exampleMeaning": "Buổi tối tôi thường ôn lại bài khóa ở nhà.",
+    "mnemonic": "Quay lại (复) luyện tập nhiều lần (习) cho nhớ kỹ."
+  },
+  {
+    "id": "hsk2-010",
+    "hsk": 2,
+    "hanzi": "问题",
+    "pinyin": "wèntí",
+    "hanViet": "vấn đề",
+    "meaning": "câu hỏi, vấn đề",
+    "topic": "Công việc",
+    "collocations": [
+      "没问题 (không thành vấn đề)",
+      "回答问题 (trả lời câu hỏi)"
+    ],
+    "example": "如果你有问题，随时可以问我。",
+    "examplePinyin": "Rúguǒ nǐ yǒu wèntí, suíshí kěyǐ wèn wǒ.",
+    "exampleMeaning": "Nếu bạn có câu hỏi, bất cứ lúc nào cũng có thể hỏi tôi.",
+    "mnemonic": "Mở miệng (口) ngay trước cửa (门 = 问) để nêu ra đầu đề chính (页 = 题).",
+    "lesson": 18
+  },
+  {
+    "id": "hsk2-001",
+    "hsk": 2,
+    "hanzi": "准备",
+    "pinyin": "zhǔnbèi",
+    "hanViet": "chuẩn bị",
+    "meaning": "chuẩn bị, định",
+    "topic": "Hành động",
+    "collocations": [
+      "准备好了 (chuẩn bị xong rồi)",
+      "准备考试 (ôn chuẩn bị thi)"
+    ],
+    "example": "我已经准备好明天的会议了。",
+    "examplePinyin": "Wǒ yǐjīng zhǔnbèi hǎo míngtiān de huìyì le.",
+    "exampleMeaning": "Tôi đã chuẩn bị xong cho cuộc họp ngày mai rồi.",
+    "mnemonic": "Ngắm chuẩn xác như chim ưng (隹) trên mặt băng (冫) và dự trữ đầy đủ ở ruộng (田 = 备).",
+    "lesson": 20
+  },
+  {
+    "id": "hsk2-003",
+    "hsk": 2,
+    "hanzi": "意思",
+    "pinyin": "yìsi",
+    "hanViet": "ý tứ",
+    "meaning": "ý nghĩa, thú vị",
+    "topic": "Ngôn ngữ",
+    "collocations": [
+      "什么意思 (nghĩa là gì)",
+      "很有意思 (rất thú vị)"
+    ],
+    "example": "这句话是什么意思？",
+    "examplePinyin": "Zhè jù huà shì shénme yìsi?",
+    "exampleMeaning": "Câu nói này có nghĩa là gì?",
+    "mnemonic": "Âm thanh (音) vang trong tim (心 = 意) và suy ngẫm trong đầu/tim (田+心 = 思).",
+    "lesson": 25
+  },
+  {
+    "id": "hsk2-004",
+    "hsk": 2,
+    "hanzi": "帮忙",
+    "pinyin": "bāngmáng",
+    "hanViet": "bang mang",
+    "meaning": "giúp đỡ",
+    "topic": "Giao tiếp",
+    "collocations": [
+      "帮个忙 (giúp một việc)",
+      "互相帮忙 (giúp đỡ lẫn nhau)"
+    ],
+    "example": "谢谢你今天来帮忙。",
+    "examplePinyin": "Xièxie nǐ jīntiān lái bāngmáng.",
+    "exampleMeaning": "Cảm ơn bạn hôm nay đã tới giúp.",
+    "mnemonic": "Từ 离合词 (ly hợp): khi thêm tân ngữ phải tách thành 帮我的忙.",
+    "lesson": 25
+  },
+  {
+    "id": "hsk2-006",
+    "hsk": 2,
+    "hanzi": "晴天",
+    "pinyin": "qíngtiān",
+    "hanViet": "tình thiên",
+    "meaning": "trời nắng, quang đãng",
+    "topic": "Thời tiết",
+    "collocations": [
+      "大晴天 (ngày nắng đẹp)"
+    ],
+    "example": "下了三天雨，今天终于晴天了。",
+    "examplePinyin": "Xià le sān tiān yǔ, jīntiān zhōngyú qíngtiān le.",
+    "exampleMeaning": "Mưa ba ngày liền, hôm nay cuối cùng cũng nắng rồi.",
+    "mnemonic": "Mặt trời (日) tỏa trên bầu trời xanh (青) -> 晴 (phân biệt với 睛 có bộ Mắt 目).",
+    "lesson": 25
+  },
+  {
+    "id": "hsk2-007",
+    "hsk": 2,
+    "hanzi": "眼睛",
+    "pinyin": "yǎnjing",
+    "hanViet": "nhãn tinh",
+    "meaning": "đôi mắt",
+    "topic": "Cơ thể",
+    "collocations": [
+      "大眼睛 (mắt to)",
+      "闭上眼睛 (nhắm mắt lại)"
+    ],
+    "example": "看电脑太久要让眼睛休息一下。",
+    "examplePinyin": "Kàn diànnǎo tài jiǔ yào ràng yǎnjing xiūxi yíxià.",
+    "exampleMeaning": "Nhìn máy tính lâu quá phải cho mắt nghỉ ngơi một chút.",
+    "mnemonic": "Cả hai chữ đều có bộ Mục (目 - con mắt) đứng bên trái!",
+    "lesson": 25
+  },
+  {
+    "id": "hsk2-008",
+    "hsk": 2,
+    "hanzi": "锻炼",
+    "pinyin": "duànliàn",
+    "hanViet": "đoàn luyện",
+    "meaning": "tập luyện, rèn luyện",
+    "topic": "Sức khỏe",
+    "collocations": [
+      "锻炼身体 (tập thể dục)",
+      "每天锻炼 (tập luyện mỗi ngày)"
+    ],
+    "example": "爷爷每天早上都去公园锻炼身体。",
+    "examplePinyin": "Yéye měitiān zǎoshang dōu qù gōngyuán duànliàn shēntǐ.",
+    "exampleMeaning": "Ông nội sáng nào cũng ra công viên tập thể dục.",
+    "mnemonic": "Rèn kim loại (钅= 锻) và nung lửa (火 = 炼) như rèn sức khỏe.",
+    "lesson": 25
+  },
+  {
+    "id": "hsk2-009",
+    "hsk": 2,
+    "hanzi": "旅游",
+    "pinyin": "lǚyóu",
+    "hanViet": "lữ du",
+    "meaning": "du lịch",
+    "topic": "Đi lại",
+    "collocations": [
+      "去中国旅游 (đi du lịch Trung Quốc)",
+      "喜欢旅游 (thích du lịch)"
+    ],
+    "example": "暑假我们打算去上海旅游。",
+    "examplePinyin": "Shǔjià wǒmen dǎsuàn qù Shànghǎi lǚyóu.",
+    "exampleMeaning": "Kỳ nghỉ hè chúng tôi dự định đi Thượng Hải du lịch.",
+    "mnemonic": "Đoàn người dưới ngọn cờ (方 -> 旅) bơi lội khám phá khắp dòng sông (氵-> 游).",
+    "lesson": 25
+  },
+  {
+    "id": "hsk2-011",
+    "hsk": 2,
+    "hanzi": "开始",
+    "pinyin": "kāishǐ",
+    "hanViet": "khai thủy",
+    "meaning": "bắt đầu",
+    "topic": "Thời gian",
+    "collocations": [
+      "开始上课 (bắt đầu vào học)",
+      "从头开始 (bắt đầu lại từ đầu)"
+    ],
+    "example": "电影八点开始，我们快走吧。",
+    "examplePinyin": "Diànyǐng bā diǎn kāishǐ, wǒmen kuài zǒu ba.",
+    "exampleMeaning": "Phim 8 giờ bắt đầu, chúng ta đi nhanh thôi.",
+    "mnemonic": "Hai tay mở chốt cửa (开) khởi đầu sự sống mới (女+台 = 始).",
+    "lesson": 25
+  },
+  {
+    "id": "hsk2-012",
+    "hsk": 2,
+    "hanzi": "告诉",
+    "pinyin": "gàosu",
+    "hanViet": "cáo tố",
+    "meaning": "nói cho biết, bảo",
+    "topic": "Giao tiếp",
+    "collocations": [
+      "告诉我 (nói cho tôi biết)",
+      "别告诉别人 (đừng nói với ai)"
+    ],
+    "example": "请把你的决定告诉我。",
+    "examplePinyin": "Qǐng bǎ nǐ de juédìng gàosu wǒ.",
+    "exampleMeaning": "Xin hãy cho tôi biết quyết định của bạn.",
+    "mnemonic": "Dùng lời nói (讠trong 诉) thông báo rõ ràng (告).",
+    "lesson": 25
+  },
+  {
+    "id": "hsk2-013",
+    "hsk": 2,
+    "hanzi": "希望",
+    "pinyin": "xīwàng",
+    "hanViet": "hy vọng",
+    "meaning": "hy vọng, mong muốn",
+    "topic": "Cảm xúc",
+    "collocations": [
+      "希望成功 (hy vọng thành công)",
+      "充满希望 (tràn đầy hy vọng)"
+    ],
+    "example": "希望你周末玩得开心！",
+    "examplePinyin": "Xīwàng nǐ zhōumò wán de kāixīn!",
+    "exampleMeaning": "Chúc/hy vọng cuối tuần bạn chơi thật vui!",
+    "mnemonic": "Ngước nhìn vầng trăng (月) từ xa để ước vọng (望).",
+    "lesson": 25
+  },
+  {
+    "id": "hsk2-014",
+    "hsk": 2,
+    "hanzi": "已经",
+    "pinyin": "yǐjīng",
+    "hanViet": "dĩ kinh",
+    "meaning": "đã, rồi",
+    "topic": "Ngữ pháp",
+    "collocations": [
+      "已经到了 (đã đến rồi)",
+      "已经晚了 (đã muộn rồi)"
+    ],
+    "example": "他已经回家了，你明天再来吧。",
+    "examplePinyin": "Tā yǐjīng huí jiā le, nǐ míngtiān zài lái ba.",
+    "exampleMeaning": "Anh ấy đã về nhà rồi, ngày mai bạn lại tới nhé.",
+    "mnemonic": "Lưu ý chữ 已 (dĩ - nét trái nhô lên một nửa), đừng nhầm với 己 (kỷ - hở hoàn toàn).",
+    "lesson": 25
+  },
+  {
+    "id": "hsk2-015",
+    "hsk": 2,
+    "hanzi": "口渴",
+    "pinyin": "kǒukě",
+    "hanViet": "khẩu khát",
+    "meaning": "khát nước",
+    "topic": "Sinh hoạt",
+    "collocations": [
+      "觉得口渴 (thấy khát nước)"
+    ],
+    "example": "走了这么多路，我有点儿口渴。",
+    "examplePinyin": "Zǒu le zhème duō lù, wǒ yǒudiǎnr kǒukě.",
+    "exampleMeaning": "Đi bộ nhiều thế này, tôi hơi khát nước rồi.",
+    "mnemonic": "Mẹo vàng: Khát (渴) thì thiếu nước nên có bộ Thủy (氵); Uống (喝) dùng miệng nên có bộ Khẩu (口)!",
+    "lesson": 25
+  }
+]

@@ -1,0 +1,208 @@
+[
+  {
+    "id": "hsk3-009",
+    "hsk": 3,
+    "hanzi": "参加",
+    "pinyin": "cānjiā",
+    "hanViet": "tham gia",
+    "meaning": "tham gia, tham dự",
+    "topic": "Hoạt động",
+    "collocations": [
+      "参加比赛 (tham gia cuộc thi)",
+      "参加会议 (dự họp)"
+    ],
+    "example": "欢迎大家参加今天的讨论。",
+    "examplePinyin": "Huānyíng dàjiā cānjiā jīntiān de tǎolùn.",
+    "exampleMeaning": "Hoan nghênh mọi người tham gia buổi thảo luận hôm nay.",
+    "mnemonic": "Cùng góp mặt (参) thêm sức lực và tiếng nói (力+口 = 加).",
+    "lesson": 20
+  },
+  {
+    "id": "hsk3-003",
+    "hsk": 3,
+    "hanzi": "认真",
+    "pinyin": "rènzhēn",
+    "hanViet": "nhận chân",
+    "meaning": "nghiêm túc, chăm chỉ",
+    "topic": "Thái độ",
+    "collocations": [
+      "认真学习 (học nghiêm túc)",
+      "工作认真 (làm việc cẩn thận)"
+    ],
+    "example": "她做每一件事都非常认真。",
+    "examplePinyin": "Tā zuò měi yí jiàn shì dōu fēicháng rènzhēn.",
+    "exampleMeaning": "Cô ấy làm bất cứ việc gì cũng vô cùng nghiêm túc.",
+    "mnemonic": "Nhận thức bằng lời (认) và giữ trọn sự chân thật (真).",
+    "lesson": 24
+  },
+  {
+    "id": "hsk3-001",
+    "hsk": 3,
+    "hanzi": "环境",
+    "pinyin": "huánjìng",
+    "hanViet": "hoàn cảnh",
+    "meaning": "môi trường, hoàn cảnh",
+    "topic": "Xã hội",
+    "collocations": [
+      "保护环境 (bảo vệ môi trường)",
+      "工作环境 (môi trường làm việc)"
+    ],
+    "example": "这里的学习环境非常安静。",
+    "examplePinyin": "Zhèlǐ de xuéxí huánjìng fēicháng ānjìng.",
+    "exampleMeaning": "Môi trường học tập ở đây rất yên tĩnh.",
+    "mnemonic": "Vòng ngọc bao quanh (王 -> 环) vùng đất biên giới (土+竟 -> 境)."
+  },
+  {
+    "id": "hsk3-002",
+    "hsk": 3,
+    "hanzi": "习惯",
+    "pinyin": "xíguàn",
+    "hanViet": "tập quán",
+    "meaning": "thói quen; quen với",
+    "topic": "Đời sống",
+    "collocations": [
+      "好习惯 (thói quen tốt)",
+      "习惯早起 (quen dậy sớm)"
+    ],
+    "example": "我已经习惯了北京的天气。",
+    "examplePinyin": "Wǒ yǐjīng xíguàn le Běijīng de tiānqì.",
+    "exampleMeaning": "Tôi đã quen với thời tiết ở Bắc Kinh rồi.",
+    "mnemonic": "Tập đi tập lại (习) thành nếp quen trong lòng (忄+贯 = 惯)."
+  },
+  {
+    "id": "hsk3-004",
+    "hsk": 3,
+    "hanzi": "决定",
+    "pinyin": "juédìng",
+    "hanViet": "quyết định",
+    "meaning": "quyết định",
+    "topic": "Hành động",
+    "collocations": [
+      "做决定 (đưa ra quyết định)",
+      "决定去留学 (quyết định đi du học)"
+    ],
+    "example": "我决定明年去中国留学。",
+    "examplePinyin": "Wǒ juédìng míngnián qù Zhōngguó liúxué.",
+    "exampleMeaning": "Tôi quyết định năm sau đi du học Trung Quốc.",
+    "mnemonic": "Dòng nước phá bờ dứt khoát (决) rồi an định dưới mái nhà (宀 -> 定)."
+  },
+  {
+    "id": "hsk3-005",
+    "hsk": 3,
+    "hanzi": "放心",
+    "pinyin": "fàngxīn",
+    "hanViet": "phóng tâm",
+    "meaning": "yên tâm",
+    "topic": "Cảm xúc",
+    "collocations": [
+      "请放心 (xin hãy yên tâm)",
+      "对她很放心 (rất yên tâm về cô ấy)"
+    ],
+    "example": "你放心吧，这件事交给我。",
+    "examplePinyin": "Nǐ fàngxīn ba, zhè jiàn shì jiāo gěi wǒ.",
+    "exampleMeaning": "Bạn cứ yên tâm đi, việc này giao cho tôi.",
+    "mnemonic": "Buông lỏng (放) nỗi lo trong trái tim (心) xuống."
+  },
+  {
+    "id": "hsk3-006",
+    "hsk": 3,
+    "hanzi": "着急",
+    "pinyin": "zháojí",
+    "hanViet": "trước cấp",
+    "meaning": "sốt ruột, lo lắng",
+    "topic": "Cảm xúc",
+    "collocations": [
+      "别着急 (đừng sốt ruột)",
+      "急得哭了 (cuống đến phát khóc)"
+    ],
+    "example": "离火车开还有一小时，你别着急。",
+    "examplePinyin": "Lí huǒchē kāi hái yǒu yì xiǎoshí, nǐ bié zháojí.",
+    "exampleMeaning": "Còn 1 tiếng nữa tàu mới chạy, bạn đừng sốt ruột.",
+    "mnemonic": "Lòng (心 dưới chữ 急) nóng như lửa đốt."
+  },
+  {
+    "id": "hsk3-007",
+    "hsk": 3,
+    "hanzi": "满意",
+    "pinyin": "mǎnyì",
+    "hanViet": "mãn ý",
+    "meaning": "hài lòng, vừa ý",
+    "topic": "Cảm xúc",
+    "collocations": [
+      "非常满意 (rất hài lòng)",
+      "对结果满意 (hài lòng với kết quả)"
+    ],
+    "example": "经理对我们这次的方案很满意。",
+    "examplePinyin": "Jīnglǐ duì wǒmen zhè cì de fāng'àn hěn mǎnyì.",
+    "exampleMeaning": "Giám đốc rất hài lòng với phương án lần này của chúng tôi.",
+    "mnemonic": "Nước đầy tràn (氵-> 满) đúng như ý nguyện trong tim (意)."
+  },
+  {
+    "id": "hsk3-008",
+    "hsk": 3,
+    "hanzi": "影响",
+    "pinyin": "yǐngxiǎng",
+    "hanViet": "ảnh hưởng",
+    "meaning": "ảnh hưởng, tác động",
+    "topic": "Xã hội",
+    "collocations": [
+      "受影响 (chịu ảnh hưởng)",
+      "产生影响 (tạo ra ảnh hưởng)"
+    ],
+    "example": "睡眠不足会影响第二天的工作。",
+    "examplePinyin": "Shuìmián bùzú huì yǐngxiǎng dì-èr tiān de gōngzuò.",
+    "exampleMeaning": "Thiếu ngủ sẽ ảnh hưởng đến công việc ngày hôm sau.",
+    "mnemonic": "Như bóng hình (彡 -> 影) và tiếng vang vọng lại (口+向 -> 响)."
+  },
+  {
+    "id": "hsk3-010",
+    "hsk": 3,
+    "hanzi": "安排",
+    "pinyin": "ānpái",
+    "hanViet": "an bài",
+    "meaning": "sắp xếp, bố trí",
+    "topic": "Công việc",
+    "collocations": [
+      "安排时间 (sắp xếp thời gian)",
+      "听从安排 (theo sự sắp xếp)"
+    ],
+    "example": "下周的日程我已经安排好了。",
+    "examplePinyin": "Xià zhōu de rìchéng wǒ yǐjīng ānpái hǎo le.",
+    "exampleMeaning": "Lịch trình tuần tới tôi đã sắp xếp ổn thỏa rồi.",
+    "mnemonic": "Giữ yên ổn (安) và dùng tay (扌) xếp đặt ngay hàng thẳng lối (排)."
+  },
+  {
+    "id": "hsk3-011",
+    "hsk": 3,
+    "hanzi": "经验",
+    "pinyin": "jīngyàn",
+    "hanViet": "kinh nghiệm",
+    "meaning": "kinh nghiệm",
+    "topic": "Công việc",
+    "collocations": [
+      "工作经验 (kinh nghiệm làm việc)",
+      "积累经验 (tích lũy kinh nghiệm)"
+    ],
+    "example": "张老师有二十年的教学经验。",
+    "examplePinyin": "Zhāng lǎoshī yǒu èrshí nián de jiàoxué jīngyàn.",
+    "exampleMeaning": "Thầy Trương có 20 năm kinh nghiệm giảng dạy.",
+    "mnemonic": "Sợi tơ dệt dọc (纟-> 经) và con ngựa đã qua thử thách kiểm chứng (马 -> 验)."
+  },
+  {
+    "id": "hsk3-012",
+    "hsk": 3,
+    "hanzi": "办法",
+    "pinyin": "bànfǎ",
+    "hanViet": "biện pháp",
+    "meaning": "cách giải quyết, biện pháp",
+    "topic": "Tư duy",
+    "collocations": [
+      "想办法 (nghĩ cách)",
+      "好办法 (cách hay)"
+    ],
+    "example": "别担心，我们一定能找到办法。",
+    "examplePinyin": "Bié dānxīn, wǒmen yídìng néng zhǎodào bànfǎ.",
+    "exampleMeaning": "Đừng lo lắng, chúng ta nhất định sẽ tìm ra cách.",
+    "mnemonic": "Dùng sức lực cùng hai giọt mồ hôi (力 + hai chấm = 办) tìm ra phương pháp (法)."
+  }
+]

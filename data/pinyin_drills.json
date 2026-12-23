@@ -1,0 +1,180 @@
+{
+  "groups": [
+    {
+      "id": "zcs",
+      "title": "Nhóm âm đầu lưỡi thẳng: z · c · s",
+      "tip": "Đặt đầu lưỡi chạm nhẹ mặt sau răng cửa trên. 'z' không bật hơi, 'c' BẬT HƠI mạnh, 's' xì hơi nhẹ. Khi đi với 'i' (zi, ci, si) đọc là ư, tuyệt đối không đọc thành i!",
+      "videoUrl": "https://www.youtube.com/watch?v=v5sAClf7gTk&list=PLbGRE6dBnYmIqmsQO3u-7DJzwt7IC6X6W",
+      "items": [
+        {
+          "py": "zǎo",
+          "hanzi": "早",
+          "vi": "chào buổi sáng / sớm",
+          "note": "Không bật hơi"
+        },
+        {
+          "py": "cǎo",
+          "hanzi": "草",
+          "vi": "cỏ cây",
+          "note": "Bật hơi mạnh!"
+        },
+        {
+          "py": "sǎo",
+          "hanzi": "扫",
+          "vi": "quét (mã QR / nhà)",
+          "note": "Xì hơi tự nhiên"
+        },
+        {
+          "py": "zì",
+          "hanzi": "字",
+          "vi": "chữ viết",
+          "note": "i đọc âm ư (tự)"
+        },
+        {
+          "py": "cì",
+          "hanzi": "次",
+          "vi": "lần, lượt",
+          "note": "Bật hơi + âm ư"
+        },
+        {
+          "py": "sì",
+          "hanzi": "四",
+          "vi": "số 4",
+          "note": "Thanh 4 dứt khoát"
+        }
+      ]
+    },
+    {
+      "id": "zhchshr",
+      "title": "Nhóm âm cong lưỡi: zh · ch · sh · r",
+      "tip": "Uốn cong đầu lưỡi chạm vòm ngạc cứng phía trên. 'zh' không bật hơi, 'ch' BẬT HƠI mạnh, 'sh' xát cong lưỡi, 'r' rung nhẹ không chạm chặt.",
+      "videoUrl": "https://www.youtube.com/watch?v=L4BaioI3lAc&list=PLbGRE6dBnYmIqmsQO3u-7DJzwt7IC6X6W",
+      "items": [
+        {
+          "py": "zhī",
+          "hanzi": "知",
+          "vi": "biết (知道)",
+          "note": "Cong lưỡi không bật hơi"
+        },
+        {
+          "py": "chī",
+          "hanzi": "吃",
+          "vi": "ăn",
+          "note": "Cong lưỡi + BẬT HƠI"
+        },
+        {
+          "py": "shī",
+          "hanzi": "师",
+          "vi": "thầy cô (老师)",
+          "note": "Cong lưỡi xì hơi"
+        },
+        {
+          "py": "rè",
+          "hanzi": "热",
+          "vi": "nóng",
+          "note": "Cong lưỡi mở hàm"
+        },
+        {
+          "py": "zhǎo",
+          "hanzi": "找",
+          "vi": "tìm kiếm / thối tiền",
+          "note": "Phân biệt với zǎo (早)"
+        },
+        {
+          "py": "shí",
+          "hanzi": "十",
+          "vi": "số 10",
+          "note": "Phân biệt với sì (四 - số 4)!"
+        }
+      ]
+    },
+    {
+      "id": "jqx",
+      "title": "Nhóm âm mặt lưỡi: j · q · x (+ quy tắc ü)",
+      "tip": "Đầu lưỡi hạ xuống chạm sau răng cửa dưới, nâng MẶT LƯỠI lên. 'q' BẬT HƠI mạnh! Lưu ý vàng: j, q, x đi với u thực chất là âm tròn môi ü (ju, qu, xu)!",
+      "videoUrl": "https://www.youtube.com/watch?v=GA8KsAX476M&list=PLbGRE6dBnYmIqmsQO3u-7DJzwt7IC6X6W",
+      "items": [
+        {
+          "py": "jī",
+          "hanzi": "机",
+          "vi": "máy móc / sân bay",
+          "note": "Mặt lưỡi êm, không bật hơi"
+        },
+        {
+          "py": "qī",
+          "hanzi": "七",
+          "vi": "số 7",
+          "note": "Mặt lưỡi BẬT HƠI mạnh!"
+        },
+        {
+          "py": "xī",
+          "hanzi": "西",
+          "vi": "phía Tây / đồ vật",
+          "note": "Xát mặt lưỡi êm"
+        },
+        {
+          "py": "qù",
+          "hanzi": "去",
+          "vi": "đi",
+          "note": "u sau q đọc tròn môi là ü!"
+        },
+        {
+          "py": "xué",
+          "hanzi": "学",
+          "vi": "học tập",
+          "note": "xue = x + üe (tròn môi)"
+        },
+        {
+          "py": "jiàn",
+          "hanzi": "见",
+          "vi": "gặp mặt",
+          "note": "Thanh 4 dứt khoát"
+        }
+      ]
+    },
+    {
+      "id": "tones_sandhi",
+      "title": "Thanh 4, Thanh nhẹ & Biến điệu (3+3, 不, 一)",
+      "tip": "Thanh 4 phải đọc dứt khoát từ cao xuống thấp. Thanh nhẹ đọc ngắn = 1/2 âm thường. Hai thanh 3 đi liền (3+3) đọc thành (2+3). Chữ 不 trước thanh 4 đổi thành bú!",
+      "videoUrl": "https://www.youtube.com/watch?v=4DQY3Ozrtgw&list=PLbGRE6dBnYmIqmsQO3u-7DJzwt7IC6X6W",
+      "items": [
+        {
+          "py": "nǐ hǎo",
+          "hanzi": "你好",
+          "vi": "xin chào",
+          "note": "3 + 3 → đọc thành ní hǎo"
+        },
+        {
+          "py": "bú kèqi",
+          "hanzi": "不客气",
+          "vi": "đừng khách sáo",
+          "note": "不 trước kè (thanh 4) → bú + qi thanh nhẹ"
+        },
+        {
+          "py": "yíxià",
+          "hanzi": "一下",
+          "vi": "một lát",
+          "note": "一 trước thanh 4 → đọc yí"
+        },
+        {
+          "py": "yìbēi",
+          "hanzi": "一杯",
+          "vi": "một cốc",
+          "note": "一 trước thanh 1/2/3 → đọc yì"
+        },
+        {
+          "py": "māma",
+          "hanzi": "妈妈",
+          "vi": "mẹ",
+          "note": "Âm thứ 2 đọc thanh nhẹ ngắn gọn"
+        },
+        {
+          "py": "xiànzài",
+          "hanzi": "现在",
+          "vi": "bây giờ",
+          "note": "2 thanh 4 liên tiếp rơi mạnh dứt khoát"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+[
+  {
+    "id": "cf-01",
+    "hsk": 1,
+    "keyTip": "Chữ 卖 (bán) có thêm chữ thập (十) trên đầu: phải có hàng hóa chất lên mới đem BÁN được!",
+    "items": [
+      {
+        "ch": "买",
+        "py": "mǎi",
+        "hv": "mãi",
+        "vi": "mua"
+      },
+      {
+        "ch": "卖",
+        "py": "mài",
+        "hv": "mại",
+        "vi": "bán"
+      }
+    ]
+  },
+  {
+    "id": "cf-02",
+    "hsk": 1,
+    "keyTip": "Chữ 牛 (con trâu) có nét sổ đâm XUYÊN lên trên đầu như sừng trâu nhô lên; chữ 午 (buổi trưa) đầu phẳng không nhô!",
+    "items": [
+      {
+        "ch": "午",
+        "py": "wǔ",
+        "hv": "ngọ",
+        "vi": "buổi trưa (中午)"
+      },
+      {
+        "ch": "牛",
+        "py": "niú",
+        "hv": "ngưu",
+        "vi": "con trâu/bò (牛奶)"
+      }
+    ]
+  },
+  {
+    "id": "cf-03",
+    "hsk": 2,
+    "keyTip": "Khát (渴) cần NƯỚC nên bên trái là 3 chấm thủy (氵); Uống (喝) dùng MIỆNG nên bên trái là bộ khẩu (口)!",
+    "items": [
+      {
+        "ch": "喝",
+        "py": "hē",
+        "hv": "hát",
+        "vi": "uống (喝水)"
+      },
+      {
+        "ch": "渴",
+        "py": "kě",
+        "hv": "khát",
+        "vi": "khát nước (口渴)"
+      }
+    ]
+  },
+  {
+    "id": "cf-04",
+    "hsk": 2,
+    "keyTip": "晴 (trời nắng) bên trái là Mặt trời (日); 睛 (đôi mắt) bên trái là Con mắt (目 - có 2 gạch bên trong)!",
+    "items": [
+      {
+        "ch": "晴",
+        "py": "qíng",
+        "hv": "tình",
+        "vi": "trời nắng (晴天)"
+      },
+      {
+        "ch": "睛",
+        "py": "jīng",
+        "hv": "tinh",
+        "vi": "con mắt (眼睛)"
+      }
+    ]
+  },
+  {
+    "id": "cf-05",
+    "hsk": 2,
+    "keyTip": "己 (kỷ - bản thân) miệng HỞ hẳn; 已 (dĩ - đã rồi) nhô lên MỘT NỬA; 巳 (tỵ) ĐÓNG KÍN hoàn toàn!",
+    "items": [
+      {
+        "ch": "己",
+        "py": "jǐ",
+        "hv": "kỷ",
+        "vi": "tự mình (自己)"
+      },
+      {
+        "ch": "已",
+        "py": "yǐ",
+        "hv": "dĩ",
+        "vi": "đã rồi (已经)"
+      },
+      {
+        "ch": "巳",
+        "py": "sì",
+        "hv": "tỵ",
+        "vi": "chi Tỵ (rắn)"
+      }
+    ]
+  },
+  {
+    "id": "cf-06",
+    "hsk": 1,
+    "keyTip": "大 (to lớn - người dang tay); 太 (quá - thêm chấm dưới chân); 犬 (chó - chấm nằm trên vai phải)!",
+    "items": [
+      {
+        "ch": "大",
+        "py": "dà",
+        "hv": "đại",
+        "vi": "to, lớn (大家)"
+      },
+      {
+        "ch": "太",
+        "py": "tài",
+        "hv": "thái",
+        "vi": "quá, lắm (太好了)"
+      },
+      {
+        "ch": "犬",
+        "py": "quǎn",
+        "hv": "khuyển",
+        "vi": "con chó"
+      }
+    ]
+  },
+  {
+    "id": "cf-07",
+    "hsk": 1,
+    "keyTip": "人 (người - nét phẩy tựa lên nét mác); 入 (vào - nét mác đè lên trên hướng vào trong); 八 (số 8 - tách rời hai bên)!",
+    "items": [
+      {
+        "ch": "人",
+        "py": "rén",
+        "hv": "nhân",
+        "vi": "con người"
+      },
+      {
+        "ch": "入",
+        "py": "rù",
+        "hv": "nhập",
+        "vi": "đi vào (入口)"
+      },
+      {
+        "ch": "八",
+        "py": "bā",
+        "hv": "bát",
+        "vi": "số tám"
+      }
+    ]
+  },
+  {
+    "id": "cf-08",
+    "hsk": 2,
+    "keyTip": "看 (xem) trên đầu là bàn tay (手) nét phẩy nghiêng; 着 (đang/trúng) trên đầu có 2 dấu chấm như sừng cừu (羊)!",
+    "items": [
+      {
+        "ch": "看",
+        "py": "kàn",
+        "hv": "khán",
+        "vi": "nhìn, đọc (看书)"
+      },
+      {
+        "ch": "着",
+        "py": "zhe / zháo",
+        "hv": "trước",
+        "vi": "đang / sốt ruột (着急)"
+      }
+    ]
+  },
+  {
+    "id": "cf-09",
+    "hsk": 1,
+    "keyTip": "休 (nghỉ ngơi) là người tựa gốc cây (木 trơn); 体 (cơ thể) có thêm 1 gạch ngang ở gốc cây (本 - gốc rễ cơ thể)!",
+    "items": [
+      {
+        "ch": "休",
+        "py": "xiū",
+        "hv": "hưu",
+        "vi": "nghỉ ngơi (休息)"
+      },
+      {
+        "ch": "体",
+        "py": "tǐ",
+        "hv": "thể",
+        "vi": "cơ thể (身体)"
+      }
+    ]
+  },
+  {
+    "id": "cf-10",
+    "hsk": 1,
+    "keyTip": "那 (kia, đó - không có miệng); 哪 (nào, ở đâu - có bộ Khẩu 口 ở bên trái để mở miệng HỎI)!",
+    "items": [
+      {
+        "ch": "那",
+        "py": "nà",
+        "hv": "na",
+        "vi": "kia, đó (那里)"
+      },
+      {
+        "ch": "哪",
+        "py": "nǎ",
+        "hv": "ná",
+        "vi": "nào, đâu? (哪里)"
+      }
+    ]
+  },
+  {
+    "id": "cf-11",
+    "hsk": 1,
+    "keyTip": "找 (tìm kiếm) bên trái là bộ Thủ (扌- dùng tay đi tìm); 我 (tôi) có nét phẩy trên đầu bên trái!",
+    "items": [
+      {
+        "ch": "我",
+        "py": "wǒ",
+        "hv": "ngã",
+        "vi": "tôi (我们)"
+      },
+      {
+        "ch": "找",
+        "py": "zhǎo",
+        "hv": "trảo",
+        "vi": "tìm kiếm (找工作)"
+      }
+    ]
+  },
+  {
+    "id": "cf-12",
+    "hsk": 3,
+    "keyTip": "未 (vị - chưa tới: cành trên NGẮN vì cây chưa lớn hết); 末 (mạt - cuối cùng: cành trên DÀI rộng hết cỡ)!",
+    "items": [
+      {
+        "ch": "未",
+        "py": "wèi",
+        "hv": "vị",
+        "vi": "chưa, tương lai (未来)"
+      },
+      {
+        "ch": "末",
+        "py": "mò",
+        "hv": "mạt",
+        "vi": "cuối cùng (周末 - cuối tuần)"
+      }
+    ]
+  },
+  {
+    "id": "cf-13",
+    "hsk": 2,
+    "keyTip": "右 (bên phải) dưới là cái miệng (口); 石 (hòn đá) nét phẩy nối từ gạch ngang không thò lên trên!",
+    "items": [
+      {
+        "ch": "右",
+        "py": "yòu",
+        "hv": "hữu",
+        "vi": "bên phải (右边)"
+      },
+      {
+        "ch": "石",
+        "py": "shí",
+        "hv": "thạch",
+        "vi": "hòn đá (石头)"
+      }
+    ]
+  },
+  {
+    "id": "cf-14",
+    "hsk": 2,
+    "keyTip": "鸟 (con chim) CÓ chấm mắt trắng bên trong; 乌 (quạ đen / tối đen) lông đen tuyền nên KHÔNG thấy chấm mắt!",
+    "items": [
+      {
+        "ch": "鸟",
+        "py": "niǎo",
+        "hv": "điểu",
+        "vi": "con chim (小鸟)"
+      },
+      {
+        "ch": "乌",
+        "py": "wū",
+        "hv": "ô",
+        "vi": "quạ, màu đen (乌云)"
+      }
+    ]
+  },
+  {
+    "id": "cf-15",
+    "hsk": 3,
+    "keyTip": "准 (chuẩn bị) bên trái là 2 chấm băng (冫); 谁 (ai?) dùng lời hỏi nên bên trái là bộ Ngôn (讠)!",
+    "items": [
+      {
+        "ch": "准",
+        "py": "zhǔn",
+        "hv": "chuẩn",
+        "vi": "chuẩn bị, đúng giờ (准备)"
+      },
+      {
+        "ch": "谁",
+        "py": "shuí / shéi",
+        "hv": "thùy",
+        "vi": "ai? (是谁)"
+      }
+    ]
+  },
+  {
+    "id": "cf-16",
+    "hsk": 3,
+    "keyTip": "Bộ ba cùng gốc 艮 (gèn): 很 (rất - bước chân 彳), 跟 (đi theo/cùng - bàn chân 足), 银 (bạc/ngân hàng - kim loại 钅)!",
+    "items": [
+      {
+        "ch": "很",
+        "py": "hěn",
+        "hv": "ngận",
+        "vi": "rất (很好)"
+      },
+      {
+        "ch": "跟",
+        "py": "gēn",
+        "hv": "cân",
+        "vi": "cùng với, đi theo (跟我来)"
+      },
+      {
+        "ch": "银",
+        "py": "yín",
+        "hv": "ngân",
+        "vi": "bạc, ngân hàng (银行)"
+      }
+    ]
+  }
+]

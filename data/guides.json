@@ -1,0 +1,87 @@
+[
+  {
+    "id": "gd-roadmap",
+    "type": "Cẩm nang học tập",
+    "title": "Lộ trình chiến lược chinh phục HSK 1–9 (Chuẩn HSK 3.0)",
+    "readMin": 5,
+    "summary": "Bản đồ phân bổ từ vựng, kỹ năng trọng tâm và thời lượng tự học thực tế cho từng giai đoạn Sơ cấp – Trung cấp – Cao cấp.",
+    "sections": [
+      {
+        "h": "1. Toàn cảnh khung HSK 3.0 (3 Bậc – 9 Cấp)",
+        "p": "Chuẩn HSK 3.0 chia năng lực tiếng Trung thành 3 bậc rõ rệt: Sơ cấp (HSK 1–3: giao tiếp sinh hoạt hàng ngày, ~2.245 từ), Trung cấp (HSK 4–6: thảo luận công việc, đọc báo chí, thành ngữ cốt lõi, lũy kế ~5.456 từ) và Cao cấp (HSK 7–9: học thuật, kinh doanh chuyên sâu, dịch thuật, lũy kế ~11.092 từ)."
+      },
+      {
+        "h": "2. Chiến lược vàng cho từng giai đoạn",
+        "p": "• Giai đoạn HSK 1–2: Tuyệt đối không học vẹt Pinyin! Hãy khóa chặt nền tảng phát âm, biến điệu thanh 3 và 50 bộ thủ cốt lõi ngay từ 200 chữ đầu tiên.\n• Giai đoạn HSK 3–4: Chuyển trọng tâm sang Nghe chép chính tả từng câu và Dựng câu (chữ 把, bổ ngữ kết quả/xu hướng). Tắt Pinyin mặc định để mắt quen mặt chữ.\n• Giai đoạn HSK 5–9: Học từ theo Cụm cố định (Collocations), phân biệt từ cận nghĩa và luyện Shadowing tốc độ thực tế để hình thành phản xạ tự nhiên."
+      }
+    ]
+  },
+  {
+    "id": "gd-method",
+    "type": "Cẩm nang học tập",
+    "title": "Vòng lặp Nghe – Đọc – Gõ – Viết nét: Phương pháp nhớ lâu gấp 3 lần",
+    "readMin": 4,
+    "summary": "Cách kết hợp thế mạnh nghe ngữ cảnh với chiết tự bộ thủ để không bao giờ học trước quên sau.",
+    "sections": [
+      {
+        "h": "1. Vì sao biết từ vựng mà nghe vẫn không ra?",
+        "p": "Não đọc bằng mắt và não nhận diện âm thanh là hai đường mòn thần kinh khác nhau. Khi làm bài Nghe chép chính tả (Dictation): bước 1 nghe toàn bài lấy bối cảnh, bước 2 nghe lẻ từng câu và tự gõ lại, bước 3 đối chiếu chỗ sai xem bạn sai do chưa biết từ, nhầm thanh điệu (thanh 1 vs 4, thanh 2 vs 3) hay gõ nhầm chữ đồng âm."
+      },
+      {
+        "h": "2. Khép kín bằng Ghép bộ thủ & Viết nét",
+        "p": "Ngay khi phát hiện 1 từ nghe sai hoặc quên mặt chữ, hãy chạm trực tiếp vào từ đó trên màn hình để xem Chiết tự bộ thủ, ghép mảnh Lego trong 3 giây và lưu vào Sổ tay từ yếu để hệ thống tự nhắc ôn vào ngày hôm sau."
+      }
+    ]
+  },
+  {
+    "id": "gd-hanzi-hack",
+    "type": "Kiến thức nền tảng",
+    "title": "Tuyệt chiêu diệt gọn 'Mù mặt chữ Hán' nhờ Họ chữ Hình – Thanh & Âm Hán Việt",
+    "readMin": 6,
+    "summary": "Giải mã quy luật 80% chữ Hán: 1 phần chỉ nghĩa + 1 phần chỉ âm đọc, tận dụng lợi thế độc quyền của người Việt.",
+    "sections": [
+      {
+        "h": "1. Đừng nhớ 12 nét lẻ — Hãy nhớ 2 mảnh Lego!",
+        "p": "Hơn 80% chữ Hán thông dụng là chữ Hình – Thanh (形声字). Ví dụ gốc 青 (thanh) luôn cho âm đọc qing/jing: ghép bộ Ngôn (讠) thành 请 (thỉnh - xin mời), ghép bộ Thủy (氵) thành 清 (thanh - nước trong), ghép bộ Tâm (忄) thành 情 (tình - tình cảm), ghép bộ Nhật (日) thành 晴 (tình - trời nắng), ghép bộ Mục (目) thành 睛 (tinh - con mắt). Học 1 gốc, bạn nắm trọn 6 chữ!"
+      },
+      {
+        "h": "2. Cầu nối Âm Hán Việt của người Việt",
+        "p": "Hầu hết từ ghép HSK 4–9 đều tương ứng trực tiếp 1:1 với từ Hán Việt trong tiếng Việt: 环境 (hoàn cảnh = môi trường), 责任 (trách nhiệm), 效率 (hiệu suất), 循序渐进 (tuần tự tiệm tiến). Nối chữ Hán -> Âm Hán Việt -> Nghĩa hiện đại giúp rút ngắn một nửa thời gian thuộc từ."
+      }
+    ]
+  },
+  {
+    "id": "gd-tones",
+    "type": "Kiến thức nền tảng",
+    "title": "Quy tắc Biến điệu Thanh 3, chữ 一 (yī) và chữ 不 (bù)",
+    "readMin": 4,
+    "summary": "Tổng hợp ngắn gọn toàn bộ quy tắc đổi thanh điệu khi nói thực tế để nghe chuẩn và nói mượt không bị cứng.",
+    "sections": [
+      {
+        "h": "1. Biến điệu của hai Thanh 3 đi liền nhau",
+        "p": "Khi hai âm tiết thanh 3 đứng cạnh nhau (3 + 3), âm đầu tiên đọc thành thanh 2 (2 + 3), nhưng khi viết Pinyin vẫn giữ nguyên dấu thanh 3! Ví dụ: 你好 viết là nǐ hǎo nhưng đọc thực tế như ní hǎo; 可以 (kěyǐ -> kéyǐ)."
+      },
+      {
+        "h": "2. Biến điệu của 不 (bù) và 一 (yī)",
+        "p": "• Chữ 不 (bù): Đứng trước thanh 4 sẽ đổi thành thanh 2 (bú). Ví dụ: 不是 (bú shì), 不客气 (bú kèqi). Đứng trước thanh 1, 2, 3 giữ nguyên là bù (不好 bù hǎo).\n• Chữ 一 (yī): Đếm số thứ tự đọc là yī (第一 dì-yī); đứng trước thanh 4 đọc thành thanh 2 (一个 yí gè, 一下 yíxià); đứng trước thanh 1, 2, 3 đọc thành thanh 4 (一杯茶 yì bēi chá, 一起 yìqǐ)."
+      }
+    ]
+  },
+  {
+    "id": "gd-particles",
+    "type": "Kiến thức nền tảng",
+    "title": "Phân biệt 3 trợ từ 的 · 得 · 地 và bộ 3 động thái 了 · 过 · 着",
+    "readMin": 5,
+    "summary": "Mẹo phân biệt trong 10 giây không bao giờ dùng nhầm khi làm bài Luyện đặt câu.",
+    "sections": [
+      {
+        "h": "1. Ba chữ 'de' đồng âm khác mặt chữ (的 · 得 · 地)",
+        "p": "• 的 (đích): Đứng TRƯỚC Danh từ (Tính/Đại + 的 + Danh) — VD: 我的书 (sách của tôi), 漂亮的花 (bông hoa đẹp).\n• 地 (địa): Đứng TRƯỚC Động từ để miêu tả cách thức (Tính + 地 + Động) — VD: 认真地学习 (học một cách nghiêm túc).\n• 得 (đắc): Đứng SAU Động từ để đánh giá mức độ/kết quả (Động + 得 + Tính) — VD: 跑得很快 (chạy rất nhanh)."
+      },
+      {
+        "h": "2. Ba trợ từ động thái (了 · 过 · 着)",
+        "p": "• 了 (le): Đánh dấu hành động đã hoàn thành hoặc trạng thái thay đổi (我吃饭了 - tôi ăn cơm rồi).\n• 过 (guo): Nhấn mạnh trải nghiệm TỪNG xảy ra trong quá khứ (我去过北京 - tôi từng đi Bắc Kinh rồi).\n• 着 (zhe): Nhấn mạnh trạng thái ĐANG duy trì tiếp diễn (门开着呢 - cửa đang mở kìa)."
+      }
+    ]
+  }
+]

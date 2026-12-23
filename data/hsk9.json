@@ -1,0 +1,82 @@
+[
+  {
+    "id": "hsk9-001",
+    "hsk": 9,
+    "hanzi": "抽丝剥茧",
+    "pinyin": "chōusī-bōjiǎn",
+    "hanViet": "trừu tơ bóc kén",
+    "meaning": "bóc tách tỉ mỉ từng lớp để tìm chân tướng",
+    "topic": "Văn chương & Phân tích",
+    "collocations": [
+      "抽丝剥茧地分析 (phân tích bóc tách từng lớp)"
+    ],
+    "example": "面对复杂的长难句，我们要学会抽丝剥茧地拆解结构。",
+    "examplePinyin": "Miànduì fùzá de chángnánjù, wǒmen yào xuéhuì chōusī-bōjiǎn de chāijiě jiégòu.",
+    "exampleMeaning": "Trước câu dài phức tạp, ta cần biết bóc tách từng lớp để giải phẫu cấu trúc.",
+    "mnemonic": "Rút từng sợi tơ (抽丝) và bóc từng lớp kén tằm (剥茧)."
+  },
+  {
+    "id": "hsk9-002",
+    "hsk": 9,
+    "hanzi": "潜心",
+    "pinyin": "qiánxīn",
+    "hanViet": "tiềm tâm",
+    "meaning": "toàn tâm toàn ý, chuyên tâm sâu sắc",
+    "topic": "Học thuật",
+    "collocations": [
+      "潜心研究 (chuyên tâm nghiên cứu)"
+    ],
+    "example": "经过十年潜心钻研，团队终于取得了突破。",
+    "examplePinyin": "Jīngguò shí nián qiánxīn zuānyán, tuánduì zhōngyú qǔdé le tūpò.",
+    "exampleMeaning": "Sau 10 năm chuyên tâm nghiên cứu sâu, nhóm cuối cùng đã đạt đột phá.",
+    "mnemonic": "Lắng sâu tâm trí như lặn dưới đáy nước (潜 + 心)."
+  },
+  {
+    "id": "hsk9-003",
+    "hsk": 9,
+    "hanzi": "鞭辟入里",
+    "pinyin": "biānpì-rùlǐ",
+    "hanViet": "tiên tịch nhập lý",
+    "meaning": "phân tích sắc sảo, thấu tận cốt tủy",
+    "topic": "Bình luận",
+    "collocations": [
+      "分析得鞭辟入里 (phân tích sắc sảo thấu đáo)"
+    ],
+    "example": "这篇文章对汉字演变的剖析可谓鞭辟入里。",
+    "examplePinyin": "Zhè piān wénzhāng duì Hànzì yǎnbiàn de pōuxī kěwèi biānpì-rùlǐ.",
+    "exampleMeaning": "Bài viết này mổ xẻ sự biến đổi của chữ Hán quả thực sắc sảo thấu tận cốt lõi.",
+    "mnemonic": "Chạm khắc thúc đẩy (鞭辟) đi sâu vào tận lớp bên trong (入里)."
+  },
+  {
+    "id": "hsk9-004",
+    "hsk": 9,
+    "hanzi": "统筹兼顾",
+    "pinyin": "tǒngchóu-jiāngù",
+    "hanViet": "thống trù kiêm cố",
+    "meaning": "quy hoạch tổng thể và chiếu cố toàn diện các mặt",
+    "topic": "Quản trị",
+    "collocations": [
+      "统筹兼顾各项任务 (cân đối tổng thể mọi nhiệm vụ)"
+    ],
+    "example": "制定学习计划应当统筹兼顾输入与复习。",
+    "examplePinyin": "Zhìdìng xuéxí jìhuà yīngdāng tǒngchóu-jiāngù shūrù yǔ fùxí.",
+    "exampleMeaning": "Lập kế hoạch học tập cần quy hoạch tổng thể cả nạp bài mới lẫn ôn bài cũ.",
+    "mnemonic": "Gom chung tính toán (统筹) đồng thời ngoái nhìn chăm sóc cả đôi bên (兼顾)."
+  },
+  {
+    "id": "hsk9-005",
+    "hsk": 9,
+    "hanzi": "返璞归真",
+    "pinyin": "fǎnpú-guīzhēn",
+    "hanViet": "phản phác quy chân",
+    "meaning": "trở về vẻ mộc mạc chân nguyên ban đầu",
+    "topic": "Triết lý",
+    "collocations": [
+      "语言表达返璞归真 (diễn đạt giản dị mà chân thực)"
+    ],
+    "example": "真正高级的表达往往不是堆砌辞藻，而是返璞归真。",
+    "examplePinyin": "Zhēnzhèng gāojí de biǎodá wǎngwǎng bú shì duīqì cízǎo, ér shì fǎnpú-guīzhēn.",
+    "exampleMeaning": "Diễn đạt cao cấp thực sự thường không phải chất đống từ hoa mỹ, mà là trở về sự giản dị chân thực.",
+    "mnemonic": "Quay về viên ngọc thô chưa đẽo gọt (王 -> 璞) và trở lại bản chân (归真)."
+  }
+]
