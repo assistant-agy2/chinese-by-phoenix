@@ -423,3 +423,39 @@ Trả về đúng JSON:
     })),
   };
 }
+
+/**
+ * Transcribe recorded Mandarin Chinese audio using Groq Whisper Free API (works on iPhone Safari, Android & PC!)
+ * Returns { transcript, provider } or null if no Groq key is configured.
+ */
+export async function transcribeChineseAudio(blob, apiKey = '', promptHint = '') {
+  if (!blob || blob.size < 400) return null;
+  if (detectAiProvider(apiKey) !== 'groq') return null;
+
+  const mime = (blob.type || 'audio/mp4').toLowerCase();
+  const ext = mime.includes('webm') ? 'webm' : mime.includes('ogg') ? 'ogg' : mime.includes('wav') ? 'wav' : 'm4a';
+  const fd = new FormData();
+  fd.append('file', blob, `speech.${ext}`);
+  fd.append('model', 'whisper-large-v3-turbo');
+  fd.append('language', 'zh');
+  fd.append('response_format', 'json');
+  if (promptHint) {
+    fd.append('prompt', promptHint.slice(0, 120));
+  }
+
+  const res = await fetch('https://api.groq.com/openai/v1/audio/transcriptions', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${apiKey.trim()}`,
+    },
+    body: fd,
+  });
+  if (!res.ok) {
+    throw new Error(`Whisper lỗi (${res.status})`);
+  }
+  const data = await res.json();
+  return {
+    transcript: (data?.text || '').trim(),
+    provider: 'Groq Whisper',
+  };
+}

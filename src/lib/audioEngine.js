@@ -155,11 +155,13 @@ export async function speakSyllableBySyllable(sentence = '', voice = 'zh-CN-Xiao
 }
 
 /**
- * iOS-safe Voice Recorder for Shadowing Auto-Compare Loop
+ * iOS-safe Voice Recorder for Shadowing & Pronunciation Scoring
+ * - Uses timeslice (250ms) so iOS WebKit flushes audio chunks incrementally.
+ * - Includes hard 1.4s safety timeout on stop() so the button NEVER freezes on iPhone Safari!
  */
 export async function createVoiceRecorder() {
   const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-  const mimeCandidates = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/aac'];
+  const mimeCandidates = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/aac'];
   const mimeType = mimeCandidates.find((m) => window.MediaRecorder?.isTypeSupported?.(m)) || '';
   const recorder = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream);
   const chunks = [];
@@ -168,23 +170,64 @@ export async function createVoiceRecorder() {
     if (e.data && e.data.size > 0) chunks.push(e.data);
   };
 
+  const cleanupTracks = () => {
+    try {
+      stream.getTracks().forEach((t) => {
+        try {
+          t.stop();
+        } catch {}
+      });
+    } catch {}
+  };
+
   return {
     start() {
       chunks.length = 0;
-      recorder.start();
+      try {
+        recorder.start(250);
+      } catch {
+        recorder.start();
+      }
+    },
+    abort() {
+      try {
+        if (recorder.state !== 'inactive') recorder.stop();
+      } catch {}
+      cleanupTracks();
     },
     stop() {
       return new Promise((resolve) => {
-        recorder.onstop = () => {
-          stream.getTracks().forEach((t) => t.stop());
-          const blob = new Blob(chunks, { type: recorder.mimeType || 'audio/mp4' });
+        let settled = false;
+        const finish = () => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(hardTimer);
+          cleanupTracks();
+          if (!chunks.length) {
+            resolve({ blob: null, url: '' });
+            return;
+          }
+          const finalMime = recorder.mimeType || mimeType || 'audio/mp4';
+          const blob = new Blob(chunks, { type: finalMime });
           const url = URL.createObjectURL(blob);
           resolve({ blob, url });
         };
-        if (recorder.state !== 'inactive') recorder.stop();
-        else {
-          stream.getTracks().forEach((t) => t.stop());
-          resolve({ blob: null, url: '' });
+
+        const hardTimer = setTimeout(finish, 1400);
+        recorder.onstop = finish;
+        recorder.onerror = finish;
+
+        try {
+          if (recorder.state !== 'inactive') {
+            try {
+              recorder.requestData?.();
+            } catch {}
+            recorder.stop();
+          } else {
+            finish();
+          }
+        } catch {
+          finish();
         }
       });
     },

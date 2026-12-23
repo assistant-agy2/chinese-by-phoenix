@@ -157,6 +157,28 @@ export function computeUpdatedWordProgress(cur = {}, delta = 0, writeScores = nu
   };
 }
 
+export const UNLEARNED_SNOOZE_MS = 5 * 86400 * 1000;
+
+/**
+ * Check whether a word is currently locked as "Chưa học":
+ *  - `true`: manually locked in Vocab Sheet (permanent until unchecked)
+ *  - `number` (timestamp): snoozed from Review for 5 days, automatically unlocks once `now >= ts`!
+ */
+export function isWordUnlearnedActive(unlearnedMap = {}, wordId, now = Date.now()) {
+  const v = unlearnedMap?.[wordId];
+  if (v === true) return true;
+  if (typeof v === 'number' && v > now) return true;
+  return false;
+}
+
+export function getUnlearnedDaysLeft(unlearnedMap = {}, wordId, now = Date.now()) {
+  const v = unlearnedMap?.[wordId];
+  if (typeof v === 'number' && v > now) {
+    return Math.max(1, Math.ceil((v - now) / 86400000));
+  }
+  return 0;
+}
+
 /**
  * Select Smart Daily Review Queue with anti-burnout cap (default max 10 words/day!)
  * Priority:
@@ -178,7 +200,7 @@ export function buildDueReviewQueue({
   const candidates = [];
 
   for (const w of vocabList) {
-    if (unlearnedMap?.[w.id]) continue; // Strictly exclude words marked "Chưa học"!
+    if (isWordUnlearnedActive(unlearnedMap, w.id, now)) continue; // Strictly exclude active "Chưa học"!
     const p = vocabProgress[w.id];
     const isWeak = weakSet.has(w.hanzi);
     if (!p && !isWeak) continue;

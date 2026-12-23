@@ -61,6 +61,7 @@ export default function App() {
   const [mixedReviewModalOpen, setMixedReviewModalOpen] = useState(false);
   const [forceReviewSignal, setForceReviewSignal] = useState(0);
   const [externalLessonSignal, setExternalLessonSignal] = useState(null);
+  const [jumpSpeakWordSignal, setJumpSpeakWordSignal] = useState(null);
 
   const [sharedData, setSharedData] = useState(makeEmptySharedData);
   const [profileData, setProfileData] = useState(() => makeEmptyProfileData(1));
@@ -550,8 +551,8 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100">
-      {/* Sticky Indigo-Slate Top Header */}
-      <header className="sticky top-0 z-30 backdrop-blur-md bg-white/85 dark:bg-slate-900/85 border-b border-slate-200/80 dark:border-slate-800">
+      {/* Sticky Indigo-Slate Top Header (with iOS Dynamic Island / Notch safe-top padding!) */}
+      <header className="sticky top-0 z-30 safe-top backdrop-blur-md bg-white/85 dark:bg-slate-900/85 border-b border-slate-200/80 dark:border-slate-800">
         <div className="max-w-5xl mx-auto px-3 sm:px-5 h-13 sm:h-14 py-2 flex items-center justify-between gap-2">
           <div
             onClick={() => setActiveTab('home')}
@@ -717,7 +718,10 @@ export default function App() {
             lessons={combinedLessons}
             topicCatalog={topicCatalog}
             pinyinDrills={pinyinDrills}
+            vocab={combinedVocab}
+            unlearnedMap={profileData?.unlearnedIds || {}}
             initialSubMode={listenInitSubMode}
+            jumpSpeakWordSignal={jumpSpeakWordSignal}
             targetHsk={targetHsk}
             profileData={profileData}
             geminiKey={geminiKey}
@@ -778,6 +782,41 @@ export default function App() {
                 });
                 return { ...prev, unlearnedIds: nextMap };
               });
+            }}
+            onMarkKnownPermanent={(wordId) => {
+              saveProfileAndQueueSync((prev) => {
+                const nextUn = { ...(prev.unlearnedIds || {}) };
+                delete nextUn[wordId];
+                const cur = prev.vocabProgress?.[wordId] || {};
+                return {
+                  ...prev,
+                  unlearnedIds: nextUn,
+                  vocabProgress: {
+                    ...(prev.vocabProgress || {}),
+                    [wordId]: {
+                      ...cur,
+                      level: 5,
+                      graduated: true,
+                      nextReviewAt: null,
+                      updatedAt: Date.now(),
+                    },
+                  },
+                };
+              });
+            }}
+            onSnoozeUnlearned5Days={(wordId, untilTs) => {
+              saveProfileAndQueueSync((prev) => ({
+                ...prev,
+                unlearnedIds: {
+                  ...(prev.unlearnedIds || {}),
+                  [wordId]: untilTs,
+                },
+              }));
+            }}
+            onSpeakSingleWord={(wordId) => {
+              setListenInitSubMode('words');
+              setJumpSpeakWordSignal({ wordId, ts: Date.now() });
+              setActiveTab('listen');
             }}
             onUpdateRadicalProgress={(radChar, patch) => {
               saveProfileAndQueueSync((prev) => ({

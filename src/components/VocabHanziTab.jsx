@@ -33,9 +33,12 @@ export default function VocabHanziTab({
   forceOpenReviewSignal = 0,
   externalLessonSignal = null,
   onUpdateWordProgress,
+  onMarkKnownPermanent,
+  onSnoozeUnlearned5Days,
   onSetWordsUnlearned,
   onUpdateRadicalProgress,
   onToggleMastered,
+  onSpeakSingleWord,
   onUpsertCustomWord,
   onBulkAddCustomWords,
   onDeleteCustomWord,
@@ -276,15 +279,21 @@ export default function VocabHanziTab({
 
   return (
     <div className="space-y-3.5 anim-fade-up">
-      {/* Compact Single-Row Sub-Navigation + Tight HSK Picker */}
-      <div className={cx(CARD, 'p-2.5 sm:p-3 flex items-center justify-between gap-2 flex-wrap')}>
+      {/* Mobile-First 2-Row Stack on Small Screens (NO squished menu!) + 1-Row on Desktop */}
+      <div className={cx(CARD, 'p-2.5 sm:p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2')}>
+        <div className="flex items-center justify-between gap-2 sm:order-2 shrink-0">
+          <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 sm:hidden">
+            Cấp độ học
+          </span>
+          <HskStepperPicker value={targetHsk} onChange={onChangeTargetHsk} />
+        </div>
         <Segmented
           value={subTab}
           onChange={(t) => {
             setJumpWordId('');
             setSubTab(t);
           }}
-          className="flex-1 min-w-0"
+          className="w-full sm:flex-1 sm:min-w-0 sm:order-1"
           options={[
             { value: 'review', label: 'Ôn tập', icon: 'fa-brain', badge: dueCount },
             { value: 'sheet', label: 'Kho từ', icon: 'fa-table-list' },
@@ -296,7 +305,6 @@ export default function VocabHanziTab({
             { value: 'reflex', label: 'Phản xạ 2s', icon: 'fa-bolt' },
           ]}
         />
-        <HskStepperPicker value={targetHsk} onChange={onChangeTargetHsk} />
       </div>
 
       {/* ================= 1. STRICT 3-MODE ACTIVE RECALL REVIEW ================= */}
@@ -312,6 +320,8 @@ export default function VocabHanziTab({
           targetHsk={targetHsk}
           dark={dark}
           onUpdateWordProgress={onUpdateWordProgress}
+          onMarkKnownPermanent={onMarkKnownPermanent}
+          onSnoozeUnlearned5Days={onSnoozeUnlearned5Days}
           onAddWeakWord={onAddWeakWord}
           onInspectChar={onInspectChar}
           onGoSheet={() => setSubTab('sheet')}
@@ -331,6 +341,7 @@ export default function VocabHanziTab({
           onChangeLessonFilter={setLessonFilter}
           targetHsk={targetHsk}
           onInspectChar={onInspectChar}
+          onSpeakSingleWord={onSpeakSingleWord}
           onJumpPracticeWord={(wid, dest) => {
             const idx = vocab.findIndex((w) => w.id === wid);
             if (idx >= 0) setWordIdx(idx);

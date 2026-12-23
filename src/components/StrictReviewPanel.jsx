@@ -10,7 +10,12 @@ import {
   Sound,
   stripPinyinTones,
 } from '../lib/pinyinUtils';
-import { buildDueReviewQueue } from '../lib/storageAndSync';
+import {
+  buildDueReviewQueue,
+  getLocalDateKey,
+  isWordUnlearnedActive,
+  UNLEARNED_SNOOZE_MS,
+} from '../lib/storageAndSync';
 import { Btn, CARD, cx, Segmented, SpeakButton } from './SharedUI';
 
 const DAILY_CAP = 10;
@@ -69,6 +74,8 @@ export default function StrictReviewPanel({
   targetHsk = 1,
   dark = true,
   onUpdateWordProgress,
+  onMarkKnownPermanent,
+  onSnoozeUnlearned5Days,
   onAddWeakWord,
   onInspectChar,
   onGoSheet,
@@ -106,15 +113,44 @@ export default function StrictReviewPanel({
     return Array.from(s).sort((a, b) => a - b);
   }, [vocab]);
 
-  // Filter out words marked "Chưa học" (unless user explicitly jumped to practice a specific word!)
+  // Filter out words marked "Chưa học" (permanent or active 5-day snooze) & words marked "Đã thuộc / Đã biết sẵn" (graduated!)
   const eligibleVocab = useMemo(() => {
+    const now = Date.now();
     return vocab.filter((w) => {
       if (w.id === jumpWordId) return true;
-      if (unlearnedMap?.[w.id]) return false;
+      if (isWordUnlearnedActive(unlearnedMap, w.id, now)) return false;
+      if (vocabProgress?.[w.id]?.graduated) return false;
       if (lessonFilter > 0 && Number(w.lesson) !== Number(lessonFilter)) return false;
       return true;
     });
-  }, [vocab, unlearnedMap, lessonFilter, jumpWordId]);
+  }, [vocab, unlearnedMap, vocabProgress, lessonFilter, jumpWordId]);
+
+  // 4-Metric Vocab Summary Strip (Đã biết sẵn | Đã học | Chưa học | Học hôm nay)
+  const vocabStats = useMemo(() => {
+    const now = Date.now();
+    const todayKey = getLocalDateKey(new Date(now));
+    let known = 0;
+    let learned = 0;
+    let unlearned = 0;
+    let todayCount = 0;
+    vocab.forEach((w) => {
+      const p = vocabProgress?.[w.id];
+      const isUn = isWordUnlearnedActive(unlearnedMap, w.id, now);
+      if (p?.updatedAt && getLocalDateKey(new Date(p.updatedAt)) === todayKey) {
+        todayCount++;
+      }
+      if (isUn) {
+        unlearned++;
+      } else if (p?.graduated) {
+        known++;
+      } else if ((p?.level || 0) >= 1) {
+        learned++;
+      } else {
+        unlearned++;
+      }
+    });
+    return { known, learned, unlearned, todayCount, total: vocab.length };
+  }, [vocab, vocabProgress, unlearnedMap]);
 
   // Build ordered queue whenever scope / lessonFilter / targetHsk / jumpWordId changes
   const rebuildQueue = () => {
@@ -346,6 +382,34 @@ export default function StrictReviewPanel({
     setSkipMsg('⏭️ Đã tạm bỏ qua — từ này sẽ hỏi lại sau vài câu (không trừ điểm).');
   };
 
+  const handleMarkKnownPermanent = () => {
+    if (!word) return;
+    Sound.play('perfect');
+    const removedId = word.id;
+    onMarkKnownPermanent?.(removedId);
+    resetQuestionState();
+    setQueueIds((q) => {
+      const next = q.filter((id) => id !== removedId);
+      if (safePos >= next.length) setPos(0);
+      return next;
+    });
+    setSkipMsg(`✅ Đã đánh dấu “${word.hanzi}” là Đã thuộc — từ này sẽ không xuất hiện lại nữa!`);
+  };
+
+  const handleSnoozeUnlearned = () => {
+    if (!word) return;
+    Sound.play('tick');
+    const removedId = word.id;
+    onSnoozeUnlearned5Days?.(removedId, Date.now() + UNLEARNED_SNOOZE_MS);
+    resetQuestionState();
+    setQueueIds((q) => {
+      const next = q.filter((id) => id !== removedId);
+      if (safePos >= next.length) setPos(0);
+      return next;
+    });
+    setSkipMsg(`⏳ Đã chuyển “${word.hanzi}” sang Chưa học — sẽ tự hiện lại sau 5 ngày!`);
+  };
+
   const handleFailGiveUp = () => {
     if (!word || result) return;
     finalizeGrade({
@@ -465,27 +529,85 @@ export default function StrictReviewPanel({
         <div className="text-xs text-center text-indigo-400 font-semibold anim-fade-up">{skipMsg}</div>
       )}
 
+      {/* Compact 4-Metric Progress Strip (Đã biết sẵn | Đã học | Chưa học | Học hôm nay) */}
+      <div className={cx(CARD, 'px-3 py-2.5')}>
+        <div className="grid grid-cols-4 gap-1.5 text-center">
+          <div className="rounded-xl bg-emerald-500/10 py-1.5 px-1">
+            <div className="text-base sm:text-lg font-extrabold text-emerald-500 dark:text-emerald-400 leading-none tabular-nums">
+              {vocabStats.known}
+            </div>
+            <div className="text-[10px] font-semibold text-slate-500 dark:text-slate-400 mt-1 truncate">
+              Đã biết sẵn
+            </div>
+          </div>
+          <div className="rounded-xl bg-indigo-500/10 py-1.5 px-1">
+            <div className="text-base sm:text-lg font-extrabold text-indigo-500 dark:text-indigo-400 leading-none tabular-nums">
+              {vocabStats.learned}
+            </div>
+            <div className="text-[10px] font-semibold text-slate-500 dark:text-slate-400 mt-1 truncate">
+              Đã học
+            </div>
+          </div>
+          <div className="rounded-xl bg-slate-500/10 py-1.5 px-1">
+            <div className="text-base sm:text-lg font-extrabold text-slate-600 dark:text-slate-300 leading-none tabular-nums">
+              {vocabStats.unlearned}
+            </div>
+            <div className="text-[10px] font-semibold text-slate-500 dark:text-slate-400 mt-1 truncate">
+              Chưa học
+            </div>
+          </div>
+          <div className="rounded-xl bg-amber-500/10 py-1.5 px-1">
+            <div className="text-base sm:text-lg font-extrabold text-amber-500 dark:text-amber-400 leading-none tabular-nums">
+              {vocabStats.todayCount}
+            </div>
+            <div className="text-[10px] font-semibold text-slate-500 dark:text-slate-400 mt-1 truncate">
+              Học hôm nay
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* Main Question Card */}
       <div className={cx(CARD, 'p-4 sm:p-6 space-y-4')}>
-        <div className="flex items-center justify-between text-xs text-slate-400">
+        <div className="flex items-center justify-between flex-wrap gap-1.5 text-xs text-slate-400">
           <span className="font-bold">
             Câu {safePos + 1} / {queueIds.length}
             {word.lesson > 0 ? ` · Bài ${word.lesson}` : ''}
           </span>
 
-          {!result && (
+          <div className="flex items-center gap-1.5 flex-wrap">
             <button
               type="button"
-              onClick={() => {
-                setHintLevel((h) => h + 1);
-                if (mode === 'C' && writerRef.current) writerRef.current.hint?.();
-              }}
-              className="inline-flex items-center gap-1 rounded-xl border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-bold text-slate-400 hover:border-indigo-400 hover:text-indigo-400 transition"
+              onClick={handleMarkKnownPermanent}
+              title="Đánh dấu đã thuộc hẳn — từ này sẽ không bao giờ xuất hiện lại trong Ôn tập"
+              className="inline-flex items-center gap-1 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-bold text-emerald-600 dark:text-emerald-300 hover:bg-emerald-500 hover:text-white transition"
             >
-              <i className="fa-solid fa-lightbulb" />
-              <span>Gợi ý</span>
+              <i className="fa-solid fa-check-double" />
+              <span>Đã thuộc</span>
             </button>
-          )}
+            <button
+              type="button"
+              onClick={handleSnoozeUnlearned}
+              title="Đánh dấu Chưa học — ẩn khỏi Ôn tập và hẹn 5 ngày sau mới hiện lại"
+              className="inline-flex items-center gap-1 rounded-xl border border-amber-500/40 bg-amber-500/10 px-2.5 py-1 text-[11px] font-bold text-amber-600 dark:text-amber-300 hover:bg-amber-500 hover:text-white transition"
+            >
+              <i className="fa-regular fa-clock" />
+              <span>Chưa học (5 ngày)</span>
+            </button>
+            {!result && (
+              <button
+                type="button"
+                onClick={() => {
+                  setHintLevel((h) => h + 1);
+                  if (mode === 'C' && writerRef.current) writerRef.current.hint?.();
+                }}
+                className="inline-flex items-center gap-1 rounded-xl border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-[11px] font-bold text-slate-400 hover:border-indigo-400 hover:text-indigo-400 transition"
+              >
+                <i className="fa-solid fa-lightbulb" />
+                <span>Gợi ý</span>
+              </button>
+            )}
+          </div>
         </div>
 
         {/* Strictly Zero-Spoiler Stimulus Box */}

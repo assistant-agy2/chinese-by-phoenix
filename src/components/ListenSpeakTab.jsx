@@ -1,12 +1,13 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   createVoiceRecorder,
   playCompareSequence,
   speakChinese,
   speakSyllableBySyllable,
   stopCurrentAudio,
+  stopSlowSpell,
 } from '../lib/audioEngine';
-import { explainSentenceAI } from '../lib/geminiClient';
+import { detectAiProvider, explainSentenceAI, transcribeChineseAudio } from '../lib/geminiClient';
 import {
   diffDictation,
   fireConfetti,
@@ -14,6 +15,7 @@ import {
   numberedToToneMarks,
   Sound,
 } from '../lib/pinyinUtils';
+import { isWordUnlearnedActive } from '../lib/storageAndSync';
 import {
   Btn,
   CARD,
@@ -33,7 +35,10 @@ export default function ListenSpeakTab({
   lessons = [],
   topicCatalog = [],
   pinyinDrills = { groups: [] },
+  vocab = [],
+  unlearnedMap = {},
   initialSubMode = '',
+  jumpSpeakWordSignal = null,
   targetHsk = 1,
   profileData,
   geminiKey,
@@ -42,12 +47,19 @@ export default function ListenSpeakTab({
   onSaveTopicDone,
   onInspectChar,
 }) {
-  const [subMode, setSubMode] = useState(initialSubMode || 'dictation'); // 'dictation' | 'shadowing' | 'topics' | 'pinyin'
+  const [subMode, setSubMode] = useState(initialSubMode || 'dictation'); // 'dictation' | 'shadowing' | 'words' | 'topics' | 'pinyin'
   const [hskFilter, setHskFilter] = useState(0); // 0 = Mọi cấp HSK (1-9)
   const [catFilter, setCatFilter] = useState('all'); // 'all' = Tất cả chủ đề
   const [selectedLessonId, setSelectedLessonId] = useState('');
   const [lessonModalOpen, setLessonModalOpen] = useState(false);
   const [sentIdx, setSentIdx] = useState(0);
+
+  // Single-Word Speaking Practice ("Luyện nói từ lẻ" from learned Vocab!)
+  const [wordLessonFilter, setWordLessonFilter] = useState(0);
+  const [wordSpeakIdx, setWordSpeakIdx] = useState(0);
+
+  // Audio Button Active Visual Feedback ('normal' | 'slow' | 'spell' | '')
+  const [activeAudioBtn, setActiveAudioBtn] = useState('');
 
   // Pinyin & Difficult Sounds drill state (Yangdexin method)
   const [pinyinGroupIdx, setPinyinGroupIdx] = useState(0);
@@ -75,20 +87,55 @@ export default function ListenSpeakTab({
   const [aiLoading, setAiLoading] = useState(false);
   const [aiErr, setAiErr] = useState('');
 
-  // Voice recorder state
+  // Voice recorder state (iOS-safe, non-freezing!)
   const [recording, setRecording] = useState(false);
+  const [stoppingRec, setStoppingRec] = useState(false);
+  const [scoringSpeech, setScoringSpeech] = useState(false);
   const [recordedUrl, setRecordedUrl] = useState('');
   const [comparing, setComparing] = useState(false);
   const [speechCheck, setSpeechCheck] = useState(null);
   const [recErr, setRecErr] = useState('');
   const recorderRef = useRef(null);
+  const srRef = useRef(null);
+  const srTranscriptRef = useRef('');
   const stopAllFlagRef = useRef(false);
+
+  const availableWordLessons = useMemo(() => {
+    const s = new Set();
+    vocab.forEach((w) => {
+      if (w.lesson > 0) s.add(w.lesson);
+    });
+    return Array.from(s).sort((a, b) => a - b);
+  }, [vocab]);
+
+  const speakableWords = useMemo(() => {
+    const now = Date.now();
+    return vocab.filter((w) => {
+      if (isWordUnlearnedActive(unlearnedMap, w.id, now)) return false;
+      if (wordLessonFilter > 0 && Number(w.lesson) !== Number(wordLessonFilter)) return false;
+      return true;
+    });
+  }, [vocab, unlearnedMap, wordLessonFilter]);
+
+  const safeWordIdx = wordSpeakIdx < speakableWords.length ? wordSpeakIdx : 0;
+  const currentSpeakWord = speakableWords[safeWordIdx] || null;
 
   useEffect(() => {
     if (initialSubMode) {
       setSubMode(initialSubMode);
     }
   }, [initialSubMode]);
+
+  useEffect(() => {
+    if (jumpSpeakWordSignal?.wordId) {
+      setSubMode('words');
+      setWordLessonFilter(0);
+      const now = Date.now();
+      const openList = vocab.filter((w) => !isWordUnlearnedActive(unlearnedMap, w.id, now));
+      const foundIdx = openList.findIndex((w) => w.id === jumpSpeakWordSignal.wordId);
+      if (foundIdx >= 0) setWordSpeakIdx(foundIdx);
+    }
+  }, [jumpSpeakWordSignal]);
 
   const categories = ['all', ...Array.from(new Set(lessons.map((l) => l.category)))];
   const filteredLessons = lessons.filter(
@@ -116,12 +163,17 @@ export default function ListenSpeakTab({
 
   useEffect(() => {
     resetSentenceState();
-  }, [safeIdx]);
+  }, [safeIdx, safeWordIdx]);
 
   useEffect(() => {
     return () => {
       stopAllFlagRef.current = true;
+      stopSlowSpell();
       stopCurrentAudio();
+      try {
+        recorderRef.current?.abort?.();
+        srRef.current?.stop?.();
+      } catch {}
     };
   }, []);
 
@@ -131,8 +183,11 @@ export default function ListenSpeakTab({
     setAiExp(null);
     setAiErr('');
     setSpeechCheck(null);
+    setScoringSpeech(false);
     setRecErr('');
     setBlindReveal(false);
+    setActiveAudioBtn('');
+    stopSlowSpell();
     if (recordedUrl) {
       URL.revokeObjectURL(recordedUrl);
       setRecordedUrl('');
@@ -142,12 +197,31 @@ export default function ListenSpeakTab({
   const voiceForSpeaker = (spk) =>
     spk === 'M' ? 'zh-CN-YunxiNeural' : 'zh-CN-XiaoxiaoNeural';
 
+  const triggerAudioWithFeedback = async (btnKey, fn) => {
+    if (activeAudioBtn === btnKey) {
+      stopSlowSpell();
+      stopCurrentAudio();
+      setActiveAudioBtn('');
+      return;
+    }
+    stopSlowSpell();
+    stopCurrentAudio();
+    setActiveAudioBtn(btnKey);
+    try {
+      await fn();
+    } finally {
+      setActiveAudioBtn((cur) => (cur === btnKey ? '' : cur));
+    }
+  };
+
   const replayCurrentSentence = () => {
     if (!currentSent) return;
-    speakChinese(currentSent.hanzi, {
-      rate: playRate,
-      voice: voiceForSpeaker(currentSent.speaker),
-    });
+    triggerAudioWithFeedback('normal', () =>
+      speakChinese(currentSent.hanzi, {
+        rate: playRate,
+        voice: voiceForSpeaker(currentSent.speaker),
+      })
+    );
   };
 
   const handlePlayWholeLesson = async () => {
@@ -207,40 +281,104 @@ export default function ListenSpeakTab({
     }
   };
 
-  const toggleRecordShadowing = async () => {
+  const toggleRecordForTarget = async (targetHanzi, speaker = 'F') => {
     setRecErr('');
+    if (stoppingRec) return;
+
     if (recording) {
+      setStoppingRec(true);
       setRecording(false);
-      if (recorderRef.current) {
-        const { url } = await recorderRef.current.stop();
-        recorderRef.current = null;
+      try {
+        if (srRef.current) {
+          try {
+            srRef.current.stop();
+          } catch {}
+          srRef.current = null;
+        }
+        let blob = null;
+        let url = '';
+        if (recorderRef.current) {
+          const recObj = recorderRef.current;
+          recorderRef.current = null;
+          const out = await recObj.stop();
+          blob = out?.blob || null;
+          url = out?.url || '';
+        }
         if (url) {
           setRecordedUrl(url);
           if (subMode === 'topics' && activeSituation) {
             onSaveTopicDone?.(activeSituation.id);
           }
+
+          // 1. Score pronunciation immediately (Groq Whisper Free works on iPhone + Android + PC; fallback to browser SR!)
+          let scored = false;
+          if (blob && detectAiProvider(geminiKey) === 'groq') {
+            setScoringSpeech(true);
+            try {
+              const tr = await transcribeChineseAudio(blob, geminiKey, targetHanzi);
+              if (tr?.transcript) {
+                const diff = diffDictation(targetHanzi, tr.transcript, 'hanzi');
+                setSpeechCheck({
+                  transcript: tr.transcript,
+                  score: diff.score,
+                  tokens: diff.tokens,
+                  provider: tr.provider,
+                });
+                Sound.play(diff.score >= 85 ? 'perfect' : diff.score >= 60 ? 'correct' : 'wrong');
+                if (diff.score >= 90) fireConfetti(30);
+                scored = true;
+              }
+            } catch {
+              // Fall through to browser SR result if available
+            } finally {
+              setScoringSpeech(false);
+            }
+          }
+
+          if (!scored && srTranscriptRef.current) {
+            const diff = diffDictation(targetHanzi, srTranscriptRef.current, 'hanzi');
+            setSpeechCheck({
+              transcript: srTranscriptRef.current,
+              score: diff.score,
+              tokens: diff.tokens,
+              provider: 'Trình duyệt',
+            });
+            Sound.play(diff.score >= 85 ? 'perfect' : diff.score >= 60 ? 'correct' : 'wrong');
+          }
+
+          // 2. Auto-play compare loop [Mẫu chuẩn] -> [Giọng bạn]
           setComparing(true);
           try {
-            await playCompareSequence(currentSent.hanzi, url, {
-              rate: playRate,
-              voice: voiceForSpeaker(currentSent.speaker),
+            await playCompareSequence(targetHanzi, url, {
+              rate: subMode === 'words' ? 0.95 : playRate,
+              voice: voiceForSpeaker(speaker),
             });
           } finally {
             setComparing(false);
           }
         }
+      } finally {
+        setStoppingRec(false);
       }
       return;
     }
 
+    // Start recording safely (NO concurrent webkitSpeechRecognition on iOS Safari -> ZERO freeze!)
+    srTranscriptRef.current = '';
+    setSpeechCheck(null);
+    stopCurrentAudio();
     try {
       const rec = await createVoiceRecorder();
       recorderRef.current = rec;
       rec.start();
       setRecording(true);
 
+      const isIOS =
+        /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
       const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (SR && currentSent) {
+      // Only attach browser SR on Desktop/Android when Groq Whisper key is absent (never dual-open mic on iOS!)
+      if (SR && !isIOS && detectAiProvider(geminiKey) !== 'groq' && targetHanzi) {
         try {
           const sr = new SR();
           sr.lang = 'zh-CN';
@@ -248,12 +386,14 @@ export default function ListenSpeakTab({
           sr.onresult = (ev) => {
             const said = ev.results?.[0]?.[0]?.transcript || '';
             if (said) {
-              const diff = diffDictation(currentSent.hanzi, said, 'hanzi');
-              setSpeechCheck({ transcript: said, score: diff.score, tokens: diff.tokens });
+              srTranscriptRef.current = said;
+              const diff = diffDictation(targetHanzi, said, 'hanzi');
+              setSpeechCheck({ transcript: said, score: diff.score, tokens: diff.tokens, provider: 'Trình duyệt' });
             }
           };
           sr.onerror = () => {};
           sr.start();
+          srRef.current = sr;
         } catch {}
       }
     } catch {
@@ -264,6 +404,11 @@ export default function ListenSpeakTab({
           : `Để bật Micro thu âm trên điện thoại, hãy mở cổng bảo mật ${httpsUrl} (lần đầu bấm Chi tiết -> Tiếp tục truy cập).`
       );
     }
+  };
+
+  const toggleRecordShadowing = () => {
+    if (!currentSent) return;
+    toggleRecordForTarget(currentSent.hanzi, currentSent.speaker);
   };
 
   const toggleRecordPinyinItem = async (hanzi) => {
@@ -320,15 +465,16 @@ export default function ListenSpeakTab({
             }}
             options={[
               { value: 'dictation', label: 'Nghe chép', icon: 'fa-keyboard' },
-              { value: 'shadowing', label: 'Luyện nói', icon: 'fa-microphone-lines' },
+              { value: 'words', label: 'Nói từ lẻ', icon: 'fa-comment-dots' },
+              { value: 'shadowing', label: 'Luyện nói câu', icon: 'fa-microphone-lines' },
               { value: 'topics', label: 'Giao tiếp', icon: 'fa-comments' },
               { value: 'pinyin', label: 'Pinyin & Âm khó', icon: 'fa-ear-listen' },
             ]}
           />
         </div>
 
-        {/* Standard Filter + Clean "Chọn bài" Button for Dictation & Luyện nói */}
-        {subMode !== 'topics' && subMode !== 'pinyin' && (
+        {/* Standard Filter + Clean "Chọn bài" Button for Dictation & Luyện nói câu */}
+        {(subMode === 'dictation' || subMode === 'shadowing') && (
           <div className="grid grid-cols-2 sm:grid-cols-12 gap-2 pt-1">
             <select
               value={hskFilter}
@@ -471,6 +617,184 @@ export default function ListenSpeakTab({
                     </button>
                   );
                 })}
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* ================= SINGLE-WORD SPEAKING PRACTICE (FROM LEARNED VOCAB!) ================= */}
+      {subMode === 'words' && (
+        <div className={cx(CARD, 'p-4 sm:p-5 space-y-4')}>
+          <div className="flex items-center justify-between flex-wrap gap-2 pb-2.5 border-b border-slate-200 dark:border-slate-800">
+            <div>
+              <div className="text-xs font-bold text-indigo-500">
+                HSK {targetHsk} · Luyện phát âm từng từ lẻ ({speakableWords.length} từ đang mở)
+              </div>
+              <div className="text-[11px] text-slate-400">
+                Lấy từ Kho từ đã mở (tự bỏ qua từ đang đánh dấu “Chưa học”)
+              </div>
+            </div>
+            <select
+              value={wordLessonFilter}
+              onChange={(e) => {
+                setWordLessonFilter(Number(e.target.value));
+                setWordSpeakIdx(0);
+              }}
+              className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2.5 py-1.5 text-xs font-bold text-indigo-400"
+            >
+              <option value={0}>Mọi bài đã mở ({speakableWords.length})</option>
+              {availableWordLessons.map((n) => (
+                <option key={n} value={n}>
+                  Từ Bài {n}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          {!currentSpeakWord ? (
+            <div className="py-8 text-center text-xs text-slate-400">
+              Không có từ nào đang mở ở bộ lọc này. Hãy sang Kho từ bỏ tích “Chưa học” nhé!
+            </div>
+          ) : (
+            <div className="space-y-4">
+              {/* Word Display Card */}
+              <div className="rounded-3xl bg-gradient-to-br from-indigo-50/80 to-slate-50 dark:from-indigo-500/10 dark:to-slate-900 border border-slate-200/70 dark:border-slate-800 p-5 text-center space-y-2.5">
+                <div className="text-[11px] font-bold text-slate-400">
+                  Từ {safeWordIdx + 1} / {speakableWords.length}
+                  {currentSpeakWord.lesson > 0 ? ` · Bài ${currentSpeakWord.lesson}` : ''}
+                </div>
+                <div
+                  onClick={() => onInspectChar?.(currentSpeakWord.hanzi)}
+                  title="Chạm để soi bộ thủ"
+                  className="font-han text-5xl sm:text-6xl font-bold text-slate-900 dark:text-white cursor-pointer hover:text-indigo-500 transition"
+                >
+                  {currentSpeakWord.hanzi}
+                </div>
+                <div className="text-lg sm:text-xl font-extrabold text-indigo-500 dark:text-indigo-300">
+                  {currentSpeakWord.pinyin}
+                  {currentSpeakWord.hanViet && (
+                    <span className="text-xs uppercase text-emerald-500 ml-2">[{currentSpeakWord.hanViet}]</span>
+                  )}
+                </div>
+                <div className="text-sm font-semibold text-slate-600 dark:text-slate-300">
+                  {currentSpeakWord.meaning}
+                </div>
+
+                {/* Audio Buttons with Clear Active Feedback */}
+                <div className="pt-2 flex flex-wrap justify-center gap-2">
+                  <Btn
+                    variant={activeAudioBtn === 'w-normal' ? 'success' : 'primary'}
+                    icon={activeAudioBtn === 'w-normal' ? 'fa-wave-square' : 'fa-volume-high'}
+                    className={cx('text-xs py-1.5 px-3', activeAudioBtn === 'w-normal' && 'animate-pulse')}
+                    onClick={() =>
+                      triggerAudioWithFeedback('w-normal', () =>
+                        speakChinese(currentSpeakWord.hanzi, { rate: 1.0 })
+                      )
+                    }
+                  >
+                    {activeAudioBtn === 'w-normal' ? 'Đang đọc...' : 'Nghe mẫu'}
+                  </Btn>
+                  <Btn
+                    variant={activeAudioBtn === 'w-slow' ? 'amber' : 'outline'}
+                    icon={activeAudioBtn === 'w-slow' ? 'fa-wave-square' : 'fa-gauge-simple'}
+                    className={cx('text-xs py-1.5 px-3', activeAudioBtn === 'w-slow' && 'animate-pulse')}
+                    onClick={() =>
+                      triggerAudioWithFeedback('w-slow', () =>
+                        speakChinese(currentSpeakWord.hanzi, { rate: 0.72 })
+                      )
+                    }
+                  >
+                    {activeAudioBtn === 'w-slow' ? 'Đang đọc chậm...' : 'Đọc chậm'}
+                  </Btn>
+                </div>
+              </div>
+
+              {/* Record & Score Area */}
+              <div className="flex flex-col items-center text-center space-y-2.5">
+                <div className="relative">
+                  {recording && <span className="pulse-ring bg-rose-500" />}
+                  <button
+                    type="button"
+                    disabled={stoppingRec}
+                    onClick={() => toggleRecordForTarget(currentSpeakWord.hanzi, 'F')}
+                    className={cx(
+                      'relative z-10 w-20 h-20 rounded-full text-white flex flex-col items-center justify-center shadow-xl transition active:scale-95',
+                      recording ? 'bg-rose-600' : 'bg-indigo-600 hover:bg-indigo-700'
+                    )}
+                  >
+                    <i className={cx('fa-solid text-2xl', recording ? 'fa-stop' : 'fa-microphone')} />
+                    <span className="text-[11px] font-bold mt-1">
+                      {stoppingRec ? 'Đang lưu...' : recording ? 'Dừng' : 'Thu âm'}
+                    </span>
+                  </button>
+                </div>
+
+                {scoringSpeech && (
+                  <div className="text-xs font-bold text-indigo-400">
+                    <i className="fa-solid fa-circle-notch fa-spin mr-1.5" />
+                    Đang chấm điểm phát âm...
+                  </div>
+                )}
+
+                {recErr && <div className="text-xs font-semibold text-rose-500 px-2">{recErr}</div>}
+
+                {speechCheck && (
+                  <div className="w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-800/50 p-3.5 flex items-center gap-3.5 text-left anim-fade-up">
+                    <ScoreRing score={speechCheck.score} size={64} />
+                    <div className="flex-1 min-w-0 space-y-1 text-xs">
+                      <div className="font-extrabold text-slate-800 dark:text-slate-100">
+                        {speechCheck.score >= 85
+                          ? '🎉 Phát âm rất chuẩn!'
+                          : speechCheck.score >= 60
+                          ? '👍 Khá tốt, chú ý lại thanh điệu nhé!'
+                          : '🔄 Hãy nghe chậm và đọc lại thử nhé!'}
+                      </div>
+                      <div className="text-slate-500 dark:text-slate-300">
+                        Bạn đọc: <b className="font-han text-sm text-indigo-400">{speechCheck.transcript}</b>
+                      </div>
+                      {speechCheck.provider && (
+                        <div className="text-[10px] text-slate-400">Chấm qua {speechCheck.provider}</div>
+                      )}
+                    </div>
+                  </div>
+                )}
+
+                <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+                  <Btn
+                    variant="outline"
+                    icon="fa-arrow-left"
+                    className="text-xs py-1.5 px-3"
+                    onClick={() => setWordSpeakIdx((safeWordIdx - 1 + speakableWords.length) % speakableWords.length)}
+                  >
+                    Từ trước
+                  </Btn>
+                  {recordedUrl && (
+                    <Btn
+                      variant="success"
+                      icon="fa-ear-listen"
+                      className="text-xs py-1.5 px-3"
+                      disabled={comparing}
+                      onClick={async () => {
+                        setComparing(true);
+                        try {
+                          await playCompareSequence(currentSpeakWord.hanzi, recordedUrl, { rate: 0.95 });
+                        } finally {
+                          setComparing(false);
+                        }
+                      }}
+                    >
+                      {comparing ? 'Đang phát...' : 'Nghe lại (Mẫu → Bạn)'}
+                    </Btn>
+                  )}
+                  <Btn
+                    icon="fa-arrow-right"
+                    className="text-xs py-1.5 px-3"
+                    onClick={() => setWordSpeakIdx((safeWordIdx + 1) % speakableWords.length)}
+                  >
+                    Từ tiếp
+                  </Btn>
+                </div>
               </div>
             </div>
           )}
@@ -680,34 +1004,43 @@ export default function ListenSpeakTab({
             ))}
           </div>
 
-          {/* Audio Trigger Bar */}
+          {/* Audio Trigger Bar with Clear Visual Active Feedback */}
           <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-3 flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-1.5 flex-wrap">
-              <Btn icon="fa-volume-high" className="text-xs py-1.5 px-3" onClick={replayCurrentSentence}>
-                Nghe câu #{safeIdx + 1}
+              <Btn
+                variant={activeAudioBtn === 'normal' ? 'success' : 'primary'}
+                icon={activeAudioBtn === 'normal' ? 'fa-wave-square' : 'fa-volume-high'}
+                className={cx('text-xs py-1.5 px-3', activeAudioBtn === 'normal' && 'animate-pulse')}
+                onClick={replayCurrentSentence}
+              >
+                {activeAudioBtn === 'normal' ? 'Đang phát...' : `Nghe câu #${safeIdx + 1}`}
               </Btn>
               <Btn
-                variant="outline"
-                icon="fa-turtle"
-                className="text-xs py-1.5 px-2.5"
+                variant={activeAudioBtn === 'slow' ? 'amber' : 'outline'}
+                icon={activeAudioBtn === 'slow' ? 'fa-wave-square' : 'fa-gauge-simple'}
+                className={cx('text-xs py-1.5 px-2.5', activeAudioBtn === 'slow' && 'animate-pulse')}
                 onClick={() =>
-                  speakChinese(currentSent.hanzi, {
-                    rate: 0.72,
-                    voice: voiceForSpeaker(currentSent.speaker),
-                  })
+                  triggerAudioWithFeedback('slow', () =>
+                    speakChinese(currentSent.hanzi, {
+                      rate: 0.72,
+                      voice: voiceForSpeaker(currentSent.speaker),
+                    })
+                  )
                 }
               >
-                Đọc chậm
+                {activeAudioBtn === 'slow' ? 'Đang đọc chậm...' : 'Đọc chậm'}
               </Btn>
               <Btn
-                variant="ghost"
-                icon="fa-ellipsis"
-                className="text-xs py-1.5 px-2.5"
+                variant={activeAudioBtn === 'spell' ? 'soft' : 'ghost'}
+                icon={activeAudioBtn === 'spell' ? 'fa-stop' : 'fa-ellipsis'}
+                className={cx('text-xs py-1.5 px-2.5', activeAudioBtn === 'spell' && 'animate-pulse ring-1 ring-indigo-500')}
                 onClick={() =>
-                  speakSyllableBySyllable(currentSent.hanzi, voiceForSpeaker(currentSent.speaker))
+                  triggerAudioWithFeedback('spell', () =>
+                    speakSyllableBySyllable(currentSent.hanzi, voiceForSpeaker(currentSent.speaker))
+                  )
                 }
               >
-                Từng chữ
+                {activeAudioBtn === 'spell' ? 'Đang đọc từng chữ...' : 'Từng chữ'}
               </Btn>
             </div>
             <span className="text-[11px] text-slate-400 hidden sm:inline">
@@ -947,6 +1280,7 @@ export default function ListenSpeakTab({
                   {recording && <span className="pulse-ring bg-rose-500" />}
                   <button
                     type="button"
+                    disabled={stoppingRec}
                     onClick={toggleRecordShadowing}
                     className={cx(
                       'relative z-10 w-20 h-20 sm:w-22 sm:h-22 rounded-full text-white flex flex-col items-center justify-center shadow-xl transition active:scale-95',
@@ -954,14 +1288,57 @@ export default function ListenSpeakTab({
                     )}
                   >
                     <i className={cx('fa-solid text-2xl', recording ? 'fa-stop' : 'fa-microphone')} />
-                    <span className="text-[11px] font-bold mt-1">{recording ? 'Dừng' : 'Thu âm'}</span>
+                    <span className="text-[11px] font-bold mt-1">
+                      {stoppingRec ? 'Đang lưu...' : recording ? 'Dừng' : 'Thu âm'}
+                    </span>
                   </button>
                 </div>
                 <p className="text-xs text-slate-500 max-w-md">
-                  Dừng thu sẽ tự phát nối tiếp <b>[Mẫu chuẩn] → [Giọng bạn]</b> để đối chiếu thanh điệu!
+                  Dừng thu sẽ tự <b>chấm điểm phát âm</b> và phát nối tiếp <b>[Mẫu chuẩn] → [Giọng bạn]</b>!
                 </p>
 
+                {scoringSpeech && (
+                  <div className="text-xs font-bold text-indigo-400">
+                    <i className="fa-solid fa-circle-notch fa-spin mr-1.5" />
+                    Đang nhận diện giọng đọc & chấm điểm...
+                  </div>
+                )}
+
                 {recErr && <div className="text-xs font-semibold text-rose-500 px-2">{recErr}</div>}
+
+                {speechCheck && (
+                  <div className="w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-800/50 p-3.5 flex items-center gap-3.5 text-left anim-fade-up">
+                    <ScoreRing score={speechCheck.score} size={68} />
+                    <div className="flex-1 min-w-0 space-y-1 text-xs">
+                      <div className="font-extrabold text-slate-800 dark:text-slate-100">
+                        Điểm phát âm: <span className="text-emerald-500">{speechCheck.score}/100</span>
+                      </div>
+                      <div className="text-slate-500 dark:text-slate-300">
+                        Nhận diện: <b className="font-han text-sm text-indigo-400">{speechCheck.transcript}</b>
+                      </div>
+                      {speechCheck.tokens?.length > 0 && (
+                        <div className="flex flex-wrap gap-1 pt-0.5">
+                          {speechCheck.tokens.map((tk, idx) => (
+                            <span
+                              key={idx}
+                              className={cx(
+                                'font-han px-1.5 py-0.5 rounded text-xs font-bold',
+                                tk.status === 'ok'
+                                  ? 'bg-emerald-500/20 text-emerald-400'
+                                  : 'bg-rose-500/20 text-rose-400'
+                              )}
+                            >
+                              {tk.ch}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                      {speechCheck.provider && (
+                        <div className="text-[10px] text-slate-400">Chấm qua {speechCheck.provider}</div>
+                      )}
+                    </div>
+                  </div>
+                )}
 
                 <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
                   {recordedUrl && (
@@ -990,13 +1367,6 @@ export default function ListenSpeakTab({
                     </Btn>
                   )}
                 </div>
-
-                {speechCheck && (
-                  <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50 px-4 py-2 text-xs">
-                    Nhận diện: <b className="font-han text-sm">{speechCheck.transcript}</b> · Khớp âm:{' '}
-                    <b className="text-emerald-500">{speechCheck.score}%</b>
-                  </div>
-                )}
               </div>
             </div>
           )}

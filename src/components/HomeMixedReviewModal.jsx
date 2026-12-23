@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { speakChinese, stopCurrentAudio } from '../lib/audioEngine';
 import { loadMultipleHskPacks } from '../lib/dataLoader';
+import { isWordUnlearnedActive } from '../lib/storageAndSync';
 import {
   cleanSentence,
   compareMeaningAnswer,
@@ -80,9 +81,10 @@ export default function HomeMixedReviewModal({
       const poolListen = [];
       const poolWrite = [];
 
-      // 1. Recent studied Vocabulary (sorted by updatedAt DESC, strictly excluding locked "Chưa học" words!)
+      // 1. Recent studied Vocabulary (sorted by updatedAt DESC, strictly excluding active "Chưa học" & "Đã biết sẵn"!)
+      const nowTs = Date.now();
       const recentWordEntries = Object.entries(vocabProg)
-        .filter(([wid]) => vocabById.has(wid) && !unlearnedIds[wid])
+        .filter(([wid, p]) => vocabById.has(wid) && !isWordUnlearnedActive(unlearnedIds, wid, nowTs) && !p?.graduated)
         .sort((a, b) => (b[1]?.updatedAt || 0) - (a[1]?.updatedAt || 0))
         .slice(0, 18);
 
@@ -102,7 +104,7 @@ export default function HomeMixedReviewModal({
       // Also include Weak Words if not already added and not marked "Chưa học"
       weakWords.slice(0, 5).forEach((ww) => {
         const found = allKnownVocab.find((x) => x.hanzi === ww.hanzi);
-        if (found && !unlearnedIds[found.id] && !poolVocab.some((p) => p.wordId === found.id)) {
+        if (found && !isWordUnlearnedActive(unlearnedIds, found.id, nowTs) && !poolVocab.some((p) => p.wordId === found.id)) {
           poolVocab.push({
             id: `rv-ww-${found.id}`,
             wordId: found.id,

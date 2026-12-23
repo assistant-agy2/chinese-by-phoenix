@@ -8,6 +8,7 @@ import {
   Sound,
   stripPinyinTones,
 } from '../lib/pinyinUtils';
+import { getUnlearnedDaysLeft, isWordUnlearnedActive } from '../lib/storageAndSync';
 import { Btn, CARD, cx, SpeakButton } from './SharedUI';
 
 function LevelDots({ level = 0, graduated = false }) {
@@ -797,6 +798,7 @@ export default function VocabSheetView({
   targetHsk = 1,
   onInspectChar,
   onJumpPracticeWord, // (wordId, targetSubTab) -> 'review' | 'stroke'
+  onSpeakSingleWord, // (wordId) -> jumps to ListenSpeakTab Word Speaking mode!
   onSetWordsUnlearned, // (wordIdsArray, isUnlearnedBool)
   onToggleMastered,
   onUpsertCustomWord,
@@ -841,11 +843,12 @@ export default function VocabSheetView({
   }, [vocab, lessonFilter]);
 
   const counts = useMemo(() => {
+    const now = Date.now();
     let learning = 0;
     let mastered = 0;
     let unlearned = 0;
     lessonScopedVocab.forEach((w) => {
-      const isUn = Boolean(unlearnedMap?.[w.id]);
+      const isUn = isWordUnlearnedActive(unlearnedMap, w.id, now);
       const p = vocabProgress[w.id];
       const lv = p?.level || 0;
       if (isUn) unlearned++;
@@ -862,10 +865,11 @@ export default function VocabSheetView({
   }, [lessonScopedVocab, vocabProgress, unlearnedMap, issuesSet]);
 
   const filtered = useMemo(() => {
+    const now = Date.now();
     const q = query.trim().toLowerCase();
     const qStripped = stripPinyinTones(q);
     return lessonScopedVocab.filter((w) => {
-      const isUn = Boolean(unlearnedMap?.[w.id]);
+      const isUn = isWordUnlearnedActive(unlearnedMap, w.id, now);
       const p = vocabProgress[w.id];
       const lv = p?.level || 0;
       const isMastered = !isUn && Boolean(p?.graduated || lv >= 3);
@@ -887,8 +891,9 @@ export default function VocabSheetView({
     });
   }, [lessonScopedVocab, vocabProgress, unlearnedMap, issuesSet, statusFilter, query]);
 
-  const allDisplayedUnlearned = filtered.length > 0 && filtered.every((w) => Boolean(unlearnedMap?.[w.id]));
-  const someDisplayedUnlearned = filtered.some((w) => Boolean(unlearnedMap?.[w.id]));
+  const allDisplayedUnlearned =
+    filtered.length > 0 && filtered.every((w) => isWordUnlearnedActive(unlearnedMap, w.id));
+  const someDisplayedUnlearned = filtered.some((w) => isWordUnlearnedActive(unlearnedMap, w.id));
 
   const toggleCol = (key) => {
     setCols((prev) => {
@@ -1075,7 +1080,8 @@ export default function VocabSheetView({
           </div>
         ) : (
           filtered.map((w) => {
-            const isUnlearned = Boolean(unlearnedMap?.[w.id]);
+            const isUnlearned = isWordUnlearnedActive(unlearnedMap, w.id);
+            const snoozeDaysLeft = getUnlearnedDaysLeft(unlearnedMap, w.id);
             const p = vocabProgress[w.id] || {};
             const lv = p.level || 0;
             const isMastered = !isUnlearned && Boolean(p.graduated || lv >= 3);
@@ -1144,7 +1150,7 @@ export default function VocabSheetView({
                     <div className="flex items-center gap-1.5 flex-wrap mt-1">
                       {isUnlearned ? (
                         <span className="text-[9px] font-extrabold px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-800 text-slate-400">
-                          CHƯA HỌC
+                          {snoozeDaysLeft > 0 ? `CHƯA HỌC · ${snoozeDaysLeft}N` : 'CHƯA HỌC'}
                         </span>
                       ) : (
                         <>
@@ -1189,6 +1195,16 @@ export default function VocabSheetView({
                 <div className="flex items-center justify-between gap-1 mt-1.5 pl-0.5">
                   <div className="flex items-center gap-1">
                     <SpeakButton text={w.hanzi} size="sm" />
+                    {onSpeakSingleWord && (
+                      <button
+                        type="button"
+                        title="Luyện nói & chấm điểm phát âm từ này"
+                        onClick={() => onSpeakSingleWord(w.id)}
+                        className="w-7 h-7 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-400 hover:text-rose-400 text-xs"
+                      >
+                        <i className="fa-solid fa-microphone" />
+                      </button>
+                    )}
                     <button
                       type="button"
                       title="Ôn ngay từ này"
